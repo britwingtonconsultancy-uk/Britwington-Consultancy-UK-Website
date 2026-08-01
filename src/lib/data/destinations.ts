@@ -1,0 +1,198 @@
+import type { Destination } from "@/lib/types";
+
+/**
+ * Country hub pages.
+ *
+ * "Work in the UK as a nurse" and "move to Ireland as a physiotherapist" are
+ * high-intent searches that no service page answers well on its own. These pages
+ * take the country as the entry point and route onward from there.
+ */
+export const destinations: Destination[] = [
+  // -------------------------------------------------------------------- UK
+  {
+    slug: "united-kingdom",
+    country: "United Kingdom",
+    icon: "Landmark",
+    seoTitle: "Working in UK Healthcare: Registration & Visas",
+    seoDescription:
+      "A complete guide to building a healthcare career in the United Kingdom — HCPC, NMC and GMC registration, ethical recruitment and the Health and Care Worker visa.",
+    heroEyebrow: "Destination",
+    heroHeadline: "Building a healthcare career in the United Kingdom",
+    heroSubheadline:
+      "Three regulators, one dedicated healthcare visa route, and one of the largest healthcare employers in the world. Here is how the pieces fit together.",
+    intro: [
+      "The United Kingdom recruits internationally across nursing, medicine and the allied health professions, and has a visa route created specifically for healthcare workers. For a qualified professional, it is one of the most structured routes available anywhere — provided you approach the stages in the right order.",
+      "The structure is also what makes it unforgiving. Registration, employment and immigration are three separate systems with three separate sets of requirements, and each depends on the others. An application that is strong in isolation can still stall because it arrived at the wrong point in the sequence.",
+    ],
+    regulators: [
+      {
+        abbr: "HCPC",
+        name: "Health and Care Professions Council",
+        covers:
+          "Allied health and science professions — physiotherapy, radiography, biomedical science, occupational therapy, dietetics, paramedic practice and more.",
+        href: "/services/hcpc-registration",
+      },
+      {
+        abbr: "NMC",
+        name: "Nursing and Midwifery Council",
+        covers:
+          "Nurses, midwives and nursing associates practising anywhere in the United Kingdom.",
+        href: "/services/nmc-registration",
+      },
+      {
+        abbr: "GMC",
+        name: "General Medical Council",
+        covers:
+          "Doctors and physicians, including international medical graduates seeking a licence to practise.",
+        href: "/services/gmc-registration",
+      },
+    ],
+    visaRoutes: [
+      {
+        title: "Health & Care Worker visa",
+        description:
+          "The dedicated route for eligible healthcare professionals with a job offer and Certificate of Sponsorship from a licensed UK employer.",
+        href: "/services/uk-health-care-worker-visa",
+      },
+      {
+        title: "UK Student visa",
+        description:
+          "For those entering UK healthcare through study, with a Confirmation of Acceptance for Studies from a licensed provider.",
+        href: "/services/uk-student-visa",
+      },
+    ],
+    highlights: [
+      {
+        title: "A visa route built for healthcare",
+        description:
+          "The Health and Care Worker visa exists specifically for this sector, rather than being a general work route that healthcare professionals have to fit themselves into.",
+      },
+      {
+        title: "Clear professional standards",
+        description:
+          "UK regulators publish their standards of proficiency in detail. Demanding, but knowable — you can prepare against exactly what will be assessed.",
+      },
+      {
+        title: "Established international pathways",
+        description:
+          "The UK has long-standing processes for assessing overseas qualifications, which means well-defined routes rather than case-by-case improvisation.",
+      },
+      {
+        title: "Breadth of employers",
+        description:
+          "Healthcare employment spans NHS trusts, independent providers and social care organisations across all four nations of the UK.",
+      },
+    ],
+    faq: [
+      {
+        question: "Do I need registration before applying for a UK visa?",
+        answer:
+          "In practice, yes for most roles. The Health and Care Worker visa requires a Certificate of Sponsorship from a licensed employer, and most healthcare employers require your professional registration to be in place or clearly in progress before they will issue one.",
+      },
+      {
+        question: "Which regulator applies to me?",
+        answer:
+          "It depends on your profession: the NMC for nurses and midwives, the GMC for doctors, and the HCPC for allied health and science professions. If you are unsure which covers your role, our career guidance conversation is the place to start.",
+      },
+      {
+        question: "Can my family come with me?",
+        answer:
+          "The Health and Care Worker visa route generally allows eligible dependants to apply alongside the main applicant. The specifics depend on your circumstances, and we can talk through what applies to you.",
+      },
+      {
+        question: "How long does the whole process take?",
+        answer:
+          "It varies by profession, regulator, and how quickly your qualification can be verified by your awarding institution. The stages within your control — complete documentation, correct evidence, early English testing — are consistently where preparation makes the largest difference.",
+      },
+    ],
+  },
+
+  // --------------------------------------------------------------- Ireland
+  {
+    slug: "ireland",
+    country: "Ireland",
+    icon: "Globe2",
+    seoTitle: "Working in Irish Healthcare: CORU & Visas",
+    seoDescription:
+      "A complete guide to building a healthcare career in Ireland — CORU registration, ethical recruitment and the Critical Skills Employment Permit.",
+    heroEyebrow: "Destination",
+    heroHeadline: "Building a healthcare career in Ireland",
+    heroSubheadline:
+      "A single multi-profession regulator, an employment permit designed around skills the country is actively short of, and an English-speaking EU member state.",
+    intro: [
+      "Ireland regulates health and social care professions through CORU, a single multi-profession regulator organised into profession-specific registration boards. For many international professionals it is a more consolidated system than the UK's, with one organisation rather than three.",
+      "Ireland's Critical Skills Employment Permit is built around occupations the state has identified as being in demand, and a number of healthcare roles appear on that list. The permit is employer-linked, so a confirmed job offer comes before the immigration application — which shapes the order in which everything else has to happen.",
+    ],
+    regulators: [
+      {
+        abbr: "CORU",
+        name: "Regulating Health and Social Care Professionals",
+        covers:
+          "A growing number of health and social care professions including physiotherapy, occupational therapy, speech and language therapy, dietetics, social work and radiography.",
+        href: "/services/coru-registration",
+      },
+    ],
+    visaRoutes: [
+      {
+        title: "Critical Skills Employment Permit",
+        description:
+          "For roles on Ireland's Critical Skills Occupations List, requiring a confirmed job offer from an Irish-registered employer.",
+        href: "/services/ireland-critical-skills-visa",
+      },
+      {
+        title: "Ireland Student visa",
+        description:
+          "For those entering Irish healthcare through study, with enrolment at a recognised provider and the required medical insurance.",
+        href: "/services/ireland-student-visa",
+      },
+    ],
+    highlights: [
+      {
+        title: "One regulator across professions",
+        description:
+          "CORU covers multiple health and social care professions through profession-specific boards, which makes the regulatory landscape simpler to navigate.",
+      },
+      {
+        title: "A permit built around demand",
+        description:
+          "The Critical Skills Employment Permit is designed for occupations Ireland is actively short of, several of which are in healthcare.",
+      },
+      {
+        title: "English-speaking EU member state",
+        description:
+          "Ireland combines English-language practice with EU membership — a combination that matters for long-term mobility.",
+      },
+      {
+        title: "No universal English test requirement",
+        description:
+          "Unlike the HCPC, CORU does not require an English language test in every case. Requirements depend on your registration board and training background.",
+      },
+    ],
+    faq: [
+      {
+        question: "Do I need a job offer before applying to work in Ireland?",
+        answer:
+          "For the Critical Skills Employment Permit, yes. The permit is employer-linked, so a confirmed job offer from an Irish-registered employer has to be in place before the application can be submitted.",
+      },
+      {
+        question: "Is CORU registration required before I can be employed?",
+        answer:
+          "For professions with protected titles, registration is a legal precondition for practising in the role. Timing between registration and employment depends on your profession, and is something we sequence with you.",
+      },
+      {
+        question: "Do I need to take an English language test for CORU?",
+        answer:
+          "Not universally. Unlike the HCPC, CORU's language requirements depend on your specific registration board and your qualification background. We confirm what applies to you as part of the eligibility check.",
+      },
+      {
+        question: "Does my role qualify for the Critical Skills permit?",
+        answer:
+          "It depends on whether your specific occupation appears on Ireland's Critical Skills Occupations List, which is reviewed periodically. Confirming this is the first step of our eligibility assessment.",
+      },
+    ],
+  },
+];
+
+export function getDestinationBySlug(slug: string): Destination | undefined {
+  return destinations.find((destination) => destination.slug === slug);
+}

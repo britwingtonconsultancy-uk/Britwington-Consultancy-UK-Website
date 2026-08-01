@@ -1,0 +1,257 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-fraunces);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* Brand scale — deep navy + gold/amber, available as bg-navy-900, text-gold-500, etc. */
+  --color-navy-50: #eef2f8;
+  --color-navy-100: #d6e0ee;
+  --color-navy-200: #adc1dd;
+  --color-navy-300: #7d9bc4;
+  --color-navy-400: #4c6ea0;
+  --color-navy-500: #2d4d7c;
+  --color-navy-600: #1e3a63;
+  --color-navy-700: #162c4d;
+  --color-navy-800: #0f2140;
+  --color-navy-900: #0a1628;
+  --color-navy-950: #050b16;
+
+  --color-gold-50: #fdf9ee;
+  --color-gold-100: #faefc9;
+  --color-gold-200: #f3dd8f;
+  --color-gold-300: #ecc85c;
+  --color-gold-400: #e8c766;
+  --color-gold-500: #c9a227;
+  /* gold-600 is the light-theme colour for small eyebrow/category labels.
+     Darkened from #a67f1a, which measured 3.7:1 on white — below the 4.5:1
+     WCAG AA threshold for text under 18.66px. This value measures ~4.8:1. */
+  --color-gold-600: #8a6813;
+  --color-gold-700: #7d6015;
+  --color-gold-800: #574314;
+  --color-gold-900: #3a2d10;
+}
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0.02 255);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0.02 255);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0.02 255);
+  --primary: oklch(0.205 0.045 258);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0.01 258);
+  --secondary-foreground: oklch(0.205 0.045 258);
+  --muted: oklch(0.97 0.008 258);
+  --muted-foreground: oklch(0.45 0.03 258);
+  --accent: oklch(0.82 0.13 85);
+  --accent-foreground: oklch(0.145 0.02 255);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.9 0.015 258);
+  --input: oklch(0.9 0.015 258);
+  --ring: oklch(0.7 0.11 85);
+  --chart-1: oklch(0.7 0.13 85);
+  --chart-2: oklch(0.45 0.1 258);
+  --chart-3: oklch(0.55 0.08 258);
+  --chart-4: oklch(0.35 0.06 258);
+  --chart-5: oklch(0.25 0.04 258);
+  --radius: 0.75rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0.045 258);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0.008 258);
+  --sidebar-accent-foreground: oklch(0.205 0.045 258);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0.025 258);
+  --foreground: oklch(0.96 0.005 258);
+  --card: oklch(0.19 0.03 258);
+  --card-foreground: oklch(0.96 0.005 258);
+  --popover: oklch(0.17 0.03 258);
+  --popover-foreground: oklch(0.96 0.005 258);
+  --primary: oklch(0.82 0.13 85);
+  --primary-foreground: oklch(0.145 0.02 255);
+  --secondary: oklch(0.24 0.035 258);
+  --secondary-foreground: oklch(0.96 0.005 258);
+  --muted: oklch(0.24 0.03 258);
+  --muted-foreground: oklch(0.68 0.02 258);
+  --accent: oklch(0.28 0.045 258);
+  --accent-foreground: oklch(0.96 0.005 258);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.82 0.13 85);
+  --chart-1: oklch(0.82 0.13 85);
+  --chart-2: oklch(0.65 0.1 258);
+  --chart-3: oklch(0.55 0.08 258);
+  --chart-4: oklch(0.45 0.06 258);
+  --chart-5: oklch(0.35 0.04 258);
+  --sidebar: oklch(0.17 0.03 258);
+  --sidebar-foreground: oklch(0.96 0.005 258);
+  --sidebar-primary: oklch(0.82 0.13 85);
+  --sidebar-primary-foreground: oklch(0.145 0.02 255);
+  --sidebar-accent: oklch(0.24 0.03 258);
+  --sidebar-accent-foreground: oklch(0.96 0.005 258);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.82 0.13 85);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans scroll-smooth;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
+
+/* ---------------------------------------------------------------- reveals --
+ * Scroll-entrance animations, driven entirely by CSS.
+ *
+ * `src/components/motion/reveal.tsx` uses one IntersectionObserver to set
+ * `data-revealed="true"`; everything below is the actual animation. Doing it
+ * this way keeps Framer Motion out of the shared bundle — see the note in that
+ * file.
+ */
+@layer components {
+  .reveal {
+    opacity: 0;
+    transition:
+      opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0s),
+      transform 0.6s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0s);
+  }
+
+  .reveal[data-reveal="up"] {
+    transform: translate3d(0, 24px, 0);
+  }
+  .reveal[data-reveal="down"] {
+    transform: translate3d(0, -24px, 0);
+  }
+  .reveal[data-reveal="left"] {
+    transform: translate3d(24px, 0, 0);
+  }
+  .reveal[data-reveal="right"] {
+    transform: translate3d(-24px, 0, 0);
+  }
+  .reveal[data-reveal="none"] {
+    transform: none;
+  }
+
+  /* Below the large breakpoint every layout is a single column, so a sideways
+     entrance conveys nothing — and its pre-reveal X offset pushes past the
+     viewport edge, creating horizontal overflow. Send them up instead. */
+  @media (width < 64rem) {
+    .reveal[data-reveal="left"],
+    .reveal[data-reveal="right"] {
+      transform: translate3d(0, 24px, 0);
+    }
+  }
+
+  /* Revealed directly, or cascaded by a parent <Stagger>. */
+  .reveal[data-revealed="true"],
+  [data-stagger][data-revealed="true"] .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* Without scripting the observer never runs, so show everything up front. */
+  @media (scripting: none) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+}
+
+/* Honour the OS setting: reveal immediately, animate nothing. Declared outside
+ * a layer so it wins regardless of cascade-layer ordering. */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal[data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, color-mix(in oklch, var(--foreground) 6%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in oklch, var(--foreground) 6%, transparent) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .bg-radial-fade {
+    background: radial-gradient(60% 60% at 50% 0%, color-mix(in oklch, var(--color-gold-500) 18%, transparent), transparent 70%);
+  }
+  .glass {
+    @apply bg-background/70 backdrop-blur-xl border border-border/60 supports-[backdrop-filter]:bg-background/60;
+  }
+}
