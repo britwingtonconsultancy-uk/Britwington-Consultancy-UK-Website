@@ -35,13 +35,18 @@ export function PageHero({
       <Container className="relative pb-16 pt-28 sm:pb-20 sm:pt-32 lg:pb-24 lg:pt-36">
         <Breadcrumbs items={breadcrumbs} tone="contrast" className="mb-10" />
 
+        {/* `min-w-0` lets these columns shrink below their min-content width.
+            Grid items default to `min-width: auto`, and an aside containing
+            truncated or long unbroken text would otherwise widen the single
+            mobile column and push the H1 outside the viewport, where the
+            section's `overflow-hidden` silently clips it. */}
         <div
           className={cn(
             "grid items-start gap-12",
             aside ? "lg:grid-cols-[1.35fr_1fr] lg:gap-16" : "max-w-3xl"
           )}
         >
-          <div className="flex flex-col gap-6">
+          <div className="flex min-w-0 flex-col gap-6">
             {eyebrow ? (
               <Reveal>
                 <Eyebrow tone="contrast">{eyebrow}</Eyebrow>
@@ -68,7 +73,7 @@ export function PageHero({
           </div>
 
           {aside ? (
-            <Reveal direction="left" delay={0.2}>
+            <Reveal direction="left" delay={0.2} className="min-w-0">
               {aside}
             </Reveal>
           ) : null}

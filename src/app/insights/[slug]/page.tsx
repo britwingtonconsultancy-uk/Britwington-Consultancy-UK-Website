@@ -184,7 +184,7 @@ export default async function InsightPage({ params }: Props) {
                 <p className="text-sm leading-relaxed text-muted-foreground">
                   This article is general guidance and does not constitute legal
                   or immigration advice. Requirements set by regulators and
-                  immigration authorities change over time — always confirm the
+                  immigration authorities change over time, always confirm the
                   current position with the relevant body before acting.
                 </p>
               </aside>

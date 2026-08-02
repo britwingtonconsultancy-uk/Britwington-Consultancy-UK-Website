@@ -20,9 +20,16 @@ export function HomeHero() {
       <Aurora variant="dark" />
 
       <Container className="relative pb-24 pt-32 sm:pb-28 sm:pt-40 lg:pb-32 lg:pt-44">
+        {/* `min-w-0` on both columns is load-bearing. Grid items default to
+            `min-width: auto`, so they refuse to shrink below their min-content
+            width, and the regulator card contains truncated text whose
+            min-content is ~460px. Without this the single mobile column is
+            sized to 460px and the headline is clipped by the section's
+            `overflow-hidden`. Desktop is unaffected: the columns are wider than
+            their content there, so the floor never binds. */}
         <div className="grid items-center gap-16 lg:grid-cols-[1.25fr_1fr] lg:gap-20">
           {/* ------------------------------------------------- headline */}
-          <div className="flex flex-col gap-7">
+          <div className="flex min-w-0 flex-col gap-7">
             <Reveal>
               <Eyebrow tone="contrast">United Kingdom · Ireland</Eyebrow>
             </Reveal>
@@ -91,7 +98,7 @@ export function HomeHero() {
           </div>
 
           {/* -------------------------------------------- regulator card */}
-          <Reveal direction="left" delay={0.2}>
+          <Reveal direction="left" delay={0.2} className="min-w-0">
             <div className="relative rounded-3xl border border-white/10 bg-white/[0.04] p-7 backdrop-blur-sm sm:p-8">
               <div
                 aria-hidden="true"
@@ -102,7 +109,7 @@ export function HomeHero() {
                 The regulators we work with
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-navy-200">
-                Your profession determines which body assesses you — and that
+                Your profession determines which body assesses you, and that
                 shapes everything that follows.
               </p>
 

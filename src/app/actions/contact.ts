@@ -44,7 +44,7 @@ export async function submitConsultation(
 
   // Honeypot tripped — respond exactly like a success so bots learn nothing.
   if (parsed.data.company) {
-    return { status: "success", message: "Thank you — your enquiry has been received." };
+    return { status: "success", message: "Thank you. Your enquiry has been received." };
   }
 
   const limit = await checkRateLimit(`consultation:${await clientKey()}`, {
@@ -73,7 +73,7 @@ export async function submitConsultation(
 
   return {
     status: "success",
-    message: "Thank you — your enquiry has been received.",
+    message: "Thank you. Your enquiry has been received.",
   };
 }
 

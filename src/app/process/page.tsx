@@ -13,13 +13,13 @@ import { Icon } from "@/components/common/icon";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 
 export const metadata: Metadata = {
-  title: "How It Works — Your Route, Step by Step",
+  title: "How It Works: Your Route, Step by Step",
   description:
     "How Britwington Consultancy sequences registration, recruitment and visa applications so nothing in your timeline waits on something it did not need to.",
   alternates: { canonical: "/process" },
   openGraph: {
     url: "/process",
-    title: "How It Works — Registration, Recruitment & Visas in Sequence",
+    title: "How It Works: Registration, Recruitment & Visas in Sequence",
     description:
       "The order matters more than any individual application. Here is how the stages fit together.",
   },
@@ -105,7 +105,7 @@ export default function ProcessPage() {
                 eyebrow="Your journey"
                 tone="contrast"
                 title="From first conversation to first shift"
-                description="Seven stages. Not every candidate needs all of them, and the emphasis shifts depending on your profession and route — but this is the shape of it."
+                description="Seven stages. Not every candidate needs all of them, and the emphasis shifts depending on your profession and route, but this is the shape of it."
               />
 
               <Reveal delay={0.15} className="mt-9">

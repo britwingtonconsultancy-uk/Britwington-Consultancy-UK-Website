@@ -13,7 +13,7 @@ import { faqCategories } from "@/lib/data/faq";
 import { FaqJsonLd } from "@/components/seo/json-ld";
 
 export const metadata: Metadata = {
-  title: "Contact Us — Request a Free Consultation",
+  title: "Contact Us: Request a Free Consultation",
   description:
     "Request a free consultation about HCPC, NMC, GMC or CORU registration, healthcare recruitment in the UK and Ireland, or your visa route.",
   alternates: { canonical: "/contact" },
@@ -52,7 +52,7 @@ const CONTACT_DETAILS = [
     label: "Response time",
     value: "Within one working day",
     href: null,
-    note: "We work across time zones — tell us when suits you for a call.",
+    note: "We work across time zones. Tell us when suits you for a call.",
   },
 ];
 
@@ -79,7 +79,7 @@ export default async function ContactPage({ searchParams }: Props) {
       <PageHero
         eyebrow="Contact"
         title="Tell us where you are, and we'll tell you what's realistic"
-        description="A first conversation costs nothing and commits you to nothing. Share your profession, your qualification and where you'd like to end up — we'll map the routes genuinely open to you, including any we'd advise against."
+        description="A first conversation costs nothing and commits you to nothing. Share your profession, your qualification and where you'd like to end up. We'll map the routes genuinely open to you, including any we'd advise against."
         breadcrumbs={[{ label: "Contact", href: "/contact" }]}
       />
 

@@ -20,20 +20,20 @@ export const audiences: Audience[] = [
     heroEyebrow: "For nurses & midwives",
     heroHeadline: "From your first application to your first shift",
     heroSubheadline:
-      "Nursing and midwifery is the most heavily recruited healthcare field in both the UK and Ireland — and the most tightly regulated. We guide you through registration, placement and your visa in the right order.",
+      "Nursing and midwifery is the most heavily recruited healthcare field in both the UK and Ireland, and the most tightly regulated. We guide you through registration, placement and your visa in the right order.",
     intro: [
       "Nurses and midwives are regulated by the Nursing and Midwifery Council in the UK and by CORU-aligned arrangements in Ireland. Both routes assess your qualification, your recent clinical practice and your English language proficiency, and both can require competence testing depending on where you trained.",
-      "The process has more moving parts than most professions: an application, document verification, English testing, health and character declarations, and — for many overseas-trained nurses in the UK — a two-part Test of Competence. Each stage depends on the one before it, which is why sequencing matters so much.",
+      "The process has more moving parts than most professions: an application, document verification, English testing, health and character declarations, and (for many overseas-trained nurses in the UK) a two-part Test of Competence. Each stage depends on the one before it, which is why sequencing matters so much.",
     ],
     regulators: [
       {
         abbr: "NMC",
-        label: "Nursing and Midwifery Council — United Kingdom",
+        label: "Nursing and Midwifery Council, United Kingdom",
         href: "/services/nmc-registration",
       },
       {
         abbr: "CORU",
-        label: "Health and social care regulation — Ireland",
+        label: "Health and social care regulation, Ireland",
         href: "/services/coru-registration",
       },
     ],
@@ -46,7 +46,7 @@ export const audiences: Audience[] = [
       {
         title: "English language evidence",
         description:
-          "IELTS or OET to the standard your regulator requires — often the stage that determines how quickly everything else can move.",
+          "IELTS or OET to the standard your regulator requires, often the stage that determines how quickly everything else can move.",
       },
       {
         title: "Registration application",
@@ -107,7 +107,7 @@ export const audiences: Audience[] = [
       {
         question: "Can I apply to both the UK and Ireland at the same time?",
         answer:
-          "You can, though the two are separate applications to separate regulators with separate fees and evidence requirements. We usually recommend deciding on a primary destination first — that is exactly what our career guidance conversation is for.",
+          "You can, though the two are separate applications to separate regulators with separate fees and evidence requirements. We usually recommend deciding on a primary destination first. That is exactly what our career guidance conversation is for.",
       },
       {
         question: "Is IELTS or OET better for nurses?",
@@ -137,7 +137,7 @@ export const audiences: Audience[] = [
     regulators: [
       {
         abbr: "GMC",
-        label: "General Medical Council — United Kingdom",
+        label: "General Medical Council, United Kingdom",
         href: "/services/gmc-registration",
       },
     ],
@@ -160,7 +160,7 @@ export const audiences: Audience[] = [
       {
         title: "Application and verification",
         description:
-          "Your qualification and employment history are verified directly with your medical school and former employers — a stage that stalls without preparation.",
+          "Your qualification and employment history are verified directly with your medical school and former employers. A stage that stalls without preparation.",
       },
       {
         title: "Registration and licence to practise",
@@ -211,7 +211,7 @@ export const audiences: Audience[] = [
       {
         question: "How long does GMC registration take?",
         answer:
-          "It varies considerably by route and by how quickly your medical school and former employers respond to verification requests. The stages within your control — complete documentation, correct evidence, timely English testing — are where preparation makes the most difference.",
+          "It varies considerably by route and by how quickly your medical school and former employers respond to verification requests. The stages within your control (complete documentation, correct evidence, timely English testing) are where preparation makes the most difference.",
       },
       {
         question: "Can I start applying for jobs before I am registered?",
@@ -233,7 +233,7 @@ export const audiences: Audience[] = [
     heroEyebrow: "For allied health professionals",
     heroHeadline: "Specialist routes for specialist professions",
     heroSubheadline:
-      "Physiotherapy, radiography, biomedical science, occupational therapy, dietetics, speech and language therapy, paramedic practice — each is assessed against its own standards. Generic advice does not serve any of them well.",
+      "Physiotherapy, radiography, biomedical science, occupational therapy, dietetics, speech and language therapy, paramedic practice. Each is assessed against its own standards. Generic advice does not serve any of them well.",
     intro: [
       "Allied health professions are regulated by the Health and Care Professions Council in the UK and by CORU in Ireland. Both regulators protect professional titles: you cannot practise under a protected title, or in most cases be employed in the role at all, until you are on the register.",
       "What makes these professions distinct is that assessment is profession-specific. The standards of proficiency for a radiographer are not the standards for a dietitian, and an application that reads as generic will attract requests for further information. Evidencing your training and clinical experience against the correct standards is the substance of a strong application.",
@@ -241,12 +241,12 @@ export const audiences: Audience[] = [
     regulators: [
       {
         abbr: "HCPC",
-        label: "Health and Care Professions Council — United Kingdom",
+        label: "Health and Care Professions Council, United Kingdom",
         href: "/services/hcpc-registration",
       },
       {
         abbr: "CORU",
-        label: "Health and social care regulation — Ireland",
+        label: "Health and social care regulation, Ireland",
         href: "/services/coru-registration",
       },
     ],
@@ -286,7 +286,7 @@ export const audiences: Audience[] = [
       {
         title: "Protected titles are legally enforced",
         description:
-          "Using a protected title without registration is an offence in both jurisdictions. Registration is not a formality — it is the precondition for practising.",
+          "Using a protected title without registration is an offence in both jurisdictions. Registration is not a formality. It is the precondition for practising.",
       },
       {
         title: "Assessment is profession-specific",
@@ -320,7 +320,7 @@ export const audiences: Audience[] = [
       {
         question: "Is CORU registration easier than HCPC?",
         answer:
-          "Neither is straightforwardly easier — they are different. The requirements, evidence and assessment criteria vary by profession and by registration board, and a profession that is well served by one route may face a longer path through the other.",
+          "Neither is straightforwardly easier. They are different. The requirements, evidence and assessment criteria vary by profession and by registration board, and a profession that is well served by one route may face a longer path through the other.",
       },
       {
         question: "What happens if my qualification is not assessed as equivalent?",
@@ -342,7 +342,7 @@ export const audiences: Audience[] = [
     heroEyebrow: "For healthcare students",
     heroHeadline: "Choose the course that leads where you want to go",
     heroSubheadline:
-      "A study route into the UK or Ireland can be the strongest long-term path into a healthcare career — but only if the course you choose supports the registration you will eventually need.",
+      "A study route into the UK or Ireland can be the strongest long-term path into a healthcare career, but only if the course you choose supports the registration you will eventually need.",
     intro: [
       "Studying in the UK or Ireland gives you local qualifications, local clinical exposure and a much shorter path to professional registration than most international routes. It is also a significant financial commitment, and the value of that commitment depends heavily on the course you choose.",
       "The decision that matters most is made before you apply: whether your intended course is recognised by the regulator for the profession you want to enter. A course that does not support your eventual registration can leave you qualified but unable to practise in your chosen role. We help you look ahead to that before you commit.",
@@ -350,17 +350,17 @@ export const audiences: Audience[] = [
     regulators: [
       {
         abbr: "HCPC",
-        label: "For allied health professions — United Kingdom",
+        label: "For allied health professions, United Kingdom",
         href: "/services/hcpc-registration",
       },
       {
         abbr: "NMC",
-        label: "For nursing and midwifery — United Kingdom",
+        label: "For nursing and midwifery, United Kingdom",
         href: "/services/nmc-registration",
       },
       {
         abbr: "CORU",
-        label: "For health and social care — Ireland",
+        label: "For health and social care, Ireland",
         href: "/services/coru-registration",
       },
     ],
@@ -378,7 +378,7 @@ export const audiences: Audience[] = [
       {
         title: "Offer and acceptance",
         description:
-          "Secure your offer and the confirmation document your visa route needs — a CAS in the UK, or proof of enrolment in Ireland.",
+          "Secure your offer and the confirmation document your visa route needs. A CAS in the UK, or proof of enrolment in Ireland.",
       },
       {
         title: "Financial and insurance evidence",
@@ -393,7 +393,7 @@ export const audiences: Audience[] = [
       {
         title: "Planning your route to registration",
         description:
-          "Before you graduate, map how your qualification converts into registration and a work route — well ahead of your course ending.",
+          "Before you graduate, map how your qualification converts into registration and a work route, well ahead of your course ending.",
       },
     ],
     considerations: [
@@ -434,7 +434,7 @@ export const audiences: Audience[] = [
       {
         question: "Can I work while I study?",
         answer:
-          "Most students on both routes can work part-time during term and, in the UK, full-time during holidays — subject to conditions set by the immigration authority and your course level. Confirm the conditions attached to your specific permission.",
+          "Most students on both routes can work part-time during term and, in the UK, full-time during holidays, subject to conditions set by the immigration authority and your course level. Confirm the conditions attached to your specific permission.",
       },
       {
         question: "Can I switch to a work visa after I graduate?",

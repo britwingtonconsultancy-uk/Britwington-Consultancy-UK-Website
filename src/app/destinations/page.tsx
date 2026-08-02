@@ -11,7 +11,7 @@ import { Icon } from "@/components/common/icon";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
 
 export const metadata: Metadata = {
-  title: "Destinations — UK & Ireland Healthcare Careers",
+  title: "Destinations: UK & Ireland Healthcare Careers",
   description:
     "Compare healthcare careers in the United Kingdom and Ireland: regulators, registration routes, visa options and what actually differs between the two systems.",
   alternates: { canonical: "/destinations" },
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     url: "/destinations",
     title: "UK vs Ireland for Healthcare Professionals",
     description:
-      "Two countries, two regulatory systems, two immigration routes — compared honestly.",
+      "Two countries, two regulatory systems, two immigration routes, compared honestly.",
   },
 };
 
@@ -71,7 +71,7 @@ export default function DestinationsPage() {
                           <li key={regulator.abbr} className="text-sm text-foreground">
                             <span className="font-semibold">{regulator.abbr}</span>{" "}
                             <span className="text-muted-foreground">
-                              — {regulator.name}
+                              ({regulator.name})
                             </span>
                           </li>
                         ))}

@@ -10,7 +10,7 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Reveal } from "@/components/motion/reveal";
 
 export const metadata: Metadata = {
-  title: "Thank You — We've Received Your Enquiry",
+  title: "Thank You for Your Enquiry",
   description:
     "Your enquiry has reached Britwington Consultancy UK Ltd. We aim to respond within one working day.",
   alternates: { canonical: "/thank-you" },
@@ -28,7 +28,7 @@ const NEXT_STEPS = [
   {
     title: "We reply with something useful",
     description:
-      "Not a brochure — an assessment of the routes genuinely open to you and what the sensible first step is, usually within one working day.",
+      "Not a brochure. An assessment of the routes genuinely open to you and what the sensible first step is, usually within one working day.",
   },
   {
     title: "You decide what happens next",
@@ -55,7 +55,7 @@ export default function ThankYouPage() {
 
             <Reveal delay={0.08}>
               <h1 className="mt-8 text-balance font-display text-4xl leading-[1.1] tracking-[-0.025em] text-white sm:text-5xl">
-                Thank you — your enquiry has reached us
+                Thank you. Your enquiry has reached us
               </h1>
             </Reveal>
 

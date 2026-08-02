@@ -11,13 +11,13 @@ import { Icon } from "@/components/common/icon";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
 
 export const metadata: Metadata = {
-  title: "Who We Help — Nurses, Doctors, AHPs & Students",
+  title: "Who We Help: Nurses, Doctors, AHPs & Students",
   description:
-    "Registration, recruitment and visa guidance shaped around your profession — for nurses and midwives, doctors, allied health professionals and healthcare students.",
+    "Registration, recruitment and visa guidance shaped around your profession, for nurses and midwives, doctors, allied health professionals and healthcare students.",
   alternates: { canonical: "/who-we-help" },
   openGraph: {
     url: "/who-we-help",
-    title: "Who We Help — Healthcare Professionals in the UK & Ireland",
+    title: "Who We Help: Healthcare Professionals in the UK & Ireland",
     description:
       "Guidance shaped around your profession, because a radiographer and a general practitioner face entirely different routes.",
   },

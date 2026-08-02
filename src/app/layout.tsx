@@ -25,7 +25,7 @@ const fraunces = Fraunces({
   axes: ["SOFT", "WONK", "opsz"],
 });
 
-const DEFAULT_TITLE = `${company.legalName} | Healthcare Registration, Recruitment & Visas — UK & Ireland`;
+const DEFAULT_TITLE = `${company.legalName} | Healthcare Registration, Recruitment & Visas, UK & Ireland`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(company.siteUrl),

@@ -26,7 +26,7 @@ export function Logo({
         "group inline-flex items-center gap-3 rounded-lg outline-none focus-visible:ring-3 focus-visible:ring-gold-500/50",
         className
       )}
-      aria-label={`${company.legalName} — home`}
+      aria-label={`${company.legalName}, home`}
     >
       <span
         aria-hidden="true"

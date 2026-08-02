@@ -16,7 +16,7 @@ export const valuePillars = [
     icon: "Target",
     title: "The right route, not the quickest sale",
     description:
-      "We assess your qualification honestly and tell you when a route is a poor fit — including when the answer is one you would rather not hear.",
+      "We assess your qualification honestly and tell you when a route is a poor fit, including when the answer is one you would rather not hear.",
   },
   {
     icon: "Compass",
@@ -51,7 +51,7 @@ export const journeySteps = [
   {
     title: "Matched to the right role",
     description:
-      "We introduce opportunities that fit your registration, specialism and goals — with the employer, location and terms set out before you decide anything.",
+      "We introduce opportunities that fit your registration, specialism and goals, with the employer, location and terms set out before you decide anything.",
   },
   {
     title: "Interview, prepared for the real format",
@@ -84,7 +84,7 @@ export const aboutPrinciples = [
   {
     title: "We put the terms in front of you first",
     description:
-      "Role, employer, location, contract terms and the process ahead — set out before you are asked to commit. You keep your own documents, and you can end our engagement at any point.",
+      "Role, employer, location, contract terms and the process ahead, set out before you are asked to commit. You keep your own documents, and you can end our engagement at any point.",
   },
   {
     title: "We stay accountable after the offer",

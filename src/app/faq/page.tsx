@@ -35,7 +35,7 @@ export default function FaqPage() {
       <PageHero
         eyebrow="FAQ"
         title="Straight answers to the questions that matter"
-        description="Including the ones consultancies usually avoid — what we cannot guarantee, what things cost, and how to tell whether any recruiter is legitimate."
+        description="Including the ones consultancies usually avoid, what we cannot guarantee, what things cost, and how to tell whether any recruiter is legitimate."
         breadcrumbs={[{ label: "FAQ", href: "/faq" }]}
         actions={
           <CtaLink href="/contact" variant="gold" withArrow>

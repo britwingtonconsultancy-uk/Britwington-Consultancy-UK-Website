@@ -298,7 +298,7 @@ export function ConsultationForm({
         label="Tell us about your situation"
         required
         error={errors.message}
-        hint="Your qualification, years of experience, and where you've got to so far — the more context, the more useful our reply."
+        hint="Your qualification, years of experience, and where you've got to so far. The more context, the more useful our reply."
       >
         <textarea
           {...register("message")}

@@ -274,7 +274,7 @@ export default async function ServicePage({ params }: Props) {
               <SectionHeading
                 eyebrow="Questions"
                 title={`${service.title}: common questions`}
-                description="If your question isn't answered here, ask us directly — we'd rather give you a straight answer than have you guess."
+                description="If your question isn't answered here, ask us directly. We'd rather give you a straight answer than have you guess."
               />
 
               <Reveal delay={0.15} className="mt-9">
@@ -298,7 +298,7 @@ export default async function ServicePage({ params }: Props) {
             <SectionHeading
               eyebrow="Related services"
               title="What usually comes next"
-              description="These services connect directly to this one — most journeys involve more than a single stage."
+              description="These services connect directly to this one. Most journeys involve more than a single stage."
               className="sm:max-w-2xl"
             />
 

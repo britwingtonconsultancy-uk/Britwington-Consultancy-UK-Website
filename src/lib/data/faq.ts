@@ -27,7 +27,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "Do I need to be registered already to get help finding a job?",
         answer:
-          "No. Many people come to us before registration. We can support your registration application first and move into recruitment once you are eligible to practise — in most cases the two run in parallel, with registration leading.",
+          "No. Many people come to us before registration. We can support your registration application first and move into recruitment once you are eligible to practise, in most cases the two run in parallel, with registration leading.",
       },
       {
         question: "Which countries do you cover?",
@@ -42,7 +42,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "What if I am not sure which service I need?",
         answer:
-          "That is common, and it is exactly what our career guidance conversation is for. Choose 'General enquiry' on the contact form and describe your situation — working out which route fits is part of the help, not something you need to have resolved beforehand.",
+          "That is common, and it is exactly what our career guidance conversation is for. Choose 'General enquiry' on the contact form and describe your situation, working out which route fits is part of the help, not something you need to have resolved beforehand.",
       },
     ],
   },
@@ -57,7 +57,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "Do I need an English language test?",
         answer:
-          "It depends on your regulator and your training background. The HCPC generally requires evidence of English proficiency, most commonly IELTS, unless you qualify for an exemption. The GMC and NMC generally accept IELTS or OET at defined minimum scores. CORU does not apply a universal testing requirement — it depends on your registration board. Always confirm the current requirement directly with your regulator.",
+          "It depends on your regulator and your training background. The HCPC generally requires evidence of English proficiency, most commonly IELTS, unless you qualify for an exemption. The GMC and NMC generally accept IELTS or OET at defined minimum scores. CORU does not apply a universal testing requirement. It depends on your registration board. Always confirm the current requirement directly with your regulator.",
       },
       {
         question: "Do I need a master's degree to register?",
@@ -67,7 +67,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "How long does registration take?",
         answer:
-          "It varies by regulator, by profession, and by how quickly your awarding institution responds to verification requests — which is often the stage least within your control. We do not quote timelines, because doing so accurately is not possible. What we can do is remove the avoidable delays: incomplete evidence, inconsistent documents and personal statements written against the wrong standards.",
+          "It varies by regulator, by profession, and by how quickly your awarding institution responds to verification requests, which is often the stage least within your control. We do not quote timelines, because doing so accurately is not possible. What we can do is remove the avoidable delays: incomplete evidence, inconsistent documents and personal statements written against the wrong standards.",
       },
       {
         question: "Can you guarantee my registration will be approved?",
@@ -77,7 +77,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "Why not just apply directly myself?",
         answer:
-          "Many people do, and it is entirely possible. These processes have become detailed and document-heavy, and independent applications more often stall on incomplete evidence or verification steps that were not set up in advance. Our role is to reduce that risk — not to do something you could not do yourself.",
+          "Many people do, and it is entirely possible. These processes have become detailed and document-heavy, and independent applications more often stall on incomplete evidence or verification steps that were not set up in advance. Our role is to reduce that risk. Not to do something you could not do yourself.",
       },
     ],
   },
@@ -95,7 +95,7 @@ export const faqCategories: FaqCategory[] = [
         // and should not be implied when it can be asserted.
         question: "Will I be charged for your recruitment service?",
         answer:
-          "Any costs that apply to you are set out in writing before you commit to anything. You will never be asked to pay for something that has not been explained and agreed in advance, and you are free to step away at any point. If you are ever unclear about who is paying for what, ask us directly — that question always deserves a straight answer.",
+          "Any costs that apply to you are set out in writing before you commit to anything. You will never be asked to pay for something that has not been explained and agreed in advance, and you are free to step away at any point. If you are ever unclear about who is paying for what, ask us directly. That question always deserves a straight answer.",
       },
       {
         question: "What kind of employers do you work with?",
@@ -105,7 +105,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "How do I know a recruiter is legitimate?",
         answer:
-          "Ask for the company registration number and verify it yourself on the public register — ours is 16913776, registered in England and Wales. Ask who pays the recruiter and for what. Ask for the employer's name in writing. A recruiter who will not answer those questions plainly has told you what you need to know.",
+          "Ask for the company registration number and verify it yourself on the public register. Ours is 16913776, registered in England and Wales. Ask who pays the recruiter and for what. Ask for the employer's name in writing. A recruiter who will not answer those questions plainly has told you what you need to know.",
       },
       {
         question: "What happens if I change my mind?",

@@ -11,7 +11,7 @@ import { Icon } from "@/components/common/icon";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
 
 export const metadata: Metadata = {
-  title: "Services — Registration, Recruitment & Visas",
+  title: "Services: Registration, Recruitment & Visas",
   description:
     "HCPC, NMC, GMC and CORU registration, ethical recruitment across the UK and Ireland, visa guidance, interview preparation and career support.",
   alternates: { canonical: "/services" },

@@ -276,7 +276,7 @@ export default async function DestinationPage({ params }: Props) {
 
       <CtaBand
         headline={`Considering ${destination.country}?`}
-        description="Tell us your profession and qualification, and we'll set out how this route would work for you specifically — including how it compares with the alternative."
+        description="Tell us your profession and qualification, and we'll set out how this route would work for you specifically, including how it compares with the alternative."
       />
     </>
   );

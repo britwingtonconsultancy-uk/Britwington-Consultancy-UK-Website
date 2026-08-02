@@ -11,11 +11,11 @@ export const services: Service[] = [
       "End-to-end guidance for physiotherapists, radiographers, biomedical scientists, paramedics and other allied health professionals seeking HCPC registration.",
     seoTitle: "HCPC Registration Support for the UK",
     seoDescription:
-      "HCPC registration support for physiotherapists, radiographers, biomedical scientists and paramedics — eligibility, documentation and application guidance.",
+      "HCPC registration support for physiotherapists, radiographers, biomedical scientists and paramedics, covering eligibility, documentation and application guidance.",
     heroEyebrow: "UK Registration",
     heroHeadline: "HCPC registration, handled with precision",
     heroSubheadline:
-      "HCPC registration is a legal precondition for practising in the UK across the allied health and science professions it regulates. We guide you through every stage — from eligibility to approval.",
+      "HCPC registration is a legal precondition for practising in the UK across the allied health and science professions it regulates. We guide you through every stage, from eligibility to approval.",
     overviewHeading: "What is HCPC registration?",
     overview: [
       "The Health and Care Professions Council (HCPC) is the UK's statutory regulator for a wide range of allied health and science professions. Registration confirms that a professional meets the HCPC's standards of proficiency, education, training and conduct.",
@@ -90,7 +90,7 @@ export const services: Service[] = [
       {
         question: "How long does the process take?",
         answer:
-          "Timelines vary by profession and application volume at HCPC. We help you avoid the most common causes of delay — incomplete documentation and unclear personal statements — so your application moves as smoothly as possible.",
+          "Timelines vary by profession and application volume at HCPC. We help you avoid the most common causes of delay (incomplete documentation and unclear personal statements), so your application moves as smoothly as possible.",
       },
       {
         question: "Can Britwington guarantee approval?",
@@ -100,7 +100,7 @@ export const services: Service[] = [
     ],
     ctaHeadline: "Start your HCPC registration with confidence",
     ctaSubheadline:
-      "Tell us about your profession and background — we'll map out exactly what your application needs.",
+      "Tell us about your profession and background, we'll map out exactly what your application needs.",
   },
 
   // ---------------------------------------------------------------- CORU
@@ -113,7 +113,7 @@ export const services: Service[] = [
       "Comprehensive support for health and social care professionals seeking CORU registration to practise in Ireland.",
     seoTitle: "CORU Registration Support for Ireland",
     seoDescription:
-      "CORU registration support for Ireland — eligibility, documentation, application and qualification verification for health and social care professionals.",
+      "CORU registration support for Ireland, covering eligibility, documentation, application and qualification verification for health and social care professionals.",
     heroEyebrow: "Ireland Registration",
     heroHeadline: "CORU registration, guided step by step",
     heroSubheadline:
@@ -159,7 +159,7 @@ export const services: Service[] = [
       {
         title: "Documentation verification",
         description:
-          "CORU verifies your qualifications directly with your awarding institution — we help you prepare for this step in advance.",
+          "CORU verifies your qualifications directly with your awarding institution. We help you prepare for this step in advance.",
       },
       {
         title: "Fee payment",
@@ -182,7 +182,7 @@ export const services: Service[] = [
       {
         question: "Is IELTS required for CORU registration?",
         answer:
-          "Unlike HCPC, CORU does not universally require an English language test — requirements depend on your specific registration board and qualification background.",
+          "Unlike HCPC, CORU does not universally require an English language test, requirements depend on your specific registration board and qualification background.",
       },
       {
         question: "Which professions does CORU regulate?",
@@ -210,7 +210,7 @@ export const services: Service[] = [
       "Guidance through General Medical Council registration and licensing for international physicians seeking to practise medicine in the UK.",
     seoTitle: "GMC Registration for International Doctors",
     seoDescription:
-      "Support for international medical graduates pursuing GMC registration in the UK — eligibility, English testing, documentation and application guidance.",
+      "Support for international medical graduates pursuing GMC registration in the UK, covering eligibility, English testing, documentation and application guidance.",
     heroEyebrow: "UK Registration",
     heroHeadline: "GMC registration for international doctors",
     heroSubheadline:
@@ -289,7 +289,7 @@ export const services: Service[] = [
       {
         question: "Is a postgraduate degree required?",
         answer:
-          "No — a postgraduate qualification is not a mandatory requirement for GMC registration itself, though it may strengthen certain job applications.",
+          "No. A postgraduate qualification is not a mandatory requirement for GMC registration itself, though it may strengthen certain job applications.",
       },
       {
         question: "What English tests does GMC accept?",
@@ -312,7 +312,7 @@ export const services: Service[] = [
       "Support for nurses and midwives seeking Nursing and Midwifery Council registration to practise across the UK.",
     seoTitle: "NMC Registration Support for Nurses & Midwives",
     seoDescription:
-      "Guidance through NMC registration for international nurses and midwives — eligibility, documentation, competence testing and application support.",
+      "Guidance through NMC registration for international nurses and midwives, covering eligibility, documentation, competence testing and application support.",
     heroEyebrow: "UK Registration",
     heroHeadline: "NMC registration for nurses and midwives",
     heroSubheadline:
@@ -320,13 +320,13 @@ export const services: Service[] = [
     overviewHeading: "What is NMC registration?",
     overview: [
       "The NMC is the regulatory body for nurses, midwives and nursing associates across the UK, responsible for setting education standards and maintaining the professional register.",
-      "International applicants generally need to evidence their nursing or midwifery qualification, clinical experience, English language proficiency, and — depending on route — pass computer-based and clinical competency assessments before being admitted to the register.",
+      "International applicants generally need to evidence their nursing or midwifery qualification, clinical experience, English language proficiency, and (depending on route) pass computer-based and clinical competency assessments before being admitted to the register.",
     ],
     benefits: [
       {
         title: "Full-process guidance",
         description:
-          "Support across every stage — from initial eligibility through to computer-based and clinical assessments.",
+          "Support across every stage, from initial eligibility through to computer-based and clinical assessments.",
       },
       {
         title: "Document preparation",
@@ -391,12 +391,12 @@ export const services: Service[] = [
       {
         question: "What is the NMC Test of Competence?",
         answer:
-          "It's a two-part assessment — a computer-based test and an objective structured clinical examination (OSCE) — required for many overseas-trained nurses and midwives as part of registration.",
+          "It's a two-part assessment, a computer-based test plus an objective structured clinical examination (OSCE), required for many overseas-trained nurses and midwives as part of registration.",
       },
       {
         question: "Do all applicants need to sit the OSCE?",
         answer:
-          "Not necessarily — this depends on your qualification, training country and chosen registration route. We help you confirm which requirements apply to you.",
+          "Not necessarily. This depends on your qualification, training country and chosen registration route. We help you confirm which requirements apply to you.",
       },
       {
         question: "How is clinical experience evidenced?",
@@ -423,11 +423,11 @@ export const services: Service[] = [
     heroEyebrow: "Recruitment",
     heroHeadline: "Healthcare careers, placed ethically",
     heroSubheadline:
-      "We connect registered healthcare professionals with employers across the UK and Ireland — without ever charging candidates a recruitment or placement fee.",
+      "We connect registered healthcare professionals with employers across the UK and Ireland, with the role, the employer and the terms set out in writing before you commit to anything.",
     overviewHeading: "How our recruitment service works",
     overview: [
       "Britwington Consultancy is engaged by healthcare employers across the United Kingdom and Ireland to find qualified, registered professionals. That relationship is disclosed to you at the outset rather than left implicit, so you always know who is paying us and for what.",
-      "Recruitment sits alongside registration and visa support rather than separately from it. Most placements depend on a registration being in place or clearly in progress, and on a visa route that matches the offer — which is why we sequence all three together.",
+      "Recruitment sits alongside registration and visa support rather than separately from it. Most placements depend on a registration being in place or clearly in progress, and on a visa route that matches the offer, which is why we sequence all three together.",
     ],
     benefits: [
       {
@@ -443,12 +443,12 @@ export const services: Service[] = [
       {
         title: "Support beyond placement",
         description:
-          "Our involvement doesn't end at your offer letter — we stay available through onboarding and beyond.",
+          "Our involvement doesn't end at your offer letter. We stay available through onboarding and beyond.",
       },
       {
         title: "Ethical, code-aligned practice",
         description:
-          "We are specific about how we work and what we will never ask of you — see our Ethical Recruitment commitments in full.",
+          "We are specific about how we work and what we will never ask of you, see our Ethical Recruitment commitments in full.",
       },
     ],
     process: [
@@ -470,7 +470,7 @@ export const services: Service[] = [
       {
         title: "Interview coordination",
         description:
-          "We arrange interviews and prepare you thoroughly — see our Interview Preparation service for more detail.",
+          "We arrange interviews and prepare you thoroughly, see our Interview Preparation service for more detail.",
       },
       {
         title: "Offer & onboarding support",
@@ -489,12 +489,12 @@ export const services: Service[] = [
         // state it here plainly. See docs/CONTENT-REVIEW.md.
         question: "What will this cost me?",
         answer:
-          "Any costs that apply to you are set out in writing before you commit to anything, and you will never be asked to pay for something that has not been explained and agreed in advance. If you are ever unclear about who is paying for what, ask us directly — that question always deserves a straight answer.",
+          "Any costs that apply to you are set out in writing before you commit to anything, and you will never be asked to pay for something that has not been explained and agreed in advance. If you are ever unclear about who is paying for what, ask us directly. That question always deserves a straight answer.",
       },
       {
         question: "Do I need to already be registered with HCPC, CORU, GMC or NMC?",
         answer:
-          "Not necessarily — we can support your registration application first, then move into recruitment once you're eligible to practise. In most cases the two run in parallel, with registration leading.",
+          "Not necessarily. We can support your registration application first, then move into recruitment once you're eligible to practise. In most cases the two run in parallel, with registration leading.",
       },
       {
         question: "Which employers do you work with?",
@@ -522,15 +522,15 @@ export const services: Service[] = [
       "Focused coaching to help healthcare professionals present their skills and experience with confidence for UK and Ireland interviews.",
     seoTitle: "Healthcare Interview Preparation",
     seoDescription:
-      "Interview coaching for healthcare roles in the UK and Ireland — mock interviews, clinical scenarios and values-based question practice.",
+      "Interview coaching for healthcare roles in the UK and Ireland, mock interviews, clinical scenarios and values-based question practice.",
     heroEyebrow: "Recruitment",
     heroHeadline: "Walk into your interview prepared",
     heroSubheadline:
-      "A strong CV opens the door — a confident interview gets you through it. We help healthcare professionals prepare for UK and Ireland interviews with clarity and confidence.",
+      "A strong CV opens the door. A confident interview gets you through it. We help healthcare professionals prepare for UK and Ireland interviews with clarity and confidence.",
     overviewHeading: "What our interview preparation covers",
     overview: [
       "Healthcare interviews in the UK and Ireland often combine competency-based questions, clinical scenarios and values-based assessment specific to the NHS or HSE. Many strong candidates underperform simply because they haven't prepared for this particular format.",
-      "We work with you before your interview to build familiarity with what to expect, how to structure your answers, and how to speak confidently about your clinical experience — so your interview reflects your true capability.",
+      "We work with you before your interview to build familiarity with what to expect, how to structure your answers, and how to speak confidently about your clinical experience, so your interview reflects your true capability.",
     ],
     benefits: [
       {
@@ -551,7 +551,7 @@ export const services: Service[] = [
       {
         title: "Confidence, not just content",
         description:
-          "We help you manage nerves and communicate clearly under pressure — as important as what you say.",
+          "We help you manage nerves and communicate clearly under pressure, as important as what you say.",
       },
     ],
     process: [
@@ -589,17 +589,17 @@ export const services: Service[] = [
       {
         question: "Is this only for doctors and nurses?",
         answer:
-          "No — we support interview preparation across all the professions we work with, including allied health roles such as physiotherapy, radiography and occupational therapy.",
+          "No. We support interview preparation across all the professions we work with, including allied health roles such as physiotherapy, radiography and occupational therapy.",
       },
       {
         question: "Can you help with values-based interview questions?",
         answer:
-          "Yes — values-based questions are common in NHS and HSE interviews, and we specifically coach how to answer them using real examples from your experience.",
+          "Yes, values-based questions are common in NHS and HSE interviews, and we specifically coach how to answer them using real examples from your experience.",
       },
       {
         question: "How soon before my interview should I start preparing?",
         answer:
-          "The earlier the better, but focused preparation can still make a meaningful difference even with short notice — get in touch and we'll work with your timeline.",
+          "The earlier the better, but focused preparation can still make a meaningful difference even with short notice, get in touch and we'll work with your timeline.",
       },
     ],
     ctaHeadline: "Prepare for your interview with expert support",
@@ -625,7 +625,7 @@ export const services: Service[] = [
     overviewHeading: "About the Critical Skills Employment Permit",
     overview: [
       "Ireland's Critical Skills Employment Permit is designed for roles on the state's Critical Skills Occupations List, including many healthcare professions in demand across the Irish health system.",
-      "The permit application is employer-linked — you'll need a confirmed job offer before applying — and requires accurate supporting documentation covering your qualifications, contract terms and identity.",
+      "The permit application is employer-linked (you'll need a confirmed job offer before applying) and requires accurate supporting documentation covering your qualifications, contract terms and identity.",
     ],
     benefits: [
       {
@@ -686,17 +686,17 @@ export const services: Service[] = [
       {
         question: "Do I need a job offer before applying?",
         answer:
-          "Yes — the Critical Skills Employment Permit is employer-linked, meaning you must have a confirmed job offer from an Irish employer before an application can be submitted.",
+          "Yes. The Critical Skills Employment Permit is employer-linked, meaning you must have a confirmed job offer from an Irish employer before an application can be submitted.",
       },
       {
         question: "Can Britwington help me find the job offer first?",
         answer:
-          "Yes — our UK & Ireland Healthcare Recruitment service can help connect you with employers, after which we support your permit application.",
+          "Yes. Our UK & Ireland Healthcare Recruitment service can help connect you with employers, after which we support your permit application.",
       },
       {
         question: "Does this apply to all healthcare roles?",
         answer:
-          "Eligibility depends on whether your specific role appears on the Critical Skills Occupations List — we'll confirm this as part of your eligibility check.",
+          "Eligibility depends on whether your specific role appears on the Critical Skills Occupations List. We'll confirm this as part of your eligibility check.",
       },
     ],
     ctaHeadline: "Ready to apply for your Critical Skills permit?",
@@ -788,12 +788,12 @@ export const services: Service[] = [
       {
         question: "Can my family come with me?",
         answer:
-          "The Health and Care Worker visa route generally allows eligible dependants to apply alongside you — we can talk through what this means for your specific situation.",
+          "The Health and Care Worker visa route generally allows eligible dependants to apply alongside you. We can talk through what this means for your specific situation.",
       },
       {
         question: "Do I need my professional registration first?",
         answer:
-          "Typically, yes — most UK health and social care employers require your relevant registration (such as NMC, HCPC or GMC) to be in place, or clearly in progress, before issuing a Certificate of Sponsorship.",
+          "Typically, yes. Most UK health and social care employers require your relevant registration (such as NMC, HCPC or GMC) to be in place, or clearly in progress, before issuing a Certificate of Sponsorship.",
       },
     ],
     ctaHeadline: "Ready to apply for your Health and Care Worker visa?",
@@ -811,7 +811,7 @@ export const services: Service[] = [
       "Comprehensive guidance through the UK Student visa application process for healthcare-related study in the UK.",
     seoTitle: "UK Student Visa Support",
     seoDescription:
-      "Guidance through the UK Student visa application process — course confirmation, financial evidence, documentation and application support.",
+      "Guidance through the UK Student visa application process, course confirmation, financial evidence, documentation and application support.",
     heroEyebrow: "UK Visa",
     heroHeadline: "Your path to studying in the UK",
     heroSubheadline:
@@ -819,7 +819,7 @@ export const services: Service[] = [
     overviewHeading: "About the UK Student visa",
     overview: [
       "The UK Student visa allows international students to study at a licensed UK education provider. Applicants need a Confirmation of Acceptance for Studies (CAS) from their institution, alongside evidence of financial means and English proficiency.",
-      "For prospective healthcare students, choosing a course and institution that supports a clear pathway toward future professional registration is an important early decision — one we're happy to talk through with you.",
+      "For prospective healthcare students, choosing a course and institution that supports a clear pathway toward future professional registration is an important early decision. One we're happy to talk through with you.",
     ],
     benefits: [
       {
@@ -885,12 +885,12 @@ export const services: Service[] = [
       {
         question: "Can I switch to a work visa after graduating?",
         answer:
-          "Many healthcare graduates are able to transition to a work-related visa route once they have a qualifying job offer — we're happy to talk through what this could look like for you.",
+          "Many healthcare graduates are able to transition to a work-related visa route once they have a qualifying job offer. We're happy to talk through what this could look like for you.",
       },
       {
         question: "Do I need a CAS before applying for the visa?",
         answer:
-          "Yes — a CAS from your UK education provider is a required part of the Student visa application.",
+          "Yes. A CAS from your UK education provider is a required part of the Student visa application.",
       },
     ],
     ctaHeadline: "Ready to start your UK study journey?",
@@ -908,7 +908,7 @@ export const services: Service[] = [
       "Guidance through the Irish student immigration permission process for those pursuing healthcare-related study in Ireland.",
     seoTitle: "Ireland Student Visa Support",
     seoDescription:
-      "Support applying for Irish student immigration permission — course confirmation, financial evidence, documentation and application guidance.",
+      "Support applying for Irish student immigration permission, course confirmation, financial evidence, documentation and application guidance.",
     heroEyebrow: "Ireland Visa",
     heroHeadline: "Your path to studying in Ireland",
     heroSubheadline:
@@ -977,17 +977,17 @@ export const services: Service[] = [
       {
         question: "Do I need to register after I arrive in Ireland?",
         answer:
-          "Students on longer courses typically need to register their immigration permission with the relevant Irish authorities shortly after arrival — we'll walk you through this step.",
+          "Students on longer courses typically need to register their immigration permission with the relevant Irish authorities shortly after arrival. We'll walk you through this step.",
       },
       {
         question: "Is medical insurance mandatory?",
         answer:
-          "Yes — private medical insurance valid in Ireland is generally a requirement for international students.",
+          "Yes, private medical insurance valid in Ireland is generally a requirement for international students.",
       },
       {
         question: "Can I work part-time while studying?",
         answer:
-          "Many student permission holders can work part-time during term, subject to conditions — we can clarify what applies to your specific course and permission type.",
+          "Many student permission holders can work part-time during term, subject to conditions. We can clarify what applies to your specific course and permission type.",
       },
     ],
     ctaHeadline: "Planning to study healthcare in Ireland?",
@@ -1009,17 +1009,17 @@ export const services: Service[] = [
     heroEyebrow: "Our commitment",
     heroHeadline: "Ethical recruitment, stated plainly",
     heroSubheadline:
-      "International healthcare recruitment has a reputation problem. Our answer is to be specific about how we work — and about what we will never ask of you.",
+      "International healthcare recruitment has a reputation problem. Our answer is to be specific about how we work, and about what we will never ask of you.",
     overviewHeading: "What ethical recruitment means to us",
     overview: [
-      "International healthcare professionals are among the most frequently exploited groups in global recruitment. Unexpected charges, contracts that differ from what was discussed, and pressure to commit before the facts are clear are all common experiences — and they are the reason many capable professionals never make the move at all.",
+      "International healthcare professionals are among the most frequently exploited groups in global recruitment. Unexpected charges, contracts that differ from what was discussed, and pressure to commit before the facts are clear are all common experiences, and they are the reason many capable professionals never make the move at all.",
       "Britwington Consultancy UK Ltd provides ethical recruitment services. In practice that means the commitments below are not aspirations we work towards; they are conditions of how we operate, and you are entitled to hold us to every one of them.",
     ],
     benefits: [
       {
         title: "Transparency before commitment",
         description:
-          "You get the full picture — role, employer, location, terms and process — before you are asked to decide anything.",
+          "You get the full picture (role, employer, location, terms and process) before you are asked to decide anything.",
       },
       {
         title: "Honest assessment of your prospects",
@@ -1046,7 +1046,7 @@ export const services: Service[] = [
       {
         title: "You see the full terms",
         description:
-          "Role, employer, location, contract terms and the process ahead — set out before you are asked to commit to anything.",
+          "Role, employer, location, contract terms and the process ahead, set out before you are asked to commit to anything.",
       },
       {
         title: "You decide at your own pace",
@@ -1061,7 +1061,7 @@ export const services: Service[] = [
     ],
     requirements: [
       "A willingness to share accurate information about your qualifications and experience",
-      "Questions — as many as you need answered before you commit to anything",
+      "Questions, as many as you need answered before you commit to anything",
     ],
     faq: [
       {
@@ -1077,7 +1077,7 @@ export const services: Service[] = [
       {
         question: "How do I check a recruiter is legitimate?",
         answer:
-          "Ask for the company registration number and verify it on the public register — ours is 16913776, registered in England and Wales. Ask exactly who pays the recruiter and for what. Ask for the employer's name in writing. A recruiter who will not answer those questions plainly is telling you something.",
+          "Ask for the company registration number and verify it on the public register. Ours is 16913776, registered in England and Wales. Ask exactly who pays the recruiter and for what. Ask for the employer's name in writing. A recruiter who will not answer those questions plainly is telling you something.",
       },
       {
         question: "Do you work with employers as well as candidates?",
@@ -1102,15 +1102,15 @@ export const services: Service[] = [
       "One-to-one guidance on which registration, recruitment and visa route actually fits your profession, qualification and long-term goals.",
     seoTitle: "Healthcare Career Guidance",
     seoDescription:
-      "Career guidance for healthcare professionals weighing the UK or Ireland — comparing registration routes, visa options and realistic timelines.",
+      "Career guidance for healthcare professionals weighing the UK or Ireland, comparing registration routes, visa options and realistic timelines.",
     heroEyebrow: "Career strategy",
     heroHeadline: "Decide your route before you commit to it",
     heroSubheadline:
-      "UK or Ireland. Registration first or job offer first. Work route or study route. These decisions shape years of your life — and they are much easier to get right at the start.",
+      "UK or Ireland. Registration first or job offer first. Work route or study route. These decisions shape years of your life, and they are much easier to get right at the start.",
     overviewHeading: "Why the first decision matters most",
     overview: [
-      "Most of the difficulty international healthcare professionals experience is not caused by any single application. It is caused by choosing a route that was never the best fit — discovering months in that a different regulator, country or visa category would have been faster, cheaper or better matched to the qualification already held.",
-      "Career guidance is the conversation that happens before any of that. We look at your profession, your qualification, your experience and what you actually want from the move, then set out the routes genuinely open to you — including the trade-offs and the ones we would advise against.",
+      "Most of the difficulty international healthcare professionals experience is not caused by any single application. It is caused by choosing a route that was never the best fit, discovering months in that a different regulator, country or visa category would have been faster, cheaper or better matched to the qualification already held.",
+      "Career guidance is the conversation that happens before any of that. We look at your profession, your qualification, your experience and what you actually want from the move, then set out the routes genuinely open to you, including the trade-offs and the ones we would advise against.",
     ],
     benefits: [
       {
@@ -1126,7 +1126,7 @@ export const services: Service[] = [
       {
         title: "Realistic timelines and costs",
         description:
-          "A clear view of what each route involves before you commit — including the stages people most often underestimate.",
+          "A clear view of what each route involves before you commit, including the stages people most often underestimate.",
       },
       {
         title: "Advice that includes the answer you may not want",
@@ -1148,7 +1148,7 @@ export const services: Service[] = [
       {
         title: "Mapping the viable routes",
         description:
-          "We set out the registration, recruitment and visa combinations genuinely available to you — and the ones that are not.",
+          "We set out the registration, recruitment and visa combinations genuinely available to you, and the ones that are not.",
       },
       {
         title: "Recommending a sequence",
@@ -1158,7 +1158,7 @@ export const services: Service[] = [
       {
         title: "Handing you a plan you own",
         description:
-          "You leave with a clear route you understand well enough to explain to someone else — whether you continue with us or not.",
+          "You leave with a clear route you understand well enough to explain to someone else, whether you continue with us or not.",
       },
     ],
     requirements: [
@@ -1176,7 +1176,7 @@ export const services: Service[] = [
       {
         question: "Do I need registration before I look for a job?",
         answer:
-          "Usually the two run in parallel rather than in sequence — most employers want your registration in place or clearly in progress before issuing sponsorship. The right balance depends on your route, which is why sequencing is part of the guidance.",
+          "Usually the two run in parallel rather than in sequence. Most employers want your registration in place or clearly in progress before issuing sponsorship. The right balance depends on your route, which is why sequencing is part of the guidance.",
       },
       {
         question: "Is this useful if I have already started an application?",

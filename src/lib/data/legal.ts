@@ -87,7 +87,7 @@ export const legalPages: LegalPage[] = [
         paragraphs: [
           "We do not sell your personal information, and we do not share it with third parties for their own marketing purposes.",
           "We share your information with prospective employers only where you have asked us to represent you, and you will know which employer before we do so.",
-          "We use service providers to operate this website and to send email — for example hosting and email delivery providers — who process information on our instructions and under contract. Where any provider is located outside the UK, appropriate safeguards are applied to that transfer.",
+          "We use service providers to operate this website and to send email (for example hosting and email delivery providers) who process information on our instructions and under contract. Where any provider is located outside the UK, appropriate safeguards are applied to that transfer.",
         ],
       },
       {
@@ -108,7 +108,7 @@ export const legalPages: LegalPage[] = [
         heading: "Cookies and analytics",
         paragraphs: [
           "This website does not set advertising or tracking cookies. Your theme preference (light or dark) is stored in your browser's local storage so the site remembers it between visits; that information stays on your device and is never sent to us.",
-          "PLACEHOLDER — if analytics or marketing tools are added to this site, this section and a cookie consent mechanism must be added before they are enabled.",
+          "PLACEHOLDER. If analytics or marketing tools are added to this site, this section and a cookie consent mechanism must be added before they are enabled.",
         ],
       },
       {
@@ -251,7 +251,7 @@ export const legalPages: LegalPage[] = [
       {
         heading: "Verifying us",
         paragraphs: [
-          `You are entitled to verify who you are dealing with, and we encourage it. ${company.legalName} is registered in England and Wales under company number ${company.registrationNumber} — you can check that on the public register yourself rather than taking our word for it.`,
+          `You are entitled to verify who you are dealing with, and we encourage it. ${company.legalName} is registered in England and Wales under company number ${company.registrationNumber}. You can check that on the public register yourself rather than taking our word for it.`,
           "Apply the same scrutiny to us that you would apply to any other recruiter. A consultancy that treats reasonable verification as an insult has told you something important about itself.",
         ],
       },
@@ -282,7 +282,7 @@ export const legalPages: LegalPage[] = [
           "Full keyboard operability, including the navigation menus, accordions and forms.",
           "Form fields with associated labels, clear error messages linked to their inputs, and errors announced to screen readers.",
           "Colour contrast tested against WCAG AA thresholds in both the light and dark themes.",
-          "Respect for the operating system's reduced-motion setting — when it is enabled, animations are removed rather than merely shortened.",
+          "Respect for the operating system's reduced-motion setting. When it is enabled, animations are removed rather than merely shortened.",
           "Text that reflows without loss of content or function at 200% zoom and on small screens.",
           "Descriptive link text, and decorative graphics hidden from assistive technology.",
         ],

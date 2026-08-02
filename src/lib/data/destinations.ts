@@ -15,13 +15,13 @@ export const destinations: Destination[] = [
     icon: "Landmark",
     seoTitle: "Working in UK Healthcare: Registration & Visas",
     seoDescription:
-      "A complete guide to building a healthcare career in the United Kingdom — HCPC, NMC and GMC registration, ethical recruitment and the Health and Care Worker visa.",
+      "A complete guide to building a healthcare career in the United Kingdom, covering HCPC, NMC and GMC registration, ethical recruitment and the Health and Care Worker visa.",
     heroEyebrow: "Destination",
     heroHeadline: "Building a healthcare career in the United Kingdom",
     heroSubheadline:
       "Three regulators, one dedicated healthcare visa route, and one of the largest healthcare employers in the world. Here is how the pieces fit together.",
     intro: [
-      "The United Kingdom recruits internationally across nursing, medicine and the allied health professions, and has a visa route created specifically for healthcare workers. For a qualified professional, it is one of the most structured routes available anywhere — provided you approach the stages in the right order.",
+      "The United Kingdom recruits internationally across nursing, medicine and the allied health professions, and has a visa route created specifically for healthcare workers. For a qualified professional, it is one of the most structured routes available anywhere, provided you approach the stages in the right order.",
       "The structure is also what makes it unforgiving. Registration, employment and immigration are three separate systems with three separate sets of requirements, and each depends on the others. An application that is strong in isolation can still stall because it arrived at the wrong point in the sequence.",
     ],
     regulators: [
@@ -29,7 +29,7 @@ export const destinations: Destination[] = [
         abbr: "HCPC",
         name: "Health and Care Professions Council",
         covers:
-          "Allied health and science professions — physiotherapy, radiography, biomedical science, occupational therapy, dietetics, paramedic practice and more.",
+          "Allied health and science professions: physiotherapy, radiography, biomedical science, occupational therapy, dietetics, paramedic practice and more.",
         href: "/services/hcpc-registration",
       },
       {
@@ -70,7 +70,7 @@ export const destinations: Destination[] = [
       {
         title: "Clear professional standards",
         description:
-          "UK regulators publish their standards of proficiency in detail. Demanding, but knowable — you can prepare against exactly what will be assessed.",
+          "UK regulators publish their standards of proficiency in detail. Demanding, but knowable. You can prepare against exactly what will be assessed.",
       },
       {
         title: "Established international pathways",
@@ -102,7 +102,7 @@ export const destinations: Destination[] = [
       {
         question: "How long does the whole process take?",
         answer:
-          "It varies by profession, regulator, and how quickly your qualification can be verified by your awarding institution. The stages within your control — complete documentation, correct evidence, early English testing — are consistently where preparation makes the largest difference.",
+          "It varies by profession, regulator, and how quickly your qualification can be verified by your awarding institution. The stages within your control (complete documentation, correct evidence, early English testing) are consistently where preparation makes the largest difference.",
       },
     ],
   },
@@ -114,14 +114,14 @@ export const destinations: Destination[] = [
     icon: "Globe2",
     seoTitle: "Working in Irish Healthcare: CORU & Visas",
     seoDescription:
-      "A complete guide to building a healthcare career in Ireland — CORU registration, ethical recruitment and the Critical Skills Employment Permit.",
+      "A complete guide to building a healthcare career in Ireland, covering CORU registration, ethical recruitment and the Critical Skills Employment Permit.",
     heroEyebrow: "Destination",
     heroHeadline: "Building a healthcare career in Ireland",
     heroSubheadline:
       "A single multi-profession regulator, an employment permit designed around skills the country is actively short of, and an English-speaking EU member state.",
     intro: [
       "Ireland regulates health and social care professions through CORU, a single multi-profession regulator organised into profession-specific registration boards. For many international professionals it is a more consolidated system than the UK's, with one organisation rather than three.",
-      "Ireland's Critical Skills Employment Permit is built around occupations the state has identified as being in demand, and a number of healthcare roles appear on that list. The permit is employer-linked, so a confirmed job offer comes before the immigration application — which shapes the order in which everything else has to happen.",
+      "Ireland's Critical Skills Employment Permit is built around occupations the state has identified as being in demand, and a number of healthcare roles appear on that list. The permit is employer-linked, so a confirmed job offer comes before the immigration application, which shapes the order in which everything else has to happen.",
     ],
     regulators: [
       {
@@ -160,7 +160,7 @@ export const destinations: Destination[] = [
       {
         title: "English-speaking EU member state",
         description:
-          "Ireland combines English-language practice with EU membership — a combination that matters for long-term mobility.",
+          "Ireland combines English-language practice with EU membership. A combination that matters for long-term mobility.",
       },
       {
         title: "No universal English test requirement",

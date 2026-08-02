@@ -150,7 +150,7 @@ export default async function AudiencePage({ params }: Props) {
                 </h2>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                   Professions overlap, and the regulator that covers your role is
-                  not always obvious — particularly across two countries. If
+                  not always obvious, particularly across two countries. If
                   you&apos;re unsure where you fit, describe your qualification
                   and we&apos;ll tell you which route applies.
                 </p>
@@ -205,7 +205,7 @@ export default async function AudiencePage({ params }: Props) {
           <SectionHeading
             eyebrow="Worth knowing"
             title="The things that catch people out"
-            description="These are the details that most often add months to a timeline — and all of them are manageable if you know about them early."
+            description="These are the details that most often add months to a timeline, and all of them are manageable if you know about them early."
           />
 
           <Stagger className="mt-12 grid gap-5 sm:grid-cols-2">

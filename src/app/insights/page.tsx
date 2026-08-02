@@ -11,7 +11,7 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { formatDate } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Insights — Guidance for Healthcare Professionals",
+  title: "Insights: Guidance for Healthcare Professionals",
   description:
     "Practical articles on registration, ethical recruitment, visa routes and careers for healthcare professionals moving to the United Kingdom and Ireland.",
   alternates: { canonical: "/insights" },
@@ -32,7 +32,7 @@ export default function InsightsPage() {
       <PageHero
         eyebrow="Insights"
         title="Practical guidance, written properly"
-        description="Detailed articles on the decisions that shape an international healthcare move — written to be genuinely useful rather than to rank for something."
+        description="Detailed articles on the decisions that shape an international healthcare move, written to be genuinely useful rather than to rank for something."
         breadcrumbs={[{ label: "Insights", href: "/insights" }]}
         actions={
           <CtaLink href="/contact" variant="gold" withArrow>
@@ -165,7 +165,7 @@ export default function InsightsPage() {
 
       <CtaBand
         headline="Have a question these articles don't cover?"
-        description="These pieces answer the questions we're asked most often. If yours isn't here, ask us directly — the answer may well become the next article."
+        description="These pieces answer the questions we're asked most often. If yours isn't here, ask us directly. The answer may well become the next article."
       />
     </>
   );

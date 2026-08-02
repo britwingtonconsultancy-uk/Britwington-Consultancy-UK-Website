@@ -23,20 +23,20 @@ export const insights: Insight[] = [
     publishedAt: "2026-01-14",
     readingMinutes: 7,
     excerpt:
-      "Most people choose a destination before they understand what the choice involves. Here is what genuinely differs between the two systems — and how to weigh it against your own qualification and circumstances.",
+      "Most people choose a destination before they understand what the choice involves. Here is what genuinely differs between the two systems, and how to weigh it against your own qualification and circumstances.",
     sections: [
       {
         heading: "Start with your regulator, not the country",
         paragraphs: [
           "The most common mistake is choosing a country first and discovering the regulatory implications afterwards. It is worth inverting that. Your profession determines which regulator assesses you, and the regulator determines almost everything about your timeline, your evidence requirements and your cost.",
           "In the United Kingdom, three bodies divide the field: the Nursing and Midwifery Council for nurses and midwives, the General Medical Council for doctors, and the Health and Care Professions Council for allied health and science professions. Ireland consolidates health and social care regulation under CORU, organised into profession-specific registration boards.",
-          "If your profession is regulated in one country and not the other, the decision has effectively been made for you. Check this first — it takes an afternoon and can save a year.",
+          "If your profession is regulated in one country and not the other, the decision has effectively been made for you. Check this first. It takes an afternoon and can save a year.",
         ],
       },
       {
         heading: "English language requirements differ meaningfully",
         paragraphs: [
-          "This is one of the clearest practical differences between the two systems. The HCPC requires evidence of English proficiency in most cases, typically through IELTS, unless you qualify for an exemption based on your training history. CORU does not apply a universal language testing requirement — whether one applies to you depends on your specific registration board and your qualification background.",
+          "This is one of the clearest practical differences between the two systems. The HCPC requires evidence of English proficiency in most cases, typically through IELTS, unless you qualify for an exemption based on your training history. CORU does not apply a universal language testing requirement. Whether one applies to you depends on your specific registration board and your qualification background.",
           "For a professional whose training was not delivered in English and who has not yet sat a test, this difference can reshape the entire timeline. Test availability, preparation time and score validity periods all sit on the critical path.",
         ],
       },
@@ -52,7 +52,7 @@ export const insights: Insight[] = [
         heading: "Sequencing matters more than either choice",
         paragraphs: [
           "Whichever destination you choose, registration and employment have to be sequenced deliberately. Most healthcare employers in both countries want your professional registration in place, or demonstrably in progress, before committing to sponsorship. That means registration usually leads, with recruitment running alongside rather than after it.",
-          "Professionals who treat these as sequential steps — complete registration entirely, then begin looking for work — often add months to their timeline unnecessarily. Professionals who treat them as fully parallel sometimes find themselves with an offer they cannot yet act on. The right balance is specific to your route.",
+          "Professionals who treat these as sequential steps (complete registration entirely, then begin looking for work) often add months to their timeline unnecessarily. Professionals who treat them as fully parallel sometimes find themselves with an offer they cannot yet act on. The right balance is specific to your route.",
         ],
       },
       {
@@ -85,7 +85,7 @@ export const insights: Insight[] = [
 
   {
     slug: "what-ethical-recruitment-should-look-like",
-    title: "What ethical recruitment should look like — and the warning signs it does not",
+    title: "What ethical recruitment should look like, and the warning signs it does not",
     seoTitle: "Ethical Recruitment: What Good Looks Like",
     description:
       "How to tell a legitimate international healthcare recruiter from one that will cost you, using questions you can ask before you commit to anything.",
@@ -109,7 +109,7 @@ export const insights: Insight[] = [
         ],
         list: [
           "Who pays you, and for what? A recruiter's income should never depend on a payment from the candidate.",
-          "What is the company registration number? Verify it on the public register yourself — do not accept a screenshot.",
+          "What is the company registration number? Verify it on the public register yourself, do not accept a screenshot.",
           "Which employer is this, by name? Vagueness about the employer's identity this late in a conversation is a warning sign.",
           "What exactly is the role, the location and the salary? Get it in writing before you decide anything.",
           "What happens if I withdraw? A legitimate process has no penalty for changing your mind.",
@@ -134,13 +134,13 @@ export const insights: Insight[] = [
         heading: "Verify independently, always",
         paragraphs: [
           "The single most useful habit is checking claims yourself rather than accepting documentation provided to you. Company registration numbers can be verified on the public register for the relevant jurisdiction. Regulator registration can be checked directly with the regulator. Employers can usually be contacted through their own published channels.",
-          "This is not cynicism — it is the ordinary due diligence any significant decision deserves. A legitimate recruiter expects it and will make verification easy.",
+          "This is not cynicism. It is the ordinary due diligence any significant decision deserves. A legitimate recruiter expects it and will make verification easy.",
         ],
       },
       {
         heading: "What to do if something feels wrong",
         paragraphs: [
-          "Raise it directly and in writing, as early as you can. Keep a record of what you were told and when. If the answers do not resolve your concern, step back — the cost of pausing is almost always lower than the cost of proceeding on terms you do not fully understand.",
+          "Raise it directly and in writing, as early as you can. Keep a record of what you were told and when. If the answers do not resolve your concern, step back. The cost of pausing is almost always lower than the cost of proceeding on terms you do not fully understand.",
           "An ethical process depends on candidates feeling able to challenge it. If asking a reasonable question changes how you are treated, you have learned what you needed to know.",
         ],
       },
@@ -161,7 +161,7 @@ export const insights: Insight[] = [
     publishedAt: "2026-03-11",
     readingMinutes: 6,
     excerpt:
-      "Regulators rarely reject strong applications outright. Far more often they pause them and request further information — and the reasons cluster around a handful of predictable gaps.",
+      "Regulators rarely reject strong applications outright. Far more often they pause them and request further information, and the reasons cluster around a handful of predictable gaps.",
     sections: [
       {
         heading: "Delay is more common than refusal",
@@ -173,7 +173,7 @@ export const insights: Insight[] = [
       {
         heading: "Verification that depends on someone else",
         paragraphs: [
-          "Regulators generally verify qualifications directly with the awarding institution rather than accepting your copies. This puts a step on your critical path that you do not control — and institutions vary enormously in how quickly they respond, particularly for graduates from many years ago.",
+          "Regulators generally verify qualifications directly with the awarding institution rather than accepting your copies. This puts a step on your critical path that you do not control, and institutions vary enormously in how quickly they respond, particularly for graduates from many years ago.",
           "Contact your institution early, before you submit, and confirm who handles verification requests and what they need. Establishing that relationship in advance is one of the highest-value things you can do.",
         ],
       },
@@ -188,7 +188,7 @@ export const insights: Insight[] = [
         heading: "Names that do not match across documents",
         paragraphs: [
           "This is more common than people expect and causes real delay. A name that appears differently across your passport, degree certificate, marriage certificate and professional references creates an identity question that has to be resolved before assessment continues.",
-          "If your documents are inconsistent — through marriage, transliteration, or a change in naming convention — gather the evidence that links them together and submit it up front rather than waiting to be asked.",
+          "If your documents are inconsistent (through marriage, transliteration, or a change in naming convention) gather the evidence that links them together and submit it up front rather than waiting to be asked.",
         ],
       },
       {
@@ -241,7 +241,7 @@ export const insights: Insight[] = [
       {
         heading: "Why strong candidates underperform",
         paragraphs: [
-          "The usual failure is answering a values question as though it were a clinical one. Asked about a time you disagreed with a colleague's decision, a candidate describes the clinical reasoning in detail and never addresses how they handled the disagreement itself — which was the entire question.",
+          "The usual failure is answering a values question as though it were a clinical one. Asked about a time you disagreed with a colleague's decision, a candidate describes the clinical reasoning in detail and never addresses how they handled the disagreement itself, which was the entire question.",
           "The second failure is abstraction. 'I always put the patient first' is not an answer. It describes an intention rather than a behaviour, and gives the panel nothing to assess.",
         ],
       },
@@ -263,7 +263,7 @@ export const insights: Insight[] = [
         heading: "Say 'I', and be willing to describe a mistake",
         paragraphs: [
           "Panels need to hear what you did, not what the team did. Describing collective action is a common habit in many working cultures, and it makes your individual contribution impossible to assess. Be specific about your own role.",
-          "Equally, a question about a mistake is not a trap. Answering it with a non-mistake reads as evasion. A real error, honestly described, followed by what you changed afterwards, is a strong answer — it demonstrates exactly the reflective practice the question is testing for.",
+          "Equally, a question about a mistake is not a trap. Answering it with a non-mistake reads as evasion. A real error, honestly described, followed by what you changed afterwards, is a strong answer. It demonstrates exactly the reflective practice the question is testing for.",
         ],
       },
       {

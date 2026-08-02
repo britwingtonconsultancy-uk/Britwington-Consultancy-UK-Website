@@ -25,11 +25,11 @@ import { HomeHero } from "@/components/home/hero";
 export const metadata: Metadata = {
   title: "Healthcare Registration, Recruitment & Visas | UK & Ireland",
   description:
-    "HCPC, NMC, GMC and CORU registration, ethical healthcare recruitment across the UK and Ireland, and visa guidance — from a UK-registered consultancy.",
+    "HCPC, NMC, GMC and CORU registration, ethical healthcare recruitment across the UK and Ireland, and visa guidance, from a UK-registered consultancy.",
   alternates: { canonical: "/" },
   openGraph: {
     url: company.siteUrl,
-    title: "Healthcare Registration, Recruitment & Visas — UK & Ireland",
+    title: "Healthcare Registration, Recruitment & Visas in the UK & Ireland",
     description:
       "Professional registration, ethical recruitment and visa guidance for healthcare professionals moving to the United Kingdom and Ireland.",
   },
@@ -50,7 +50,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Why Britwington"
             title="A consultancy that tells you what it cannot do"
-            description="International healthcare recruitment has a reputation problem. Our response is to be specific about how we work — and about what we will never ask of you."
+            description="International healthcare recruitment has a reputation problem. Our response is to be specific about how we work, and about what we will never ask of you."
           />
 
           <Stagger className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -82,7 +82,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="What we do"
               title="Three systems that depend on each other"
-              description="Registration, recruitment and immigration each have their own requirements — and each is gated by the others. Handling them together is what keeps a timeline from stalling."
+              description="Registration, recruitment and immigration each have their own requirements, and each is gated by the others. Handling them together is what keeps a timeline from stalling."
               className="lg:max-w-2xl"
             />
 
@@ -291,7 +291,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="Insights"
               title="Practical guidance, written properly"
-              description="Detailed articles on the decisions that shape an international healthcare move — written to be useful rather than to rank."
+              description="Detailed articles on the decisions that shape an international healthcare move, written to be useful rather than to rank."
               className="lg:max-w-2xl"
             />
 
@@ -345,7 +345,7 @@ export default function HomePage() {
 
       <CtaBand
         headline="Tell us where you are, and we'll tell you what's realistic"
-        description="A first conversation costs nothing and commits you to nothing. Share your profession, your qualification and where you'd like to end up — we'll map the routes genuinely open to you."
+        description="A first conversation costs nothing and commits you to nothing. Share your profession, your qualification and where you'd like to end up. We'll map the routes genuinely open to you."
       />
     </>
   );

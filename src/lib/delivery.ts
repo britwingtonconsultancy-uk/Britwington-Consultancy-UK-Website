@@ -46,7 +46,7 @@ async function sendEmail({
     // Development / preview fallback. The submission still succeeds so the full
     // journey (validation, success state, thank-you page) can be exercised.
     console.info(
-      `[delivery] RESEND_API_KEY not set — logging instead of sending.\nTo: ${to}\nSubject: ${subject}\nReply-To: ${replyTo ?? "n/a"}`
+      `[delivery] RESEND_API_KEY not set, logging instead of sending.\nTo: ${to}\nSubject: ${subject}\nReply-To: ${replyTo ?? "n/a"}`
     );
     return;
   }
@@ -114,7 +114,7 @@ export async function deliverConsultation(data: ConsultationInput) {
 
   await sendEmail({
     to: inbox,
-    subject: `Consultation request — ${data.fullName} (${topicLabel})`,
+    subject: `Consultation request from ${data.fullName} (${topicLabel})`,
     html,
     replyTo: data.email,
   });
@@ -123,7 +123,7 @@ export async function deliverConsultation(data: ConsultationInput) {
 export async function deliverNewsletterSignup(email: string) {
   await sendEmail({
     to: inbox,
-    subject: `Newsletter signup — ${email}`,
+    subject: `Newsletter signup: ${email}`,
     html: `<p style="font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px">
       New newsletter subscriber: <strong>${escapeHtml(email)}</strong>
     </p>`,

@@ -25,7 +25,7 @@ export const professions = [
 export const destinations = [
   "United Kingdom",
   "Ireland",
-  "Either — I'd like advice",
+  "Either (I'd like advice)",
 ] as const;
 
 export const consultationSchema = z.object({
@@ -33,7 +33,7 @@ export const consultationSchema = z.object({
     .string()
     .trim()
     .min(2, "Please enter your full name.")
-    .max(80, "That name looks too long — please shorten it."),
+    .max(80, "That name looks too long. Please shorten it."),
 
   email: z
     .string()
