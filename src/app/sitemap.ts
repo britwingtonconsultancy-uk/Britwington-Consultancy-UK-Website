@@ -31,11 +31,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ] satisfies MetadataRoute.Sitemap
   ).map((route) => ({ ...route, lastModified: now }));
 
+  // NZ allied health pages are the business priority, so they rank highest;
+  // pages that exist but are not featured (service.hidden) rank lower.
   const serviceRoutes: MetadataRoute.Sitemap = services.map((service) => ({
     url: url(`/services/${service.slug}`),
     lastModified: now,
     changeFrequency: "monthly",
-    priority: 0.8,
+    priority: service.hidden ? 0.5 : service.category === "new-zealand" ? 0.95 : 0.8,
   }));
 
   const audienceRoutes: MetadataRoute.Sitemap = audiences.map((audience) => ({
@@ -49,7 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: url(`/destinations/${destination.slug}`),
     lastModified: now,
     changeFrequency: "monthly",
-    priority: 0.75,
+    priority: destination.slug === "new-zealand" ? 0.9 : 0.75,
   }));
 
   const insightRoutes: MetadataRoute.Sitemap = insights.map((insight) => ({
