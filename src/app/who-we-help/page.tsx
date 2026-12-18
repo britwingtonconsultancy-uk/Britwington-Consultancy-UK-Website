@@ -13,7 +13,7 @@ import { Stagger, StaggerItem } from "@/components/motion/reveal";
 export const metadata: Metadata = {
   title: "Who We Help: Nurses, Doctors, AHPs & Students",
   description:
-    "Registration, recruitment and visa guidance shaped around your profession, for nurses and midwives, doctors, allied health professionals and healthcare students.",
+    "Registration support and free recruitment shaped around your profession: allied health professionals, nurses and midwives, doctors and students.",
   alternates: { canonical: "/who-we-help" },
   openGraph: {
     url: "/who-we-help",

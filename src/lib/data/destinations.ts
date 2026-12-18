@@ -21,18 +21,17 @@ export const destinations: Destination[] = [
       "HCPC registration",
       "NMC registration for overseas nurses",
       "GMC registration",
-      "Health and Care Worker visa",
       "healthcare jobs UK",
     ],
     seoDescription:
-      "Build a healthcare career in the UK: HCPC, NMC and GMC registration, free ethical recruitment and Health and Care Worker visa guidance.",
+      "Build a healthcare career in the UK: HCPC, NMC and GMC registration guidance and free, ethical recruitment for nurses, doctors and allied health.",
     heroEyebrow: "Destination",
     heroHeadline: "Building a healthcare career in the United Kingdom",
     heroSubheadline:
-      "Three regulators, one dedicated healthcare visa route, and one of the largest healthcare employers in the world. Here is how the pieces fit together.",
+      "Three regulators and one of the largest healthcare employers in the world. Here is how registration and recruitment fit together, and recruitment is free.",
     intro: [
-      "The United Kingdom recruits internationally across nursing, medicine and the allied health professions, and has a visa route created specifically for healthcare workers. For a qualified professional, it is one of the most structured routes available anywhere, provided you approach the stages in the right order.",
-      "The structure is also what makes it unforgiving. Registration, employment and immigration are three separate systems with three separate sets of requirements, and each depends on the others. An application that is strong in isolation can still stall because it arrived at the wrong point in the sequence.",
+      "The United Kingdom recruits internationally across nursing, medicine and the allied health professions, across NHS trusts and independent providers. For a qualified professional, it is one of the most structured routes available anywhere, provided you approach the stages in the right order.",
+      "The structure is also what makes it unforgiving. Registration and employment are separate systems with separate requirements, and each depends on the other. An application that is strong in isolation can still stall because it arrived at the wrong point in the sequence.",
     ],
     regulators: [
       {
@@ -57,25 +56,30 @@ export const destinations: Destination[] = [
         href: "/services/gmc-registration",
       },
     ],
+    routesLabel: "How we help",
+    routesEyebrow: "Our support",
+    routesTitle: "How we help you into UK healthcare",
+    routesDescription:
+      "Registration guidance with the right regulator, and free recruitment with the employer and terms set out before you decide.",
     visaRoutes: [
       {
-        title: "Health & Care Worker visa",
+        title: "Registration guidance",
         description:
-          "The dedicated route for eligible healthcare professionals with a job offer and Certificate of Sponsorship from a licensed UK employer.",
-        href: "/services/uk-health-care-worker-visa",
+          "HCPC, NMC and GMC applications prepared against the standards your regulator assesses, with verifications started early.",
+        href: "/services/hcpc-registration",
       },
       {
-        title: "UK Student visa",
+        title: "Free recruitment",
         description:
-          "For those entering UK healthcare through study, with a Confirmation of Acceptance for Studies from a licensed provider.",
-        href: "/services/uk-student-visa",
+          "Roles with UK healthcare employers, free for candidates, with interview preparation if you are shortlisted.",
+        href: "/services/healthcare-recruitment",
       },
     ],
     highlights: [
       {
-        title: "A visa route built for healthcare",
+        title: "Free recruitment, ethically",
         description:
-          "The Health and Care Worker visa exists specifically for this sector, rather than being a general work route that healthcare professionals have to fit themselves into.",
+          "We are listed on the NHS Employers Ethical Recruiters List and never charge candidates for recruitment.",
       },
       {
         title: "Clear professional standards",
@@ -95,19 +99,9 @@ export const destinations: Destination[] = [
     ],
     faq: [
       {
-        question: "Do I need registration before applying for a UK visa?",
-        answer:
-          "In practice, yes for most roles. The Health and Care Worker visa requires a Certificate of Sponsorship from a licensed employer, and most healthcare employers require your professional registration to be in place or clearly in progress before they will issue one.",
-      },
-      {
         question: "Which regulator applies to me?",
         answer:
           "It depends on your profession: the NMC for nurses and midwives, the GMC for doctors, and the HCPC for allied health and science professions. If you are unsure which covers your role, our career guidance conversation is the place to start.",
-      },
-      {
-        question: "Can my family come with me?",
-        answer:
-          "The Health and Care Worker visa route generally allows eligible dependants to apply alongside the main applicant. The specifics depend on your circumstances, and we can talk through what applies to you.",
       },
       {
         question: "How long does the whole process take?",
@@ -123,24 +117,23 @@ export const destinations: Destination[] = [
     country: "Ireland",
     icon: "Globe2",
     seoTitle: "Work in Irish Healthcare: CORU & Jobs",
-    cardTagline: "CORU · Critical Skills · Free recruitment",
+    cardTagline: "NMBI · CORU · Free recruitment",
     keywords: [
       "work in Ireland as a nurse",
       "CORU registration",
       "healthcare jobs Ireland",
-      "Critical Skills Employment Permit healthcare",
       "physiotherapy jobs Ireland",
       "move to Ireland healthcare",
     ],
     seoDescription:
-      "A complete guide to building a healthcare career in Ireland, covering CORU registration, ethical recruitment and the Critical Skills Employment Permit.",
+      "Build a healthcare career in Ireland: NMBI and CORU registration guidance and free, ethical recruitment for nurses and allied health professionals.",
     heroEyebrow: "Destination",
     heroHeadline: "Building a healthcare career in Ireland",
     heroSubheadline:
-      "A single multi-profession regulator, an employment permit designed around skills the country is actively short of, and an English-speaking EU member state.",
+      "NMBI for nurses, CORU for health and social care professions, and an English-speaking EU member state. Recruitment is free for candidates.",
     intro: [
-      "Ireland regulates health and social care professions through CORU, a single multi-profession regulator organised into profession-specific registration boards. For many international professionals it is a more consolidated system than the UK's, with one organisation rather than three.",
-      "Ireland's Critical Skills Employment Permit is built around occupations the state has identified as being in demand, and a number of healthcare roles appear on that list. The permit is employer-linked, so a confirmed job offer comes before the immigration application, which shapes the order in which everything else has to happen.",
+      "Ireland regulates nurses and midwives through NMBI, and many health and social care professions through CORU, a multi-profession regulator organised into profession-specific registration boards. For many allied health professionals it is a more consolidated system than the UK's.",
+      "Irish healthcare employers recruit internationally across nursing and the allied health professions. Registration usually leads, with recruitment running alongside it, and our recruitment is free for candidates.",
     ],
     regulators: [
       {
@@ -158,18 +151,23 @@ export const destinations: Destination[] = [
         href: "/services/coru-registration",
       },
     ],
+    routesLabel: "How we help",
+    routesEyebrow: "Our support",
+    routesTitle: "How we help you into Irish healthcare",
+    routesDescription:
+      "CORU and NMBI registration guidance, and free recruitment with Irish healthcare employers.",
     visaRoutes: [
       {
-        title: "Critical Skills Employment Permit",
+        title: "CORU registration guidance",
         description:
-          "For roles on Ireland's Critical Skills Occupations List, requiring a confirmed job offer from an Irish-registered employer.",
-        href: "/services/ireland-critical-skills-visa",
+          "Applications prepared for the correct CORU registration board, with your qualification evidence organised to specification.",
+        href: "/services/coru-registration",
       },
       {
-        title: "Ireland Student visa",
+        title: "Free recruitment",
         description:
-          "For those entering Irish healthcare through study, with enrolment at a recognised provider and the required medical insurance.",
-        href: "/services/ireland-student-visa",
+          "Roles with Irish healthcare employers, free for candidates, with interview preparation if you are shortlisted.",
+        href: "/services/healthcare-recruitment",
       },
     ],
     highlights: [
@@ -179,9 +177,9 @@ export const destinations: Destination[] = [
           "CORU covers multiple health and social care professions through profession-specific boards, which makes the regulatory landscape simpler to navigate.",
       },
       {
-        title: "A permit built around demand",
+        title: "Free, ethical recruitment",
         description:
-          "The Critical Skills Employment Permit is designed for occupations Ireland is actively short of, several of which are in healthcare.",
+          "We are listed on the NHS Employers Ethical Recruiters List and never charge candidates for recruitment.",
       },
       {
         title: "English-speaking EU member state",
@@ -196,11 +194,6 @@ export const destinations: Destination[] = [
     ],
     faq: [
       {
-        question: "Do I need a job offer before applying to work in Ireland?",
-        answer:
-          "For the Critical Skills Employment Permit, yes. The permit is employer-linked, so a confirmed job offer from an Irish-registered employer has to be in place before the application can be submitted.",
-      },
-      {
         question: "Is CORU registration required before I can be employed?",
         answer:
           "For professions with protected titles, registration is a legal precondition for practising in the role. Timing between registration and employment depends on your profession, and is something we sequence with you.",
@@ -210,11 +203,6 @@ export const destinations: Destination[] = [
         answer:
           "Not universally. Unlike the HCPC, CORU's language requirements depend on your specific registration board and your qualification background. We confirm what applies to you as part of the eligibility check.",
       },
-      {
-        question: "Does my role qualify for the Critical Skills permit?",
-        answer:
-          "It depends on whether your specific occupation appears on Ireland's Critical Skills Occupations List, which is reviewed periodically. Confirming this is the first step of our eligibility assessment.",
-      },
     ],
   },
 
@@ -223,50 +211,53 @@ export const destinations: Destination[] = [
     slug: "new-zealand",
     country: "New Zealand",
     icon: "Compass",
-    seoTitle: "Work in New Zealand: Nurses, Doctors & AHPs",
+    seoTitle: "Allied Health Jobs in New Zealand, Free Support",
     seoDescription:
-      "Move to New Zealand as a nurse, doctor or allied health professional. Free NCNZ, MCNZ and allied board registration support, and free recruitment.",
+      "Move to New Zealand as a physio, OT, radiographer, sonographer or medical lab scientist. Free registration support and free recruitment, no fees.",
     keywords: [
-      "work in New Zealand as a nurse",
-      "move to New Zealand healthcare",
-      "New Zealand healthcare jobs for UK professionals",
-      "NCNZ registration",
-      "MCNZ registration",
       "allied health jobs New Zealand",
-      "nursing jobs New Zealand",
-      "physiotherapy jobs New Zealand",
+      "physiotherapist jobs New Zealand",
+      "occupational therapist jobs New Zealand",
+      "radiographer jobs New Zealand",
+      "sonographer jobs New Zealand",
+      "medical laboratory scientist jobs New Zealand",
+      "move to New Zealand allied health",
+      "New Zealand healthcare jobs for UK professionals",
     ],
     heroEyebrow: "Destination · Free support",
-    heroHeadline: "Building a healthcare career in New Zealand",
+    heroHeadline: "Allied health careers in New Zealand",
     heroSubheadline:
-      "Free registration support with NCNZ, MCNZ and the allied health boards. Free recruitment into New Zealand roles. For graduates from the UK, Ireland, USA, Canada, South Africa and Australia.",
-    cardTagline: "Free registration support · Free recruitment",
+      "Free registration support and free recruitment for New Zealand's five most in-demand allied health professions: physiotherapists, occupational therapists, radiographers, sonographers and medical laboratory scientists. For graduates from the UK, Ireland, USA, Canada, South Africa and Australia.",
+    cardTagline: "Top 5 allied health · Free support",
     intro: [
-      "New Zealand recruits internationally across nursing, medicine and the allied health professions. Its health practitioners are regulated under a single law, the Health Practitioners Competence Assurance Act, with a separate responsible authority for each profession. Before you can practise, that authority must register you and issue an annual practising certificate.",
-      "That makes the first question simple: which authority assesses you? Nurses apply to the Nursing Council of New Zealand, doctors to the Medical Council of New Zealand, and allied health professionals to their own board, from the Physiotherapy Board to the Medical Radiation Technologists Board. Speech and language therapists register through NZSTA.",
+      "New Zealand actively recruits allied health professionals from overseas, and five professions are in particular demand: physiotherapy, occupational therapy, radiography, sonography and medical laboratory science. Its health practitioners are regulated under a single law, the Health Practitioners Competence Assurance Act, with a separate responsible authority for each profession. Before you can practise, that authority must register you and issue an annual practising certificate.",
+      "That makes the first question simple: which authority assesses you? Physiotherapists apply to the Physiotherapy Board, occupational therapists to the Occupational Therapy Board, radiographers and sonographers to the Medical Radiation Technologists Board, and medical laboratory scientists to the Medical Sciences Council.",
       "Our support in New Zealand covers registration and recruitment, and it is free for candidates. We do not provide New Zealand immigration advice. Visa questions go to Immigration New Zealand or a licensed immigration adviser.",
     ],
     regulators: [
       {
-        abbr: "NCNZ",
-        name: "Nursing Council of New Zealand",
-        covers:
-          "Registered nurses, including internationally qualified nurses from the UK, Ireland, USA, Canada, South Africa and Australia.",
-        href: "/services/nz-nursing-registration",
+        abbr: "PBNZ",
+        name: "Physiotherapy Board of New Zealand",
+        covers: "Physiotherapists, including overseas-qualified physios from the UK, Ireland, USA, Canada, South Africa and Australia.",
+        href: "/services/nz-physiotherapist-registration",
       },
       {
-        abbr: "MCNZ",
-        name: "Medical Council of New Zealand",
-        covers:
-          "Doctors and international medical graduates, through several registration pathways depending on training and experience.",
-        href: "/services/nz-medical-registration",
+        abbr: "OTBNZ",
+        name: "Occupational Therapy Board of New Zealand",
+        covers: "Occupational therapists across mental health, rehabilitation, older adults, paediatrics and community services.",
+        href: "/services/nz-occupational-therapist-registration",
       },
       {
-        abbr: "Allied",
-        name: "Allied health boards",
-        covers:
-          "PBNZ (physiotherapy), OTBNZ (occupational therapy), MRTB (radiography and sonography), MSC (lab science), NZPB (psychology), Paramedic Council, Dietitians Board, Podiatrists Board and NZSTA.",
-        href: "/services/nz-allied-health-registration",
+        abbr: "MRTB",
+        name: "Medical Radiation Technologists Board",
+        covers: "Radiographers (medical imaging technologists), including CT and MRI, and sonographers.",
+        href: "/services/nz-radiographer-registration",
+      },
+      {
+        abbr: "MSC",
+        name: "Medical Sciences Council of New Zealand",
+        covers: "Medical laboratory scientists, including UK-trained biomedical scientists.",
+        href: "/services/nz-medical-laboratory-scientist-registration",
       },
     ],
     routesLabel: "Free support we provide",
@@ -278,7 +269,7 @@ export const destinations: Destination[] = [
       {
         title: "Free registration support",
         description:
-          "NCNZ, MCNZ and allied health board applications prepared to each authority's specification, with verifications started early.",
+          "PBNZ, OTBNZ, MRTB and MSC applications prepared to each board's specification, with verifications started early.",
         href: "/services/nz-allied-health-registration",
       },
       {

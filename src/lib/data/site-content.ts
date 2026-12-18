@@ -20,9 +20,9 @@ export const valuePillars = [
   },
   {
     icon: "Compass",
-    title: "Three systems, one conversation",
+    title: "Registration and recruitment, together",
     description:
-      "Registration, recruitment and immigration are separate systems that depend on each other. We sequence all three so nothing waits on something it did not need to.",
+      "Registration and recruitment depend on each other. We run them together so nothing waits on something it did not need to.",
   },
   {
     icon: "LifeBuoy",
@@ -59,9 +59,9 @@ export const journeySteps = [
       "Competency, clinical scenario and values-based questions practised aloud with direct feedback, so the interview reflects your actual capability.",
   },
   {
-    title: "Visa aligned to your start date",
+    title: "Offer and start date",
     description:
-      "Your work or study route prepared to match your sponsorship or course documentation exactly, and timed against when you actually need to arrive.",
+      "Your offer confirmed in writing and your start date planned around your registration, with the employer and terms clear before you commit",
   },
   {
     title: "Arrival and beyond",

@@ -152,7 +152,7 @@ export default async function DestinationPage({ params }: Props) {
 
           <Stagger className="mt-12 grid gap-5 lg:grid-cols-3">
             {destination.regulators.map((regulator) => (
-              <StaggerItem key={regulator.abbr}>
+              <StaggerItem key={regulator.href + regulator.name}>
                 <Link
                   href={regulator.href}
                   className="group flex h-full flex-col rounded-2xl border border-border/70 bg-card p-7 transition-all duration-300 hover:-translate-y-1 hover:border-gold-500/40 hover:shadow-[0_18px_50px_-24px_rgba(10,22,40,0.4)] focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-gold-500/50"

@@ -18,9 +18,9 @@ import {
 import { services } from "@/lib/data/services";
 
 const CATEGORY_GROUPS = [
+  { label: "New Zealand (allied health)", category: "new-zealand" as const },
   { label: "Professional registration", category: "registration" as const },
   { label: "Recruitment & career", category: "recruitment" as const },
-  { label: "Visa & immigration", category: "visa" as const },
 ];
 
 /* ------------------------------------------------------------------ field --- */

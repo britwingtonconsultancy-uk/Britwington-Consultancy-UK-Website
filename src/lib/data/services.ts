@@ -1114,7 +1114,7 @@ const coreServices: Service[] = [
     title: "Career Guidance",
     navLabel: "Career Guidance",
     shortDescription:
-      "One-to-one guidance on which registration, recruitment and visa route actually fits your profession, qualification and long-term goals.",
+      "One-to-one guidance on which registration and recruitment route actually fits your profession, qualification and long-term goals.",
     seoTitle: "Healthcare Career Guidance",
     seoDescription:
       "Career guidance for healthcare professionals weighing the UK or Ireland, comparing registration routes, visa options and realistic timelines.",
@@ -1211,7 +1211,20 @@ const coreServices: Service[] = [
   },
 ];
 
-export const services: Service[] = [...coreServices, ...nzServices];
+/**
+ * Visa & immigration services are hidden for now (business decision, December
+ * 2026). Their content is kept above; set this to true to bring the pages,
+ * listings and menu links back.
+ */
+export const SHOW_VISA_SERVICES = false;
+
+export const services: Service[] = [
+  ...nzServices,
+  ...coreServices.filter((service) => SHOW_VISA_SERVICES || service.category !== "visa"),
+];
+
+/** Services shown in grids and listings (some pages exist but are not featured). */
+export const listedServices: Service[] = services.filter((service) => !service.hidden);
 
 /* ------------------------------------------------------------- accessors --- */
 
@@ -1261,7 +1274,15 @@ export function getRelatedServices(service: Service, limit = 3): Service[] {
   return [...explicit, ...siblings, ...others].slice(0, limit);
 }
 
-export const serviceCategories = [
+const allServiceCategories = [
+  {
+    id: "new-zealand" as const,
+    label: "New Zealand allied health",
+    tagline: "Free registration · Free recruitment",
+    description:
+      "New Zealand's five most in-demand allied health professions: physiotherapists, occupational therapists, radiographers, sonographers and medical laboratory scientists. Free registration support and free recruitment, with no immigration advice.",
+    icon: "Globe2",
+  },
   {
     id: "registration" as const,
     label: "Professional registration",
@@ -1286,12 +1307,8 @@ export const serviceCategories = [
       "Work and study routes into the UK and Ireland, prepared accurately and aligned to your job offer, sponsorship or course start date.",
     icon: "Plane",
   },
-  {
-    id: "new-zealand" as const,
-    label: "New Zealand",
-    tagline: "Free registration · Free recruitment",
-    description:
-      "Free registration support with NCNZ, MCNZ and the allied health boards, and free recruitment into New Zealand healthcare roles. Registration and recruitment support only, no immigration advice.",
-    icon: "Globe2",
-  },
 ];
+
+export const serviceCategories = allServiceCategories.filter(
+  (category) => SHOW_VISA_SERVICES || category.id !== "visa"
+);

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { journeySteps } from "@/lib/data/site-content";
-import { serviceCategories, services } from "@/lib/data/services";
+import { serviceCategories, listedServices } from "@/lib/data/services";
 import { Container, Section } from "@/components/layout/container";
 import { PageHero } from "@/components/common/page-hero";
 import { SectionHeading } from "@/components/common/section-heading";
@@ -15,11 +15,11 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 export const metadata: Metadata = {
   title: "How It Works: Your Route, Step by Step",
   description:
-    "How Britwington Consultancy sequences registration, recruitment and visa applications so nothing in your timeline waits on something it did not need to.",
+    "How Britwington runs registration and free recruitment together, so nothing in your timeline waits on something it did not need to.",
   alternates: { canonical: "/process" },
   openGraph: {
     url: "/process",
-    title: "How It Works: Registration, Recruitment & Visas in Sequence",
+    title: "How It Works: Registration and Free Recruitment",
     description:
       "The order matters more than any individual application. Here is how the stages fit together.",
   },
@@ -39,10 +39,10 @@ const SEQUENCING_NOTES = [
       "Treating these as strictly sequential adds months unnecessarily. Conversations with employers can begin well before registration concludes.",
   },
   {
-    icon: "Plane",
-    title: "Immigration comes last, and moves fastest",
+    icon: "BadgeCheck",
+    title: "It costs you nothing",
     description:
-      "UK and Irish work routes are employer-linked, so a visa application cannot begin until an offer exists. Preparing the evidence in advance is what keeps it short.",
+      "Recruitment is free for candidates in every country, and New Zealand registration support is free too. We are paid by employers, never by you.",
   },
 ];
 
@@ -52,7 +52,7 @@ export default function ProcessPage() {
       <PageHero
         eyebrow="How it works"
         title="The order matters more than any single application"
-        description="Registration, recruitment and immigration are three separate systems, each gated by the others. Most timelines that run to years rather than months were sequenced wrongly at the start, not executed badly later."
+        description="Registration and recruitment are separate systems, each gated by the other. Most timelines that run to years rather than months were sequenced wrongly at the start, not executed badly later."
         breadcrumbs={[{ label: "How it works", href: "/process" }]}
         actions={
           <>
@@ -141,8 +141,8 @@ export default function ProcessPage() {
                   </p>
                 </Reveal>
 
-                <Stagger className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-                  {services
+                <Stagger className={`mt-7 grid gap-5 sm:grid-cols-2 ${category.id === "new-zealand" ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
+                  {listedServices
                     .filter((service) => service.category === category.id)
                     .map((service) => (
                       <StaggerItem key={service.slug}>

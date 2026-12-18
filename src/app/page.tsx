@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 import { company } from "@/lib/data/company";
-import { services, serviceCategories } from "@/lib/data/services";
+import { listedServices, serviceCategories } from "@/lib/data/services";
 import { audiences } from "@/lib/data/audiences";
 import { destinations } from "@/lib/data/destinations";
 import { getSortedInsights } from "@/lib/data/insights";
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 const TRUST_STATS = [
   { value: "£0", label: "Recruitment fees for candidates, in every country" },
   { value: "3", label: "Countries: United Kingdom, Ireland and New Zealand" },
-  { value: "Free", label: "New Zealand registration support with NCNZ, MCNZ and allied boards" },
+  { value: "Top 5", label: "In-demand NZ allied health professions, with free registration support" },
   { value: "ERL", label: "Listed on the NHS Employers Ethical Recruiters List" },
 ];
 
@@ -112,7 +112,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="What we do"
               title="Registration and recruitment in three countries"
-              description="UK and Irish registration, recruitment and visa guidance, plus free New Zealand registration support and recruitment. Handled together so your timeline never stalls."
+              description="Free New Zealand registration support for the most in-demand allied health professions, plus UK and Irish registration and free recruitment in all three countries."
               className="lg:max-w-2xl"
             />
 
@@ -141,8 +141,8 @@ export default function HomePage() {
                   </span>
                 </Reveal>
 
-                <Stagger className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-                  {services
+                <Stagger className={`mt-7 grid gap-5 sm:grid-cols-2 ${category.id === "new-zealand" ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
+                  {listedServices
                     .filter((service) => service.category === category.id)
                     .map((service) => (
                       <StaggerItem key={service.slug}>

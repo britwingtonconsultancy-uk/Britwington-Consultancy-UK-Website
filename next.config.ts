@@ -38,6 +38,24 @@ const nextConfig: NextConfig = {
     optimizePackageImports: ["lucide-react", "framer-motion", "gsap"],
   },
 
+  /**
+   * Visa services are paused (December 2026). Temporary redirects keep old
+   * links and search results landing somewhere useful; remove these when the
+   * pages return (see SHOW_VISA_SERVICES in src/lib/data/services.ts).
+   */
+  async redirects() {
+    return [
+      "uk-health-care-worker-visa",
+      "ireland-critical-skills-visa",
+      "uk-student-visa",
+      "ireland-student-visa",
+    ].map((slug) => ({
+      source: `/services/${slug}`,
+      destination: "/services",
+      permanent: false,
+    }));
+  },
+
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },

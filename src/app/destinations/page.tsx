@@ -34,7 +34,7 @@ export const metadata: Metadata = {
 const COMPARISON: { label: string; values: [string, string, string] }[] = [
   {
     label: "Regulators",
-    values: ["HCPC · NMC · GMC", "NMBI · CORU", "NCNZ · MCNZ · allied health boards"],
+    values: ["HCPC · NMC · GMC", "NMBI · CORU", "PBNZ · OTBNZ · MRTB · MSC"],
   },
   {
     label: "Recruitment",
@@ -47,14 +47,6 @@ const COMPARISON: { label: string; values: [string, string, string] }[] = [
   {
     label: "Interview preparation",
     values: ["If shortlisted", "If shortlisted", "If shortlisted"],
-  },
-  {
-    label: "Visa guidance from us",
-    values: [
-      "Health & Care Worker and Student routes",
-      "Critical Skills Permit and Student routes",
-      "Not provided: registration and recruitment only",
-    ],
   },
 ];
 
@@ -103,7 +95,7 @@ export default function DestinationsPage() {
                       </p>
                       <ul className="mt-2.5 flex flex-col gap-1.5">
                         {destination.regulators.map((regulator) => (
-                          <li key={regulator.abbr} className="text-sm text-foreground">
+                          <li key={regulator.href + regulator.name} className="text-sm text-foreground">
                             <span className="font-semibold">{regulator.abbr}</span>{" "}
                             <span className="text-muted-foreground">
                               ({regulator.name})

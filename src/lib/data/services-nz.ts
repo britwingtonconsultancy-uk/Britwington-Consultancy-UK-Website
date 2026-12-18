@@ -1,4 +1,5 @@
 import type { Service } from "@/lib/types";
+import { nzAlliedServices } from "@/lib/data/services-nz-allied";
 
 /**
  * New Zealand services.
@@ -11,11 +12,12 @@ import type { Service } from "@/lib/types";
  * Content describes regulator processes in general terms only: no fees,
  * processing times or thresholds, which change.
  */
-export const nzServices: Service[] = [
+const nzSupportServices: Service[] = [
   // --------------------------------------------------------------- NCNZ
   {
     slug: "nz-nursing-registration",
     category: "new-zealand",
+    hidden: true, // not a priority for now: page kept, not featured
     region: "New Zealand",
     icon: "HeartPulse",
     badge: "Free",
@@ -138,6 +140,7 @@ export const nzServices: Service[] = [
   {
     slug: "nz-medical-registration",
     category: "new-zealand",
+    hidden: true, // not a priority for now: page kept, not featured
     region: "New Zealand",
     icon: "Stethoscope",
     badge: "Free",
@@ -255,10 +258,12 @@ export const nzServices: Service[] = [
   {
     slug: "nz-allied-health-registration",
     category: "new-zealand",
+    hidden: true, // overview page, linked from menus rather than the grids
     region: "New Zealand",
     icon: "Users",
     badge: "Free",
-    title: "NZ Allied Health Registration",
+    title: "All NZ Allied Health Professions",
+    navLabel: "All allied health professions",
     shortDescription:
       "Free registration support with New Zealand's allied health boards: physiotherapy, occupational therapy, radiography, sonography, lab science, psychology, paramedicine, dietetics, podiatry and speech-language therapy.",
     seoTitle: "NZ Allied Health Registration Support, Free",
@@ -366,7 +371,7 @@ export const nzServices: Service[] = [
     ctaHeadline: "Find your New Zealand board, free",
     ctaSubheadline:
       "Tell us your profession and qualification. We will confirm your registration route and start introducing you to New Zealand employers.",
-    related: ["new-zealand-healthcare-recruitment", "nz-nursing-registration", "hcpc-registration"],
+    related: ["nz-physiotherapist-registration", "nz-radiographer-registration", "new-zealand-healthcare-recruitment"],
   },
 
   // ---------------------------------------------------------- NZ recruitment
@@ -378,7 +383,7 @@ export const nzServices: Service[] = [
     badge: "Free",
     title: "New Zealand Healthcare Jobs",
     shortDescription:
-      "Free, ethical recruitment into New Zealand nursing, medical and allied health roles for graduates from the UK, Ireland, USA, Canada, South Africa and Australia.",
+      "Free, ethical recruitment into New Zealand allied health roles: physiotherapy, OT, radiography, sonography and lab science, plus nursing and medicine.",
     seoTitle: "New Zealand Healthcare Jobs, Free Recruitment",
     seoDescription:
       "Nursing, doctor and allied health jobs in New Zealand. Free ethical recruitment and free NZ registration support for UK, Irish, US, Canadian and SA graduates.",
@@ -394,7 +399,7 @@ export const nzServices: Service[] = [
       "jobs in New Zealand for UK nurses",
     ],
     heroEyebrow: "New Zealand Recruitment · Free",
-    heroHeadline: "Your healthcare career in New Zealand starts here",
+    heroHeadline: "Allied health careers in New Zealand start here",
     heroSubheadline:
       "Free recruitment and free registration support for nurses, doctors and allied health professionals. No candidate fees, ever, from a recruiter listed on the NHS Employers Ethical Recruiters List.",
     overviewHeading: "Ethical recruitment into New Zealand healthcare",
@@ -487,6 +492,13 @@ export const nzServices: Service[] = [
     ctaHeadline: "Start your move to New Zealand, free",
     ctaSubheadline:
       "Tell us your profession and experience. Registration support and recruitment cost you nothing.",
-    related: ["nz-nursing-registration", "nz-allied-health-registration", "nz-medical-registration"],
+    related: ["nz-physiotherapist-registration", "nz-occupational-therapist-registration", "nz-radiographer-registration"],
   },
+];
+
+/** Allied health first: the five in-demand professions, then NZ recruitment. */
+export const nzServices: Service[] = [
+  ...nzAlliedServices,
+  ...nzSupportServices.filter((service) => service.slug === "new-zealand-healthcare-recruitment"),
+  ...nzSupportServices.filter((service) => service.slug !== "new-zealand-healthcare-recruitment"),
 ];

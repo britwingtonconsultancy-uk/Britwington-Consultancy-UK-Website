@@ -1,4 +1,9 @@
 import {
+  Activity,
+  Hand,
+  Microscope,
+  ScanLine,
+  Waves,
   ArrowRight,
   ArrowUpRight,
   BadgeCheck,
@@ -39,6 +44,11 @@ import {
  * import) means the bundler only ships the icons actually listed here.
  */
 export const iconMap = {
+  Activity,
+  Hand,
+  Microscope,
+  ScanLine,
+  Waves,
   ArrowRight,
   ArrowUpRight,
   BadgeCheck,

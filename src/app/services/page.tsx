@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { services, serviceCategories } from "@/lib/data/services";
+import { listedServices, serviceCategories } from "@/lib/data/services";
 import { Container, Section } from "@/components/layout/container";
 import { PageHero } from "@/components/common/page-hero";
 import { SectionHeading } from "@/components/common/section-heading";
@@ -13,19 +13,20 @@ import { Stagger, StaggerItem } from "@/components/motion/reveal";
 export const metadata: Metadata = {
   title: "Healthcare Recruitment & Registration Services",
   description:
-    "Free recruitment in the UK, Ireland and New Zealand. Free NZ registration support, plus HCPC, NMC, GMC and CORU registration and visa guidance.",
+    "Free NZ allied health registration for physios, OTs, radiographers, sonographers and lab scientists, plus free recruitment across the UK, Ireland and NZ.",
   keywords: [
     "healthcare recruitment services",
     "nurse registration support",
     "HCPC registration help",
-    "NCNZ registration help",
+    "physiotherapist jobs New Zealand",
+    "radiographer jobs New Zealand",
     "New Zealand healthcare registration",
     "free healthcare recruitment agency",
   ],
   alternates: { canonical: "/services" },
   openGraph: {
     url: "/services",
-    title: "Healthcare Registration, Recruitment & Visa Services",
+    title: "Healthcare Registration & Recruitment Services",
     description:
       "Every service Britwington Consultancy provides for healthcare professionals moving to the United Kingdom, Ireland or New Zealand.",
   },
@@ -37,7 +38,7 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="Our services"
         title="Everything a move into UK or Irish healthcare requires"
-        description="Registration, recruitment and immigration are three separate systems, each gated by the others. We handle all three so nothing in your timeline waits on something it did not need to."
+        description="New Zealand allied health registration, UK and Irish registration, and free recruitment in all three countries. Handled together so your timeline never stalls."
         breadcrumbs={[{ label: "Services", href: "/services" }]}
         actions={
           <>
@@ -108,8 +109,8 @@ export default function ServicesPage() {
               description={category.description}
             />
 
-            <Stagger className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {services
+            <Stagger className={`mt-12 grid gap-5 sm:grid-cols-2 ${category.id === "new-zealand" ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
+              {listedServices
                 .filter((service) => service.category === category.id)
                 .map((service) => (
                   <StaggerItem key={service.slug}>

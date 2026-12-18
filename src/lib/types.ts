@@ -24,6 +24,8 @@ export type Service = {
   navLabel?: string;
   /** Small highlight pill on cards, e.g. "Free". */
   badge?: string;
+  /** Page exists but is left out of grids, listings and menus. */
+  hidden?: boolean;
   shortDescription: string;
   seoTitle: string;
   seoDescription: string;

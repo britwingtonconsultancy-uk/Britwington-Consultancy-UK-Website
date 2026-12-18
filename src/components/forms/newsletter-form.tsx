@@ -88,7 +88,7 @@ export function NewsletterForm() {
           </span>
         ) : (
           <span className="text-navy-300">
-            We&apos;ll only email you about registration, recruitment and visa updates.
+            We&apos;ll only email you about registration, recruitment and job updates.
           </span>
         )}
       </p>

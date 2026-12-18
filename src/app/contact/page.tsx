@@ -15,7 +15,7 @@ import { FaqJsonLd } from "@/components/seo/json-ld";
 export const metadata: Metadata = {
   title: "Contact Us: Request a Free Consultation",
   description:
-    "Free consultation on HCPC, NMC, GMC, CORU, NCNZ or MCNZ registration and free healthcare recruitment in the UK, Ireland and New Zealand. WhatsApp +44 7760 940401.",
+    "Free consultation on New Zealand allied health registration, HCPC, NMC, GMC and CORU registration, and free healthcare recruitment. WhatsApp +44 7760 940401.",
   alternates: { canonical: "/contact" },
   openGraph: {
     url: "/contact",

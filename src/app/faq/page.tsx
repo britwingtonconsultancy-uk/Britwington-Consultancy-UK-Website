@@ -12,13 +12,13 @@ import { FaqJsonLd } from "@/components/seo/json-ld";
 export const metadata: Metadata = {
   title: "Frequently Asked Questions",
   description:
-    "Answers on HCPC, NMC, GMC and CORU registration, healthcare recruitment in the UK and Ireland, visa routes, and what to expect from working with us.",
+    "Answers on New Zealand allied health registration, HCPC, NMC, GMC and CORU registration, free healthcare recruitment, and working with us.",
   alternates: { canonical: "/faq" },
   openGraph: {
     url: "/faq",
     title: "Frequently Asked Questions | Britwington Consultancy",
     description:
-      "Straight answers on registration, recruitment and visa routes into UK and Irish healthcare.",
+      "Straight answers on registration and free recruitment in UK, Irish and New Zealand healthcare.",
   },
 };
 

@@ -79,7 +79,7 @@ export function SiteFooter() {
           </div>
 
           {/* ------------------------------------------------ link groups */}
-          <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 xl:grid-cols-5">
+          <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4">
             {footerNav.map((group) => (
               <nav key={group.heading} aria-label={group.heading}>
                 <h2 className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-gold-400">
@@ -110,7 +110,7 @@ export function SiteFooter() {
               Guidance for your move, straight to your inbox
             </h2>
             <p className="mt-2.5 max-w-md text-sm leading-relaxed text-navy-200/80">
-              Occasional updates on registration routes, visa requirements and
+              Occasional updates on registration routes, in-demand roles and
               healthcare opportunities across the UK, Ireland and New Zealand. No spam, and you
               can unsubscribe at any time.
             </p>

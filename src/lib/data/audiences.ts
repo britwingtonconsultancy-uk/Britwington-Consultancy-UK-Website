@@ -69,9 +69,9 @@ export const audiences: Audience[] = [
           "With registration in place or clearly in progress, we match you to employers and support the Certificate of Sponsorship stage.",
       },
       {
-        title: "Visa and arrival",
+        title: "Offer and arrival",
         description:
-          "Health and Care Worker visa for the UK, or a Critical Skills Employment Permit for Ireland, aligned to your start date.",
+          "Your offer confirmed in writing and your start date planned, with support through onboarding.",
       },
     ],
     considerations: [
@@ -101,7 +101,6 @@ export const audiences: Audience[] = [
       "nz-nursing-registration",
       "healthcare-recruitment",
       "new-zealand-healthcare-recruitment",
-      "uk-health-care-worker-visa",
       "interview-preparation",
     ],
     faq: [
@@ -181,7 +180,7 @@ export const audiences: Audience[] = [
       {
         title: "Placement and sponsorship",
         description:
-          "We match you to opportunities and support the Certificate of Sponsorship and visa stages through to your start date.",
+          "We match you to opportunities and support you through your offer and onboarding to your start date.",
       },
     ],
     considerations: [
@@ -210,7 +209,6 @@ export const audiences: Audience[] = [
       "gmc-registration",
       "nz-medical-registration",
       "healthcare-recruitment",
-      "uk-health-care-worker-visa",
       "interview-preparation",
       "career-guidance",
     ],
@@ -294,9 +292,9 @@ export const audiences: Audience[] = [
           "Qualification verification with your awarding institution, and responses to any further-information requests.",
       },
       {
-        title: "Placement and visa",
+        title: "Placement",
         description:
-          "With registration secured, we move into recruitment and support the visa or permit route that applies.",
+          "With registration secured or in progress, we move into free recruitment, with interview preparation if you are shortlisted.",
       },
     ],
     considerations: [
@@ -326,8 +324,6 @@ export const audiences: Audience[] = [
       "coru-registration",
       "nz-allied-health-registration",
       "healthcare-recruitment",
-      "uk-health-care-worker-visa",
-      "ireland-critical-skills-visa",
     ],
     faq: [
       {
@@ -437,8 +433,6 @@ export const audiences: Audience[] = [
       },
     ],
     services: [
-      "uk-student-visa",
-      "ireland-student-visa",
       "career-guidance",
       "hcpc-registration",
       "nmc-registration",

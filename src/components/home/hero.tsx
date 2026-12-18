@@ -10,11 +10,11 @@ import { Reveal } from "@/components/motion/reveal";
 
 const PROOF_POINTS = [
   "Free recruitment in the UK, Ireland and New Zealand",
-  "Free New Zealand registration support: NCNZ, MCNZ and allied boards",
+  "Free NZ registration for physios, OTs, radiographers, sonographers and lab scientists",
   "Listed on the NHS Employers Ethical Recruiters List",
 ];
 
-const COUNTRIES = ["United Kingdom", "Ireland", "New Zealand"] as const;
+const COUNTRIES = ["New Zealand", "United Kingdom", "Ireland"] as const;
 
 export function HomeHero() {
   return (
@@ -62,9 +62,10 @@ export function HomeHero() {
             <Reveal delay={0.12}>
               <p className="max-w-xl text-base leading-relaxed text-navy-100/80 sm:text-lg">
                 For nurses, doctors and allied health professionals from the UK,
-                Ireland, USA, Canada, South Africa and Australia. Registration
-                with the HCPC, NMC, GMC, CORU and New Zealand&apos;s boards, and
-                ethical recruitment that never costs you a penny.
+                Ireland, USA, Canada, South Africa and Australia. Free New Zealand
+                registration for in-demand allied health professions, UK and
+                Irish registration guidance, and ethical recruitment that never
+                costs you a penny.
               </p>
             </Reveal>
 
@@ -115,40 +116,80 @@ export function HomeHero() {
                 shapes everything that follows.
               </p>
 
-              <div className="mt-6 flex flex-col gap-5">
-                {COUNTRIES.map((country) => (
-                  <div key={country}>
-                    <p className="mb-2 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-gold-400">
-                      {country}
-                      {country === "New Zealand" ? (
-                        <span className="ml-2 rounded-full bg-emerald-400/15 px-2 py-0.5 text-[0.6rem] tracking-[0.12em] text-emerald-300 ring-1 ring-emerald-400/25">
-                          Free support
-                        </span>
-                      ) : null}
-                    </p>
-                    <ul className="flex flex-wrap gap-2">
-                      {regulators
-                        .filter((regulator) => regulator.country === country)
-                        .map((regulator) => (
-                          <li key={regulator.abbr}>
+              <div className="mt-6 flex flex-col gap-6">
+                {COUNTRIES.map((country) => {
+                  const items = regulators.filter((regulator) => regulator.country === country);
+                  const featured = country === "New Zealand";
+
+                  return (
+                    <div key={country}>
+                      <p className="mb-2.5 flex flex-wrap items-center gap-2 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-gold-400">
+                        {featured ? "New Zealand · Top 5 allied health" : country}
+                        {featured ? (
+                          <span className="rounded-full bg-emerald-400/15 px-2 py-0.5 text-[0.6rem] tracking-[0.12em] text-emerald-300 ring-1 ring-emerald-400/25">
+                            Free support
+                          </span>
+                        ) : null}
+                      </p>
+
+                      {featured ? (
+                        <ul className="grid gap-2 sm:grid-cols-2">
+                          {items.map((regulator) => (
+                            <li key={regulator.href}>
+                              <Link
+                                href={regulator.href}
+                                title={regulator.name}
+                                className="group flex items-center justify-between gap-3 rounded-xl border border-gold-500/25 bg-white/[0.05] px-3.5 py-3 outline-none transition-all duration-300 hover:border-gold-500/50 hover:bg-white/[0.09] focus-visible:ring-3 focus-visible:ring-gold-500/50"
+                              >
+                                <span className="min-w-0">
+                                  <span className="block truncate text-sm font-medium text-white">
+                                    {regulator.profession}
+                                  </span>
+                                  <span className="mt-0.5 block font-display text-xs font-semibold tracking-wide text-gold-400">
+                                    {regulator.abbr}
+                                  </span>
+                                </span>
+                                <ArrowRight
+                                  aria-hidden="true"
+                                  className="size-3.5 shrink-0 text-navy-400 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-gold-400"
+                                />
+                              </Link>
+                            </li>
+                          ))}
+                          <li>
                             <Link
-                              href={regulator.href}
-                              title={regulator.name}
-                              className="group inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-3.5 py-2.5 outline-none transition-all duration-300 hover:border-gold-500/40 hover:bg-white/[0.08] focus-visible:ring-3 focus-visible:ring-gold-500/50"
+                              href="/services/nz-allied-health-registration"
+                              className="group flex h-full items-center justify-between gap-3 rounded-xl border border-dashed border-white/15 px-3.5 py-3 text-sm text-navy-200 outline-none transition-all duration-300 hover:border-gold-500/40 hover:text-white focus-visible:ring-3 focus-visible:ring-gold-500/50"
                             >
-                              <span className="font-display text-sm font-semibold text-white">
-                                {regulator.abbr === "AHP" ? "Allied boards" : regulator.abbr}
-                              </span>
-                              <ArrowRight
-                                aria-hidden="true"
-                                className="size-3.5 text-navy-400 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-gold-400"
-                              />
+                              More allied roles
+                              <ArrowRight aria-hidden="true" className="size-3.5 shrink-0" />
                             </Link>
                           </li>
-                        ))}
-                    </ul>
-                  </div>
-                ))}
+                        </ul>
+                      ) : (
+                        <ul className="flex flex-wrap gap-2">
+                          {items.map((regulator) => (
+                            <li key={regulator.href}>
+                              <Link
+                                href={regulator.href}
+                                title={`${regulator.name}: ${regulator.profession}`}
+                                className="group inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 outline-none transition-all duration-300 hover:border-gold-500/40 hover:bg-white/[0.08] focus-visible:ring-3 focus-visible:ring-gold-500/50"
+                              >
+                                <span className="font-display text-sm font-semibold text-white">
+                                  {regulator.abbr}
+                                </span>
+                                <ArrowRight
+                                  aria-hidden="true"
+                                  className="size-3.5 text-navy-400 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-gold-400"
+                                />
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  );
+                })}
               </div>
 
               <p className="mt-6 border-t border-white/10 pt-5 text-xs leading-relaxed text-navy-300">

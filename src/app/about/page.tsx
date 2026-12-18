@@ -37,7 +37,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About us"
         title="A consultancy built around what candidates are not usually told"
-        description="Britwington Consultancy UK Ltd supports healthcare professionals through professional registration, ethical recruitment and, in the UK and Ireland, visa guidance. In New Zealand we provide free registration support and free recruitment. We are specific about how we work, because in this sector specificity is what trust is actually made of."
+        description="Britwington Consultancy UK Ltd supports healthcare professionals through professional registration, free ethical recruitment across the UK, Ireland and New Zealand, with free New Zealand registration support for allied health professionals. We are specific about how we work, because in this sector specificity is what trust is actually made of."
         breadcrumbs={[{ label: "About", href: "/about" }]}
         actions={
           <>
@@ -62,7 +62,7 @@ export default function AboutPage() {
                 <p className="text-base leading-relaxed text-muted-foreground">
                   Britwington Consultancy UK Ltd is a UK-based consultancy
                   specialising in healthcare recruitment, professional
-                  registration support, visa guidance and career assistance for
+                  registration support and career assistance for
                   healthcare professionals seeking opportunities in the United
                   Kingdom, Ireland and New Zealand. We are listed on the NHS
                   Employers Ethical Recruiters List, we follow the UK Code of
@@ -191,10 +191,10 @@ export default function AboutPage() {
             description="UK, Irish and New Zealand regulators. Working across all three means the choice between them can be made on the facts rather than on which one a consultancy happens to handle."
           />
 
-          <Stagger className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <Stagger className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
             {regulators.map((regulator) => (
               <StaggerItem
-                key={regulator.abbr}
+                key={regulator.href + regulator.name}
                 className="flex flex-col rounded-2xl border border-border/70 bg-card p-6"
               >
                 <span className="grid size-14 place-items-center rounded-xl bg-navy-900/5 font-display text-base font-semibold text-navy-800 ring-1 ring-navy-900/10 dark:bg-white/5 dark:text-gold-400 dark:ring-white/10">
@@ -204,7 +204,7 @@ export default function AboutPage() {
                   {regulator.name}
                 </h3>
                 <p className="mt-2 text-sm text-muted-foreground">
-                  {regulator.country}
+                  {regulator.profession} · {regulator.country}
                 </p>
               </StaggerItem>
             ))}

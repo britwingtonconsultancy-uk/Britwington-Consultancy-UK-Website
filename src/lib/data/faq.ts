@@ -15,14 +15,14 @@ export type FaqCategory = {
   items: FaqItem[];
 };
 
-export const faqCategories: FaqCategory[] = [
+const allFaqCategories: FaqCategory[] = [
   {
     category: "Getting started",
     items: [
       {
         question: "What does Britwington Consultancy actually do?",
         answer:
-          "We support healthcare professionals across three countries. In the UK and Ireland: professional registration with the HCPC, NMC, GMC and CORU, free ethical recruitment, and guidance through the work and study visa routes. In New Zealand: free registration support with NCNZ, MCNZ and the allied health boards, and free recruitment. Interview preparation and career guidance run alongside all of it.",
+          "We support healthcare professionals across three countries. In the UK and Ireland: professional registration with the HCPC, NMC, GMC, NMBI and CORU, and free ethical recruitment. In New Zealand: free registration support and free recruitment for in-demand allied health professions, led by physiotherapists, occupational therapists, radiographers, sonographers and medical laboratory scientists. Interview preparation and career guidance run alongside all of it.",
       },
       {
         question: "Do I need to be registered already to get help finding a job?",
@@ -117,12 +117,12 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "Do you help healthcare professionals move to New Zealand?",
         answer:
-          "Yes. We provide free registration support with the Nursing Council of New Zealand, the Medical Council of New Zealand and the allied health boards, and free recruitment into New Zealand healthcare roles. We welcome graduates from the UK, Ireland, the USA, Canada, South Africa and Australia.",
+          "Yes. Our New Zealand focus is allied health: free registration support with the Physiotherapy Board, Occupational Therapy Board, Medical Radiation Technologists Board and Medical Sciences Council, and free recruitment into New Zealand roles. We welcome graduates from the UK, Ireland, the USA, Canada, South Africa and Australia.",
       },
       {
         question: "Which professions can you support in New Zealand?",
         answer:
-          "Registered nurses (NCNZ), doctors (MCNZ), physiotherapists (PBNZ), occupational therapists (OTBNZ), radiographers and sonographers (MRTB), medical laboratory scientists (MSC), psychologists (NZPB), paramedics (Paramedic Council), dietitians (Dietitians Board), podiatrists (Podiatrists Board) and speech and language therapists (NZSTA).",
+          "Our priority is the five most in-demand allied health professions: physiotherapists (PBNZ), occupational therapists (OTBNZ), radiographers and sonographers (MRTB) and medical laboratory scientists (MSC). We can also help registered nurses (NCNZ), doctors (MCNZ), psychologists (NZPB), paramedics (Paramedic Council), dietitians (Dietitians Board), podiatrists (Podiatrists Board) and speech and language therapists (NZSTA).",
       },
       {
         question: "Is New Zealand registration support really free?",
@@ -193,9 +193,15 @@ export const faqCategories: FaqCategory[] = [
   },
 ];
 
+/** Visa questions are hidden while visa services are paused. */
+export const faqCategories: FaqCategory[] = allFaqCategories.filter(
+  (category) => category.category !== "Visas & immigration"
+);
+
 export const flatFaq: FaqItem[] = faqCategories.flatMap((category) => category.items);
 
 /** A short, high-intent subset used for the homepage preview. */
+
 export const featuredFaq: FaqItem[] = [
   faqCategories[0].items[0],
   faqCategories[0].items[1],

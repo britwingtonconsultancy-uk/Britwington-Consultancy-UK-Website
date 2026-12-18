@@ -13,7 +13,7 @@ import { formatDate } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Insights: Guidance for Healthcare Professionals",
   description:
-    "Practical articles on registration, ethical recruitment, visa routes and careers for healthcare professionals moving to the United Kingdom and Ireland.",
+    "Practical articles on registration, ethical recruitment and careers for healthcare professionals moving to the UK, Ireland and New Zealand.",
   alternates: { canonical: "/insights" },
   openGraph: {
     url: "/insights",
