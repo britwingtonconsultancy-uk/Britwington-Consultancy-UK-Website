@@ -51,7 +51,9 @@ export const company = {
   social: {
     linkedin: "",
     facebook: "",
-    instagram: "https://www.instagram.com/britwington_consultancy_uk_ltd/",
+    // Hidden for now (December 2026); restore when the account has grown:
+    // https://www.instagram.com/britwington_consultancy_uk_ltd/
+    instagram: "",
     x: "",
   },
 } as const;
