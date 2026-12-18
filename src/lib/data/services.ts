@@ -94,7 +94,7 @@ const coreServices: Service[] = [
           "Timelines vary by profession and application volume at HCPC. We help you avoid the most common causes of delay (incomplete documentation and unclear personal statements), so your application moves as smoothly as possible.",
       },
       {
-        question: "Can Britwington guarantee approval?",
+        question: "Can Britwington Consultancy UK LTD guarantee approval?",
         answer:
           "No consultancy can guarantee a regulator's decision. What we guarantee is a complete, well-evidenced application and dedicated support at every step to give you the strongest possible submission.",
       },
@@ -438,7 +438,7 @@ const coreServices: Service[] = [
       "We connect healthcare professionals with employers across the UK and Ireland. Recruitment is free for candidates, and the role, the employer and the terms are set out in writing before you commit to anything.",
     overviewHeading: "How our recruitment service works",
     overview: [
-      "Britwington Consultancy is engaged by healthcare employers across the United Kingdom and Ireland to find qualified, registered professionals. That relationship is disclosed to you at the outset rather than left implicit, so you always know who is paying us and for what.",
+      "Britwington Consultancy UK LTD is engaged by healthcare employers across the United Kingdom and Ireland to find qualified, registered professionals. That relationship is disclosed to you at the outset rather than left implicit, so you always know who is paying us and for what.",
       "Recruitment sits alongside registration and visa support rather than separately from it. Most placements depend on a registration being in place or clearly in progress, and on a visa route that matches the offer, which is why we sequence all three together.",
     ],
     benefits: [
@@ -704,7 +704,7 @@ const coreServices: Service[] = [
           "Yes. The Critical Skills Employment Permit is employer-linked, meaning you must have a confirmed job offer from an Irish employer before an application can be submitted.",
       },
       {
-        question: "Can Britwington help me find the job offer first?",
+        question: "Can Britwington Consultancy UK LTD help me find the job offer first?",
         answer:
           "Yes. Our UK & Ireland Healthcare Recruitment service can help connect you with employers, after which we support your permit application.",
       },
@@ -1028,7 +1028,7 @@ const coreServices: Service[] = [
     overviewHeading: "What ethical recruitment means to us",
     overview: [
       "International healthcare professionals are among the most frequently exploited groups in global recruitment. Unexpected charges, contracts that differ from what was discussed, and pressure to commit before the facts are clear are all common experiences, and they are the reason many capable professionals never make the move at all.",
-      "Britwington Consultancy UK Ltd provides ethical recruitment services. In practice that means the commitments below are not aspirations we work towards; they are conditions of how we operate, and you are entitled to hold us to every one of them.",
+      "Britwington Consultancy UK LTD provides ethical recruitment services. In practice that means the commitments below are not aspirations we work towards; they are conditions of how we operate, and you are entitled to hold us to every one of them.",
     ],
     benefits: [
       {
@@ -1080,7 +1080,7 @@ const coreServices: Service[] = [
     ],
     faq: [
       {
-        question: "What will Britwington never ask me to do?",
+        question: "What will Britwington Consultancy UK LTD never ask me to do?",
         answer:
           "We will not ask you to hand over original documents for safekeeping, to sign terms you have not had time to read, or to commit to a role before you have seen the employer, location and contract terms in full.",
       },

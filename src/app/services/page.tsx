@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     url: "/services",
     title: "Healthcare Registration & Recruitment Services",
     description:
-      "Every service Britwington Consultancy provides for healthcare professionals moving to the United Kingdom, Ireland or New Zealand.",
+      "Every service Britwington Consultancy UK LTD provides for healthcare professionals moving to the United Kingdom, Ireland or New Zealand.",
   },
 };
 

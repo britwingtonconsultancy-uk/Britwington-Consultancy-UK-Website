@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...ogBase,
     url: "/contact",
-    title: "Contact Britwington Consultancy",
+    title: "Contact Britwington Consultancy UK LTD",
     description:
       "Contact us about registration and free recruitment in UK, Irish and New Zealand healthcare.",
   },

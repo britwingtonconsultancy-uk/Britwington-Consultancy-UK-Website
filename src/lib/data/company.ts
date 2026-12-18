@@ -2,32 +2,32 @@
  * SOURCE OF TRUTH — company facts.
  *
  * Every value in `company` below is taken directly from information supplied by
- * Britwington Consultancy UK Ltd. Do not add claims here (accreditations,
+ * Britwington Consultancy UK LTD. Do not add claims here (accreditations,
  * memberships, statistics, client counts, awards) unless the business has
  * confirmed them in writing. Anything awaiting confirmation belongs in
  * `docs/CONTENT-REVIEW.md`, not in this file.
  */
 
 export const company = {
-  legalName: "Britwington Consultancy UK Ltd",
-  shortName: "Britwington",
+  legalName: "Britwington Consultancy UK LTD",
+  shortName: "Britwington Consultancy UK LTD",
   tagline: "Your healthcare career in the UK, Ireland and New Zealand, guided end to end",
   description:
-    "Britwington Consultancy UK Ltd is a London-based healthcare recruitment consultancy, listed on the NHS Employers Ethical Recruiters List. Free registration support and free recruitment for New Zealand's most in-demand allied health professions (physiotherapists, occupational therapists, radiographers, sonographers and medical laboratory scientists), plus free recruitment and HCPC, NMC, GMC, NMBI and CORU registration guidance in the UK and Ireland.",
+    "Britwington Consultancy UK LTD is a London-based healthcare recruitment consultancy, listed on the NHS Employers Ethical Recruiters List. Free registration support and free recruitment for New Zealand's most in-demand allied health professions (physiotherapists, occupational therapists, radiographers, sonographers and medical laboratory scientists), plus free recruitment and HCPC, NMC, GMC, NMBI and CORU registration guidance in the UK and Ireland.",
   shortDescription:
     "Ethical healthcare recruitment across the UK, Ireland and New Zealand, free for candidates. Free NZ registration support for in-demand allied health professions.",
 
   registrationNumber: "16913776",
 
   address: {
-    street: "124–128 City Road",
+    street: "124-128 City Road",
     locality: "London",
     postalCode: "EC1V 2NX",
     country: "United Kingdom",
     countryCode: "GB",
   },
-  addressLines: ["124–128 City Road", "London, EC1V 2NX", "United Kingdom"],
-  addressSingleLine: "124–128 City Road, London, EC1V 2NX, United Kingdom",
+  addressLines: ["124-128 City Road", "London, EC1V 2NX", "United Kingdom"],
+  addressSingleLine: "124-128 City Road, London, EC1V 2NX, United Kingdom",
 
   /**
    * The business supplied the number as "+44 07760 940401". The trunk prefix
@@ -342,7 +342,7 @@ export const footerNav = [
   {
     heading: "Company",
     items: [
-      { label: "About Britwington", href: "/about" },
+      { label: "About us", href: "/about" },
       { label: "How It Works", href: "/process" },
       { label: "Who We Help", href: "/who-we-help" },
       { label: "Insights", href: "/insights" },

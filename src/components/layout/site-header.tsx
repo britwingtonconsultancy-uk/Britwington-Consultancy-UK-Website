@@ -107,7 +107,7 @@ export function SiteHeader() {
     >
       <Container>
         <div ref={navRef} className="relative flex h-18 items-center justify-between gap-6">
-          <Logo />
+          <Logo tone={scrolled || openMenu ? "default" : "contrast"} />
 
           {/* ------------------------------------------------ desktop nav */}
           <nav aria-label="Main" className="hidden lg:block">

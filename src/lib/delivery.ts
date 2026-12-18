@@ -19,7 +19,7 @@ import type { ConsultationInput } from "@/lib/schemas";
 const RESEND_ENDPOINT = "https://api.resend.com/emails";
 
 const inbox = process.env.CONTACT_INBOX || company.email;
-const fromAddress = process.env.CONTACT_FROM || "Britwington Website <onboarding@resend.dev>";
+const fromAddress = process.env.CONTACT_FROM || "Britwington Consultancy UK LTD Website <onboarding@resend.dev>";
 
 function escapeHtml(value: string) {
   return value

@@ -1,14 +1,14 @@
+import Image from "next/image";
 import Link from "next/link";
 
 import { cn } from "@/lib/utils";
 import { company } from "@/lib/data/company";
 
+import emblem from "../../../public/brand/britwington-emblem-sm.png";
+
 /**
- * Wordmark + monogram.
- *
- * PLACEHOLDER — this is a typographic mark built from the company name, not a
- * supplied brand asset. Swap in the official logo before launch; see
- * docs/CONTENT-REVIEW.md.
+ * Official Britwington emblem (wings, crown and Union Jack shield) with the
+ * company name set beside it. Source artwork: marketing/brand/.
  */
 export function Logo({
   className,
@@ -23,23 +23,18 @@ export function Logo({
     <Link
       href="/"
       className={cn(
-        "group inline-flex items-center gap-3 rounded-lg outline-none focus-visible:ring-3 focus-visible:ring-gold-500/50",
+        "group inline-flex items-center gap-2.5 rounded-lg outline-none focus-visible:ring-3 focus-visible:ring-gold-500/50",
         className
       )}
       aria-label={`${company.legalName}, home`}
     >
-      <span
-        aria-hidden="true"
-        className={cn(
-          "relative grid size-10 shrink-0 place-items-center rounded-[0.7rem] font-display text-lg font-semibold transition-transform duration-300 group-hover:-translate-y-0.5",
-          tone === "contrast"
-            ? "bg-gold-500 text-navy-950"
-            : "bg-navy-900 text-gold-400 dark:bg-gold-500 dark:text-navy-950"
-        )}
-      >
-        B
-        <span className="absolute inset-0 rounded-[0.7rem] ring-1 ring-inset ring-white/20" />
-      </span>
+      <Image
+        src={emblem}
+        alt=""
+        priority
+        sizes="80px"
+        className="h-10 w-auto shrink-0 transition-transform duration-300 group-hover:-translate-y-0.5 sm:h-11"
+      />
 
       {showWordmark ? (
         <span className="flex flex-col leading-none">
@@ -53,11 +48,11 @@ export function Logo({
           </span>
           <span
             className={cn(
-              "mt-1 text-[0.6rem] font-medium uppercase tracking-[0.22em]",
-              tone === "contrast" ? "text-navy-200" : "text-muted-foreground"
+              "mt-1 whitespace-nowrap text-[0.6rem] font-semibold uppercase tracking-[0.18em]",
+              tone === "contrast" ? "text-gold-400" : "text-gold-600 dark:text-gold-400"
             )}
           >
-            Consultancy UK
+            Consultancy UK LTD
           </span>
         </span>
       ) : null}

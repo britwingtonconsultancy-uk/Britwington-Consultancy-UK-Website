@@ -12,7 +12,7 @@ import { Reveal } from "@/components/motion/reveal";
 export const metadata: Metadata = {
   title: "Thank You for Your Enquiry",
   description:
-    "Your enquiry has reached Britwington Consultancy UK Ltd. We aim to respond within one working day.",
+    "Your enquiry has reached Britwington Consultancy UK LTD. We aim to respond within one working day.",
   alternates: { canonical: "/thank-you" },
   // A conversion confirmation page has no search value and should never be
   // surfaced as an entry point.

@@ -20,7 +20,7 @@ const allFaqCategories: FaqCategory[] = [
     category: "Getting started",
     items: [
       {
-        question: "What does Britwington Consultancy actually do?",
+        question: "What does Britwington Consultancy UK LTD actually do?",
         answer:
           "We support healthcare professionals across three countries. In the UK and Ireland: professional registration with the HCPC, NMC, GMC, NMBI and CORU, and free ethical recruitment. In New Zealand: free registration support and free recruitment for in-demand allied health professions, led by physiotherapists, occupational therapists, radiographers, sonographers and medical laboratory scientists. Interview preparation and career guidance run alongside all of it.",
       },
@@ -172,7 +172,7 @@ const allFaqCategories: FaqCategory[] = [
       {
         question: "Where are you based?",
         answer:
-          "Britwington Consultancy UK Ltd is registered in England and Wales, company number 16913776, with a registered office at 124–128 City Road, London, EC1V 2NX. We work with healthcare professionals internationally.",
+          "Britwington Consultancy UK LTD is registered in England and Wales, company number 16913776, with a registered office at 124-128 City Road, London, EC1V 2NX. We work with healthcare professionals internationally.",
       },
       {
         question: "How quickly will you respond to my enquiry?",

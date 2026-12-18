@@ -62,7 +62,7 @@ export const nzInsights: Insight[] = [
         ],
       },
       {
-        heading: "Free support from Britwington",
+        heading: "Free support from Britwington Consultancy UK LTD",
         paragraphs: [
           "Our NCNZ registration support and our New Zealand recruitment are free for candidates. We are listed on the NHS Employers Ethical Recruiters List and never charge candidates for recruitment. If you are shortlisted for a role, we prepare you for the interview.",
           "We provide registration and recruitment support only. For New Zealand visa questions, please use Immigration New Zealand or a licensed immigration adviser.",
@@ -126,7 +126,7 @@ export const nzInsights: Insight[] = [
       {
         heading: "Free support, and jobs at the same time",
         paragraphs: [
-          "Britwington provides free registration support with every board listed above, and free recruitment into New Zealand roles. We never charge candidates, and we offer interview preparation if you are shortlisted. We do not provide New Zealand immigration advice.",
+          "Britwington Consultancy UK LTD provides free registration support with every board listed above, and free recruitment into New Zealand roles. We never charge candidates, and we offer interview preparation if you are shortlisted. We do not provide New Zealand immigration advice.",
         ],
       },
     ],

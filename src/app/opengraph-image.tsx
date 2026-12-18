@@ -1,3 +1,6 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
+
 import { ImageResponse } from "next/og";
 
 import { company } from "@/lib/data/company";
@@ -13,6 +16,9 @@ export const contentType = "image/png";
  * edge runtime without shipping a font file.
  */
 export default async function OpenGraphImage() {
+  const emblem = await readFile(join(process.cwd(), "public/brand/britwington-emblem-sm.png"));
+  const emblemSrc = `data:image/png;base64,${emblem.toString("base64")}`;
+
   return new ImageResponse(
     (
       <div
@@ -29,22 +35,8 @@ export default async function OpenGraphImage() {
       >
         {/* brand row */}
         <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-          <div
-            style={{
-              width: 68,
-              height: 68,
-              borderRadius: 18,
-              background: "#c9a227",
-              color: "#0a1628",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: 38,
-              fontWeight: 700,
-            }}
-          >
-            B
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={emblemSrc} width={151} height={80} alt="" />
 
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ color: "#ffffff", fontSize: 30, fontWeight: 600 }}>
@@ -59,7 +51,7 @@ export default async function OpenGraphImage() {
                 fontFamily: "Helvetica, Arial, sans-serif",
               }}
             >
-              Consultancy UK
+              Consultancy UK LTD
             </div>
           </div>
         </div>

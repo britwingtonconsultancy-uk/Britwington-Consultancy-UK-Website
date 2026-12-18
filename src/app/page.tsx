@@ -28,7 +28,7 @@ const HOME_DESCRIPTION =
   "Free, ethical recruitment for nurses, doctors and allied health staff in the UK, Ireland and New Zealand, plus free NZ registration support. No candidate fees.";
 
 export const metadata: Metadata = {
-  title: { absolute: `${HOME_TITLE} | Britwington` },
+  title: { absolute: `${HOME_TITLE} | Britwington Consultancy UK LTD` },
   description: HOME_DESCRIPTION,
   alternates: { canonical: "/" },
   openGraph: {
@@ -80,7 +80,7 @@ export default function HomePage() {
       <Section spacing="lg" tone="muted">
         <Container>
           <SectionHeading
-            eyebrow="Why Britwington"
+            eyebrow="Why Britwington Consultancy UK LTD"
             title="A consultancy that tells you what it cannot do"
             description="International healthcare recruitment has a reputation problem. Our response is to be specific about how we work, and about what we will never ask of you."
           />

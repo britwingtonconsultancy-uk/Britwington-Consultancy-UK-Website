@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...ogBase,
     url: "/insights",
-    title: "Insights | Britwington Consultancy",
+    title: "Insights",
     description:
       "Practical guidance on the decisions that shape an international healthcare move.",
   },

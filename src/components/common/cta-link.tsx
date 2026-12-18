@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 /**
  * Marketing-scale call to action.
  *
- * The shadcn `Button` is sized for application UI (32–36px). Landing pages need
+ * The shadcn `Button` is sized for application UI (32-36px). Landing pages need
  * a larger, rounder target, so CTAs use this instead — same focus and disabled
  * semantics, different proportions.
  */

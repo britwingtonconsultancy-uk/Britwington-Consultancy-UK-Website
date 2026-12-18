@@ -330,7 +330,7 @@ export function ConsultationForm({
             className="mt-0.5 size-4.5 shrink-0 rounded border-input accent-gold-500 outline-none focus-visible:ring-3 focus-visible:ring-gold-500/40"
           />
           <span>
-            I&apos;m happy for Britwington Consultancy UK Ltd to contact me about my
+            I&apos;m happy for Britwington Consultancy UK LTD to contact me about my
             enquiry. Read our{" "}
             <Link
               href="/legal/privacy-policy"

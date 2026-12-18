@@ -12,14 +12,14 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { ogBase } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "About Britwington Consultancy UK Ltd",
+  title: "About Britwington Consultancy UK LTD",
   description:
     "London-based, ethical healthcare recruiter listed on the NHS Employers Ethical Recruiters List. Free recruitment across the UK, Ireland and New Zealand.",
   alternates: { canonical: "/about" },
   openGraph: {
     ...ogBase,
     url: "/about",
-    title: "About Britwington Consultancy UK Ltd",
+    title: "About Britwington Consultancy UK LTD",
     description:
       "A UK-based healthcare consultancy built around ethical recruitment and honest assessment.",
   },
@@ -39,7 +39,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About us"
         title="A consultancy built around what candidates are not usually told"
-        description="Britwington Consultancy UK Ltd supports healthcare professionals through professional registration, free ethical recruitment across the UK, Ireland and New Zealand, with free New Zealand registration support for allied health professionals. We are specific about how we work, because in this sector specificity is what trust is actually made of."
+        description="Britwington Consultancy UK LTD supports healthcare professionals through professional registration, free ethical recruitment across the UK, Ireland and New Zealand, with free New Zealand registration support for allied health professionals. We are specific about how we work, because in this sector specificity is what trust is actually made of."
         breadcrumbs={[{ label: "About", href: "/about" }]}
         actions={
           <>
@@ -62,7 +62,7 @@ export default function AboutPage() {
 
               <Reveal delay={0.08} className="mt-7 flex flex-col gap-5">
                 <p className="text-base leading-relaxed text-muted-foreground">
-                  Britwington Consultancy UK Ltd is a UK-based consultancy
+                  Britwington Consultancy UK LTD is a UK-based consultancy
                   specialising in healthcare recruitment, professional
                   registration support and career assistance for
                   healthcare professionals seeking opportunities in the United

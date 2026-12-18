@@ -153,7 +153,7 @@ export default function DestinationsPage() {
           <div className="mt-10 overflow-x-auto rounded-2xl border border-border/70 bg-card">
             <table className="w-full min-w-[640px] text-left text-sm">
               <caption className="sr-only">
-                Comparison of Britwington support in the UK, Ireland and New Zealand
+                Comparison of Britwington Consultancy UK LTD support in the UK, Ireland and New Zealand
               </caption>
               <thead>
                 <tr className="border-b border-border/70 bg-navy-900 text-white dark:bg-navy-950">

@@ -16,7 +16,7 @@ import { ogBase } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "How It Works: Your Route, Step by Step",
   description:
-    "How Britwington runs registration and free recruitment together, so nothing in your timeline waits on something it did not need to.",
+    "How Britwington Consultancy UK LTD runs registration and free recruitment together, so nothing in your timeline waits on something it did not need to.",
   alternates: { canonical: "/process" },
   openGraph: {
     ...ogBase,
