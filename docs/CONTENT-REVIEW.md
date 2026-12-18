@@ -1,5 +1,14 @@
 # Content review — required before launch
 
+> **Update, December 2026.** The business has confirmed the following, and they
+> are now published: Britwington is listed on the NHS Employers Ethical
+> Recruiters List; follows the UK Code of Practice for international
+> recruitment; never charges candidates for recruitment (UK, Ireland and New
+> Zealand); and provides free New Zealand registration support. New Zealand
+> content is registration and recruitment support only, with no New Zealand
+> immigration advice (Immigration Advisers Licensing Act 2007). Irish nurses
+> are now correctly shown as regulated by NMBI, not CORU.
+
 This site was built strictly from the business information supplied by
 Britwington Consultancy UK Ltd. Nothing was invented. This document lists every
 place where a decision was made about content accuracy, so the business can

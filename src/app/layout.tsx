@@ -25,7 +25,7 @@ const fraunces = Fraunces({
   axes: ["SOFT", "WONK", "opsz"],
 });
 
-const DEFAULT_TITLE = `${company.legalName} | Healthcare Registration, Recruitment & Visas, UK & Ireland`;
+const DEFAULT_TITLE = `${company.legalName} | Free Healthcare Recruitment, UK, Ireland & New Zealand`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(company.siteUrl),
@@ -39,18 +39,24 @@ export const metadata: Metadata = {
   creator: company.legalName,
   publisher: company.legalName,
   keywords: [
+    "free healthcare recruitment",
+    "healthcare recruitment agency UK",
+    "nursing jobs New Zealand",
+    "healthcare jobs New Zealand",
+    "NCNZ registration",
+    "MCNZ registration",
     "HCPC registration",
-    "CORU registration",
-    "GMC registration",
     "NMC registration",
+    "GMC registration",
+    "CORU registration",
     "UK healthcare recruitment",
     "Ireland healthcare recruitment",
     "ethical recruitment healthcare",
+    "NHS Employers Ethical Recruiters List",
     "UK Health and Care Worker visa",
     "Ireland Critical Skills Employment Permit",
     "international nurses UK",
-    "international doctors UK",
-    "allied health professionals UK",
+    "allied health jobs New Zealand",
     "healthcare consultancy London",
   ],
   alternates: { canonical: "/" },

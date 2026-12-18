@@ -13,7 +13,10 @@ export const professions = [
   "Doctor / General Physician",
   "Physiotherapist",
   "Radiographer",
-  "Biomedical Scientist",
+  "Sonographer",
+  "Biomedical / Medical Laboratory Scientist",
+  "Psychologist",
+  "Podiatrist",
   "Occupational Therapist",
   "Dietitian",
   "Speech & Language Therapist",
@@ -25,7 +28,8 @@ export const professions = [
 export const destinations = [
   "United Kingdom",
   "Ireland",
-  "Either (I'd like advice)",
+  "New Zealand",
+  "Not sure yet (I'd like advice)",
 ] as const;
 
 export const consultationSchema = z.object({

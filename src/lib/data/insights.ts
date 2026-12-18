@@ -1,4 +1,5 @@
 import type { Insight } from "@/lib/types";
+import { nzInsights } from "@/lib/data/insights-nz";
 
 /**
  * Editorial content.
@@ -12,7 +13,7 @@ import type { Insight } from "@/lib/types";
  * states fees, processing times or regulator policy, all of which change; always
  * point readers to the regulator or immigration authority for current detail.
  */
-export const insights: Insight[] = [
+const coreInsights: Insight[] = [
   {
     slug: "choosing-between-the-uk-and-ireland",
     title: "UK or Ireland? How to choose your destination as a healthcare professional",
@@ -280,6 +281,8 @@ export const insights: Insight[] = [
     ],
   },
 ];
+
+export const insights: Insight[] = [...nzInsights, ...coreInsights];
 
 export function getInsightBySlug(slug: string): Insight | undefined {
   return insights.find((insight) => insight.slug === slug);

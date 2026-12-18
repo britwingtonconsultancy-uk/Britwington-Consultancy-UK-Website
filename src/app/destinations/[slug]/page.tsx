@@ -33,6 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: destination.seoTitle,
     description: destination.seoDescription,
+    keywords: destination.keywords,
     alternates: { canonical: url },
     openGraph: {
       type: "article",
@@ -54,7 +55,8 @@ export default async function DestinationPage({ params }: Props) {
 
   if (!destination) notFound();
 
-  const other = destinations.find((item) => item.slug !== destination.slug);
+  const index = destinations.findIndex((item) => item.slug === destination.slug);
+  const other = destinations[(index + 1) % destinations.length];
 
   return (
     <>
@@ -103,7 +105,7 @@ export default async function DestinationPage({ params }: Props) {
 
               <div>
                 <dt className="text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-gold-400">
-                  Routes we cover
+                  {destination.routesLabel ?? "Routes we cover"}
                 </dt>
                 <dd className="mt-2 flex flex-col gap-1.5">
                   {destination.visaRoutes.map((route) => (
@@ -185,9 +187,12 @@ export default async function DestinationPage({ params }: Props) {
       <Section spacing="md">
         <Container>
           <SectionHeading
-            eyebrow="Immigration"
-            title={`Routes into ${destination.country}`}
-            description="Both work routes are employer-linked, which shapes the order everything else has to happen in."
+            eyebrow={destination.routesEyebrow ?? "Immigration"}
+            title={destination.routesTitle ?? `Routes into ${destination.country}`}
+            description={
+              destination.routesDescription ??
+              "Both work routes are employer-linked, which shapes the order everything else has to happen in."
+            }
           />
 
           <Stagger className="mt-12 grid gap-5 sm:grid-cols-2">
@@ -204,7 +209,7 @@ export default async function DestinationPage({ params }: Props) {
                     {route.description}
                   </p>
                   <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium">
-                    Explore this route
+                    {destination.routesLabel ? "Find out more" : "Explore this route"}
                     <ArrowRight
                       aria-hidden="true"
                       className="size-4 transition-transform duration-300 group-hover:translate-x-1"
@@ -214,6 +219,15 @@ export default async function DestinationPage({ params }: Props) {
               </StaggerItem>
             ))}
           </Stagger>
+
+          {destination.notice ? (
+            <Reveal delay={0.1}>
+              <p className="mt-8 rounded-2xl border border-gold-500/30 bg-gold-500/[0.06] px-6 py-4 text-sm leading-relaxed text-foreground">
+                <span className="font-semibold">Please note: </span>
+                {destination.notice}
+              </p>
+            </Reveal>
+          ) : null}
         </Container>
       </Section>
 

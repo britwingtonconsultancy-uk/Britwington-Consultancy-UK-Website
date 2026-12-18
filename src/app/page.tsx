@@ -22,18 +22,32 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { FaqJsonLd } from "@/components/seo/json-ld";
 import { HomeHero } from "@/components/home/hero";
 
+const HOME_TITLE = "Free Healthcare Recruitment: UK, Ireland & NZ";
+const HOME_DESCRIPTION =
+  "Free, ethical recruitment for nurses, doctors and allied health staff in the UK, Ireland and New Zealand, plus free NZ registration support. No candidate fees.";
+
 export const metadata: Metadata = {
-  title: "Healthcare Registration, Recruitment & Visas | UK & Ireland",
-  description:
-    "HCPC, NMC, GMC and CORU registration, ethical healthcare recruitment across the UK and Ireland, and visa guidance, from a UK-registered consultancy.",
+  title: { absolute: `${HOME_TITLE} | Britwington` },
+  description: HOME_DESCRIPTION,
   alternates: { canonical: "/" },
   openGraph: {
     url: company.siteUrl,
-    title: "Healthcare Registration, Recruitment & Visas in the UK & Ireland",
-    description:
-      "Professional registration, ethical recruitment and visa guidance for healthcare professionals moving to the United Kingdom and Ireland.",
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
   },
 };
+
+const TRUST_STATS = [
+  { value: "£0", label: "Recruitment fees for candidates, in every country" },
+  { value: "3", label: "Countries: United Kingdom, Ireland and New Zealand" },
+  { value: "Free", label: "New Zealand registration support with NCNZ, MCNZ and allied boards" },
+  { value: "ERL", label: "Listed on the NHS Employers Ethical Recruiters List" },
+];
 
 export default function HomePage() {
   const latestInsights = getSortedInsights().slice(0, 3);
@@ -43,6 +57,22 @@ export default function HomePage() {
       <FaqJsonLd id="home-faq" items={featuredFaq} />
 
       <HomeHero />
+
+      {/* ------------------------------------------------- trust strip */}
+      <section aria-label="Our commitments to candidates" className="relative border-b border-border/70 bg-card">
+        <Container>
+          <Stagger as="ul" className="grid divide-y divide-border/70 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+            {TRUST_STATS.map((stat) => (
+              <StaggerItem as="li" key={stat.label} className="flex items-center gap-5 px-2 py-7 lg:px-8">
+                <span className="font-display text-4xl leading-none tracking-[-0.03em] text-navy-900 dark:text-gold-400">
+                  {stat.value}
+                </span>
+                <span className="text-sm leading-snug text-muted-foreground">{stat.label}</span>
+              </StaggerItem>
+            ))}
+          </Stagger>
+        </Container>
+      </section>
 
       {/* ------------------------------------------------------ pillars */}
       <Section spacing="lg" tone="muted">
@@ -81,8 +111,8 @@ export default function HomePage() {
           <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
             <SectionHeading
               eyebrow="What we do"
-              title="Three systems that depend on each other"
-              description="Registration, recruitment and immigration each have their own requirements, and each is gated by the others. Handling them together is what keeps a timeline from stalling."
+              title="Registration and recruitment in three countries"
+              description="UK and Irish registration, recruitment and visa guidance, plus free New Zealand registration support and recruitment. Handled together so your timeline never stalls."
               className="lg:max-w-2xl"
             />
 
@@ -200,11 +230,11 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Destinations"
-            title="Two countries, compared honestly"
-            description="For some professions one country is clearly faster. For others the difference is small and the decision is personal. Either way, the choice should be made with the facts in front of you."
+            title="Three countries, compared honestly"
+            description="The UK, Ireland and New Zealand each regulate healthcare differently. We help you choose with the facts in front of you, and recruitment is free wherever you go."
           />
 
-          <Stagger className="mt-14 grid gap-6 lg:grid-cols-2">
+          <Stagger className="mt-14 grid gap-6 lg:grid-cols-3">
             {destinations.map((destination) => (
               <StaggerItem key={destination.slug}>
                 <Link
@@ -225,7 +255,7 @@ export default function HomePage() {
                     {destination.heroSubheadline}
                   </p>
 
-                  <dl className="mt-7 grid gap-4 border-t border-border/70 pt-6 sm:grid-cols-2">
+                  <dl className="mt-7 grid gap-4 border-t border-border/70 pt-6 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
                     <div>
                       <dt className="text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-gold-600 dark:text-gold-400">
                         Regulators
@@ -237,10 +267,12 @@ export default function HomePage() {
 
                     <div>
                       <dt className="text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-gold-600 dark:text-gold-400">
-                        Visa routes
+                        {destination.routesLabel ? "Our support" : "Visa routes"}
                       </dt>
                       <dd className="mt-1.5 text-sm text-foreground">
-                        {destination.visaRoutes.length} covered
+                        {destination.routesLabel
+                          ? "Free"
+                          : `${destination.visaRoutes.length} covered`}
                       </dd>
                     </div>
                   </dl>

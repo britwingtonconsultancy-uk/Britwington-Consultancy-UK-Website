@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 
-import { company, footerNav, legalNav } from "@/lib/data/company";
+import { company, footerNav, legalNav, trust } from "@/lib/data/company";
 import { Container } from "@/components/layout/container";
 import { Logo } from "@/components/common/logo";
 import { NewsletterForm } from "@/components/forms/newsletter-form";
@@ -13,13 +13,18 @@ export function SiteFooter() {
   return (
     <footer className="relative border-t border-white/10 bg-navy-900 text-navy-100 dark:bg-navy-950">
       <Container className="py-16 sm:py-20">
-        <div className="grid gap-12 lg:grid-cols-[1.15fr_2fr]">
+        <div className="grid gap-12 lg:grid-cols-[1fr_2.4fr]">
           {/* -------------------------------------------------- identity */}
           <div className="flex flex-col gap-7">
             <Logo tone="contrast" />
 
             <p className="max-w-sm text-sm leading-relaxed text-navy-200/80">
               {company.shortDescription}
+            </p>
+
+            <p className="inline-flex max-w-sm items-start gap-2.5 rounded-xl border border-gold-500/25 bg-gold-500/[0.06] px-4 py-3 text-xs leading-relaxed text-navy-100">
+              <span aria-hidden="true" className="mt-1 size-1.5 shrink-0 rounded-full bg-gold-400" />
+              {trust.ethicalList}. We never charge candidates for recruitment.
             </p>
 
             <address className="flex flex-col gap-3 text-sm not-italic">
@@ -74,7 +79,7 @@ export function SiteFooter() {
           </div>
 
           {/* ------------------------------------------------ link groups */}
-          <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4">
+          <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 xl:grid-cols-5">
             {footerNav.map((group) => (
               <nav key={group.heading} aria-label={group.heading}>
                 <h2 className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-gold-400">
@@ -106,7 +111,7 @@ export function SiteFooter() {
             </h2>
             <p className="mt-2.5 max-w-md text-sm leading-relaxed text-navy-200/80">
               Occasional updates on registration routes, visa requirements and
-              healthcare opportunities across the UK and Ireland. No spam, and you
+              healthcare opportunities across the UK, Ireland and New Zealand. No spam, and you
               can unsubscribe at any time.
             </p>
           </div>
@@ -121,7 +126,7 @@ export function SiteFooter() {
             number {company.registrationNumber}. Registered office:{" "}
             {company.addressSingleLine}. Information on this website is provided
             for general guidance only and does not constitute legal or
-            immigration advice. Registration and visa decisions rest with the
+            immigration advice. We do not provide New Zealand immigration advice. Registration and visa decisions rest with the
             relevant regulator or immigration authority.
           </p>
 

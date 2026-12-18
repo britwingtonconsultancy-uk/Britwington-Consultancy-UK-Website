@@ -13,7 +13,7 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 export const metadata: Metadata = {
   title: "About Britwington Consultancy UK Ltd",
   description:
-    "A UK-registered consultancy supporting healthcare professionals with registration, ethical recruitment and visa guidance across the UK and Ireland.",
+    "London-based, ethical healthcare recruiter listed on the NHS Employers Ethical Recruiters List. Free recruitment across the UK, Ireland and New Zealand.",
   alternates: { canonical: "/about" },
   openGraph: {
     url: "/about",
@@ -28,7 +28,7 @@ const COMPANY_FACTS = [
   { label: "Company number", value: company.registrationNumber },
   { label: "Jurisdiction", value: "England & Wales" },
   { label: "Registered office", value: company.addressSingleLine },
-  { label: "Countries served", value: company.countriesServed.join(" and ") },
+  { label: "Countries served", value: new Intl.ListFormat("en-GB", { type: "conjunction" }).format(company.countriesServed) },
 ];
 
 export default function AboutPage() {
@@ -37,7 +37,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About us"
         title="A consultancy built around what candidates are not usually told"
-        description="Britwington Consultancy UK Ltd supports healthcare professionals through professional registration, ethical recruitment and the visa routes into the United Kingdom and Ireland. We are specific about how we work, because in this sector specificity is what trust is actually made of."
+        description="Britwington Consultancy UK Ltd supports healthcare professionals through professional registration, ethical recruitment and, in the UK and Ireland, visa guidance. In New Zealand we provide free registration support and free recruitment. We are specific about how we work, because in this sector specificity is what trust is actually made of."
         breadcrumbs={[{ label: "About", href: "/about" }]}
         actions={
           <>
@@ -64,7 +64,10 @@ export default function AboutPage() {
                   specialising in healthcare recruitment, professional
                   registration support, visa guidance and career assistance for
                   healthcare professionals seeking opportunities in the United
-                  Kingdom and Ireland.
+                  Kingdom, Ireland and New Zealand. We are listed on the NHS
+                  Employers Ethical Recruiters List, we follow the UK Code of
+                  Practice for international recruitment, and we never charge
+                  candidates for recruitment.
                 </p>
 
                 <p className="text-base leading-relaxed text-muted-foreground">
@@ -185,7 +188,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Our scope"
             title="The regulators and countries we cover"
-            description="Four regulators across two countries. Working across both means the choice between them can be made on the facts rather than on which one a consultancy happens to handle."
+            description="UK, Irish and New Zealand regulators. Working across all three means the choice between them can be made on the facts rather than on which one a consultancy happens to handle."
           />
 
           <Stagger className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">

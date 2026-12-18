@@ -11,11 +11,11 @@
 export const company = {
   legalName: "Britwington Consultancy UK Ltd",
   shortName: "Britwington",
-  tagline: "Your healthcare career in the UK and Ireland, guided end to end",
+  tagline: "Your healthcare career in the UK, Ireland and New Zealand, guided end to end",
   description:
-    "Britwington Consultancy UK Ltd is a UK-based consultancy supporting healthcare professionals with HCPC, CORU, GMC and NMC registration, ethical recruitment across the UK and Ireland, visa guidance, interview preparation and career support.",
+    "Britwington Consultancy UK Ltd is a London-based healthcare recruitment consultancy, listed on the NHS Employers Ethical Recruiters List. Free recruitment for nurses, doctors and allied health professionals across the UK, Ireland and New Zealand, free New Zealand registration support (NCNZ, MCNZ and allied health boards), plus HCPC, NMC, GMC and CORU registration guidance.",
   shortDescription:
-    "UK-based consultancy for healthcare professionals: professional registration, ethical recruitment, visa guidance and career support across the UK and Ireland.",
+    "Ethical healthcare recruitment across the UK, Ireland and New Zealand. Free for candidates, with free New Zealand registration support and HCPC, NMC, GMC and CORU guidance.",
 
   registrationNumber: "16913776",
 
@@ -45,19 +45,45 @@ export const company = {
   siteUrl: "https://www.britwington.com",
   locale: "en_GB",
 
-  countriesServed: ["United Kingdom", "Ireland"],
+  countriesServed: ["United Kingdom", "Ireland", "New Zealand"],
 
-  /**
-   * PLACEHOLDER — add real profile URLs before launch, or leave empty.
-   * Empty strings are filtered out at render time, so no dead links ship.
-   */
+  /** Empty strings are filtered out at render time, so no dead links ship. */
   social: {
     linkedin: "",
     facebook: "",
-    instagram: "",
+    instagram: "https://www.instagram.com/britwington_consultancy_uk_ltd/",
     x: "",
   },
 } as const;
+
+/**
+ * Candidate commitments confirmed by the business (December 2026). Stated once
+ * here so every page uses identical wording.
+ */
+export const trust = {
+  ethicalList: "Listed on the NHS Employers Ethical Recruiters List",
+  codeOfPractice:
+    "We follow the UK Code of Practice for the international recruitment of health and social care personnel, and never charge candidates for recruitment.",
+  freeRecruitment: "Recruitment is free for candidates in the UK, Ireland and New Zealand",
+  freeNzRegistration: "New Zealand registration support is free",
+  interviewPrep: "Interview preparation if you are shortlisted",
+  nzAdviceNotice:
+    "We provide New Zealand registration and recruitment support only. We do not provide New Zealand immigration advice. For visa questions, use Immigration New Zealand or a licensed immigration adviser.",
+} as const;
+
+export const nzRegulators = [
+  { abbr: "NCNZ", name: "Nursing Council of New Zealand", covers: "Registered nurses", href: "/services/nz-nursing-registration" },
+  { abbr: "MCNZ", name: "Medical Council of New Zealand", covers: "Doctors", href: "/services/nz-medical-registration" },
+  { abbr: "PBNZ", name: "Physiotherapy Board of New Zealand", covers: "Physiotherapists", href: "/services/nz-allied-health-registration" },
+  { abbr: "OTBNZ", name: "Occupational Therapy Board of New Zealand", covers: "Occupational therapists", href: "/services/nz-allied-health-registration" },
+  { abbr: "MRTB", name: "Medical Radiation Technologists Board", covers: "Radiographers and sonographers", href: "/services/nz-allied-health-registration" },
+  { abbr: "MSC", name: "Medical Sciences Council of New Zealand", covers: "Medical laboratory scientists", href: "/services/nz-allied-health-registration" },
+  { abbr: "NZPB", name: "New Zealand Psychologists Board", covers: "Psychologists", href: "/services/nz-allied-health-registration" },
+  { abbr: "PCNZ", name: "Paramedic Council", covers: "Paramedics", href: "/services/nz-allied-health-registration" },
+  { abbr: "DBNZ", name: "Dietitians Board", covers: "Dietitians", href: "/services/nz-allied-health-registration" },
+  { abbr: "PodNZ", name: "Podiatrists Board", covers: "Podiatrists", href: "/services/nz-allied-health-registration" },
+  { abbr: "NZSTA", name: "New Zealand Speech-language Therapists' Association", covers: "Speech and language therapists", href: "/services/nz-allied-health-registration" },
+] as const;
 
 export const regulators = [
   {
@@ -79,10 +105,34 @@ export const regulators = [
     href: "/services/gmc-registration",
   },
   {
+    abbr: "NMBI",
+    name: "Nursing and Midwifery Board of Ireland",
+    country: "Ireland",
+    href: "/who-we-help/nurses",
+  },
+  {
     abbr: "CORU",
     name: "Regulating Health and Social Care Professionals",
     country: "Ireland",
     href: "/services/coru-registration",
+  },
+  {
+    abbr: "NCNZ",
+    name: "Nursing Council of New Zealand",
+    country: "New Zealand",
+    href: "/services/nz-nursing-registration",
+  },
+  {
+    abbr: "MCNZ",
+    name: "Medical Council of New Zealand",
+    country: "New Zealand",
+    href: "/services/nz-medical-registration",
+  },
+  {
+    abbr: "AHP",
+    name: "Allied health boards: PBNZ, OTBNZ, MRTB, MSC, NZPB and more",
+    country: "New Zealand",
+    href: "/services/nz-allied-health-registration",
   },
 ] as const;
 
@@ -106,7 +156,7 @@ export const primaryNav: NavGroup[] = [
   {
     label: "Services",
     href: "/services",
-    description: "Registration, recruitment and visa support in one place.",
+    description: "Free recruitment and registration support across three countries.",
     columns: [
       {
         heading: "Professional registration",
@@ -159,7 +209,32 @@ export const primaryNav: NavGroup[] = [
         ],
       },
       {
-        heading: "Visa & immigration",
+        heading: "New Zealand",
+        items: [
+          {
+            label: "NZ Nursing Registration (NCNZ)",
+            href: "/services/nz-nursing-registration",
+            description: "Free support for registered nurses",
+          },
+          {
+            label: "NZ Medical Registration (MCNZ)",
+            href: "/services/nz-medical-registration",
+            description: "Free support for doctors",
+          },
+          {
+            label: "NZ Allied Health Registration",
+            href: "/services/nz-allied-health-registration",
+            description: "Physio, OT, radiography, lab science and more",
+          },
+          {
+            label: "New Zealand Healthcare Jobs",
+            href: "/services/new-zealand-healthcare-recruitment",
+            description: "Free recruitment, no candidate fees",
+          },
+        ],
+      },
+      {
+        heading: "UK & Ireland visas",
         items: [
           {
             label: "UK Health & Care Worker Visa",
@@ -193,17 +268,17 @@ export const primaryNav: NavGroup[] = [
       {
         label: "Nurses & Midwives",
         href: "/who-we-help/nurses",
-        description: "NMC or CORU registration, then placement",
+        description: "NMC, CORU or NCNZ registration, then placement",
       },
       {
         label: "Doctors & Physicians",
         href: "/who-we-help/doctors",
-        description: "GMC registration and UK medical careers",
+        description: "GMC and MCNZ registration, UK and NZ careers",
       },
       {
         label: "Allied Health Professionals",
         href: "/who-we-help/allied-health-professionals",
-        description: "HCPC and CORU regulated professions",
+        description: "HCPC, CORU and NZ board regulated professions",
       },
       {
         label: "Healthcare Students",
@@ -215,7 +290,7 @@ export const primaryNav: NavGroup[] = [
   {
     label: "Destinations",
     href: "/destinations",
-    description: "Two countries, two systems, one consultancy.",
+    description: "Three countries, three systems, one consultancy.",
     children: [
       {
         label: "United Kingdom",
@@ -226,6 +301,11 @@ export const primaryNav: NavGroup[] = [
         label: "Ireland",
         href: "/destinations/ireland",
         description: "CORU and the Critical Skills Employment Permit",
+      },
+      {
+        label: "New Zealand",
+        href: "/destinations/new-zealand",
+        description: "NCNZ, MCNZ and allied boards, free support",
       },
     ],
   },
@@ -260,6 +340,16 @@ export const footerNav = [
       { label: "Ethical Recruitment", href: "/services/ethical-recruitment" },
       { label: "Interview Preparation", href: "/services/interview-preparation" },
       { label: "Career Guidance", href: "/services/career-guidance" },
+    ],
+  },
+  {
+    heading: "New Zealand",
+    items: [
+      { label: "Work in New Zealand", href: "/destinations/new-zealand" },
+      { label: "NZ Nursing Registration", href: "/services/nz-nursing-registration" },
+      { label: "NZ Medical Registration", href: "/services/nz-medical-registration" },
+      { label: "NZ Allied Health Registration", href: "/services/nz-allied-health-registration" },
+      { label: "New Zealand Healthcare Jobs", href: "/services/new-zealand-healthcare-recruitment" },
     ],
   },
   {

@@ -13,7 +13,7 @@ export type Benefit = {
   description: string;
 };
 
-export type ServiceCategory = "registration" | "recruitment" | "visa";
+export type ServiceCategory = "registration" | "recruitment" | "visa" | "new-zealand";
 
 export type Service = {
   slug: string;
@@ -22,12 +22,14 @@ export type Service = {
   title: string;
   /** Short label used in tight spaces such as nav pills and related-service cards. */
   navLabel?: string;
+  /** Small highlight pill on cards, e.g. "Free". */
+  badge?: string;
   shortDescription: string;
   seoTitle: string;
   seoDescription: string;
   keywords?: string[];
   /** Derived from the slug by `getServiceRegion` when not set explicitly. */
-  region?: "United Kingdom" | "Ireland" | "United Kingdom & Ireland";
+  region?: "United Kingdom" | "Ireland" | "New Zealand" | "United Kingdom & Ireland";
   heroEyebrow: string;
   heroHeadline: string;
   heroSubheadline: string;
@@ -77,6 +79,16 @@ export type Destination = {
   intro: string[];
   regulators: { abbr: string; name: string; covers: string; href: string }[];
   visaRoutes: { title: string; description: string; href: string }[];
+  /** Overrides for the routes section, used where we offer support pathways rather than visa routes. */
+  routesLabel?: string;
+  routesEyebrow?: string;
+  routesTitle?: string;
+  routesDescription?: string;
+  /** Short line shown on cards, e.g. "Free registration support". */
+  cardTagline?: string;
+  /** Compliance note rendered beneath the routes section. */
+  notice?: string;
+  keywords?: string[];
   highlights: Benefit[];
   faq: FaqItem[];
 };
@@ -86,6 +98,7 @@ export type Insight = {
   title: string;
   description: string;
   seoTitle: string;
+  keywords?: string[];
   category: "Registration" | "Recruitment" | "Visas" | "Careers";
   publishedAt: string;
   updatedAt?: string;

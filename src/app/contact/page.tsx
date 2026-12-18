@@ -15,13 +15,13 @@ import { FaqJsonLd } from "@/components/seo/json-ld";
 export const metadata: Metadata = {
   title: "Contact Us: Request a Free Consultation",
   description:
-    "Request a free consultation about HCPC, NMC, GMC or CORU registration, healthcare recruitment in the UK and Ireland, or your visa route.",
+    "Free consultation on HCPC, NMC, GMC, CORU, NCNZ or MCNZ registration and free healthcare recruitment in the UK, Ireland and New Zealand. WhatsApp +44 7760 940401.",
   alternates: { canonical: "/contact" },
   openGraph: {
     url: "/contact",
     title: "Contact Britwington Consultancy",
     description:
-      "Request a free consultation about registration, recruitment or visa routes into UK and Irish healthcare.",
+      "Request a free consultation about registration and recruitment in UK, Irish and New Zealand healthcare.",
   },
 };
 

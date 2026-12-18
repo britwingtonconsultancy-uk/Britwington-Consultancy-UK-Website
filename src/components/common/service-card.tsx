@@ -9,6 +9,7 @@ const CATEGORY_LABEL: Record<Service["category"], string> = {
   registration: "Registration",
   recruitment: "Recruitment",
   visa: "Visa",
+  "new-zealand": "New Zealand",
 };
 
 /**
@@ -54,8 +55,13 @@ export function ServiceCard({
       </div>
 
       <div className="mt-5 flex flex-1 flex-col">
-        <span className="text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-gold-600 dark:text-gold-400">
+        <span className="flex flex-wrap items-center gap-2 text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-gold-600 dark:text-gold-400">
           {CATEGORY_LABEL[service.category]}
+          {service.badge ? (
+            <span className="rounded-full bg-emerald-500/12 px-2 py-0.5 text-[0.62rem] tracking-[0.12em] text-emerald-700 ring-1 ring-emerald-600/20 dark:text-emerald-300">
+              {service.badge}
+            </span>
+          ) : null}
         </span>
 
         <h3 className="mt-2 font-display text-lg leading-snug tracking-[-0.01em] text-foreground">

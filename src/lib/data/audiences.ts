@@ -14,15 +14,15 @@ export const audiences: Audience[] = [
     title: "Nurses & Midwives",
     plural: "nurses and midwives",
     icon: "HeartPulse",
-    seoTitle: "UK & Ireland Careers for Nurses",
+    seoTitle: "Nursing Jobs UK, Ireland & New Zealand",
     seoDescription:
-      "NMC and CORU registration support, ethical recruitment and visa guidance for international nurses and midwives moving to the UK or Ireland.",
+      "Free recruitment for nurses and midwives in the UK, Ireland and New Zealand. NMC, NMBI and free NCNZ registration support. No candidate fees, ever.",
     heroEyebrow: "For nurses & midwives",
     heroHeadline: "From your first application to your first shift",
     heroSubheadline:
-      "Nursing and midwifery is the most heavily recruited healthcare field in both the UK and Ireland, and the most tightly regulated. We guide you through registration, placement and your visa in the right order.",
+      "Nursing and midwifery is the most heavily recruited healthcare field in the UK, Ireland and New Zealand, and the most tightly regulated. We guide you through registration and placement in the right order, and recruitment is free.",
     intro: [
-      "Nurses and midwives are regulated by the Nursing and Midwifery Council in the UK and by CORU-aligned arrangements in Ireland. Both routes assess your qualification, your recent clinical practice and your English language proficiency, and both can require competence testing depending on where you trained.",
+      "Nurses and midwives are regulated by the Nursing and Midwifery Council (NMC) in the UK, the Nursing and Midwifery Board of Ireland (NMBI) in Ireland, and the Nursing Council of New Zealand (NCNZ) in New Zealand, where our registration support is free. Each route assesses your qualification, your recent clinical practice and your English language proficiency, and both can require competence testing depending on where you trained.",
       "The process has more moving parts than most professions: an application, document verification, English testing, health and character declarations, and (for many overseas-trained nurses in the UK) a two-part Test of Competence. Each stage depends on the one before it, which is why sequencing matters so much.",
     ],
     regulators: [
@@ -32,16 +32,21 @@ export const audiences: Audience[] = [
         href: "/services/nmc-registration",
       },
       {
-        abbr: "CORU",
-        label: "Health and social care regulation, Ireland",
-        href: "/services/coru-registration",
+        abbr: "NMBI",
+        label: "Nursing and Midwifery Board of Ireland",
+        href: "/destinations/ireland",
+      },
+      {
+        abbr: "NCNZ",
+        label: "Nursing Council of New Zealand, free support",
+        href: "/services/nz-nursing-registration",
       },
     ],
     pathway: [
       {
         title: "Confirm your route",
         description:
-          "UK or Ireland, and which regulator applies. Where you trained affects both the requirements and the likely timeline.",
+          "UK, Ireland or New Zealand, and which regulator applies. Where you trained affects both the requirements and the likely timeline.",
       },
       {
         title: "English language evidence",
@@ -93,8 +98,9 @@ export const audiences: Audience[] = [
     ],
     services: [
       "nmc-registration",
-      "coru-registration",
+      "nz-nursing-registration",
       "healthcare-recruitment",
+      "new-zealand-healthcare-recruitment",
       "uk-health-care-worker-visa",
       "interview-preparation",
     ],
@@ -123,9 +129,9 @@ export const audiences: Audience[] = [
     title: "Doctors & Physicians",
     plural: "doctors and general physicians",
     icon: "Stethoscope",
-    seoTitle: "UK Careers for International Doctors",
+    seoTitle: "Doctor Jobs in the UK & New Zealand",
     seoDescription:
-      "GMC registration support, ethical recruitment and visa guidance for international medical graduates and general physicians seeking to practise in the UK.",
+      "GMC registration support and free MCNZ registration support for doctors. Free, ethical recruitment into UK and New Zealand medical roles. No candidate fees.",
     heroEyebrow: "For doctors & physicians",
     heroHeadline: "A clear route to practising medicine in the UK",
     heroSubheadline:
@@ -139,6 +145,11 @@ export const audiences: Audience[] = [
         abbr: "GMC",
         label: "General Medical Council, United Kingdom",
         href: "/services/gmc-registration",
+      },
+      {
+        abbr: "MCNZ",
+        label: "Medical Council of New Zealand, free support",
+        href: "/services/nz-medical-registration",
       },
     ],
     pathway: [
@@ -197,6 +208,7 @@ export const audiences: Audience[] = [
     ],
     services: [
       "gmc-registration",
+      "nz-medical-registration",
       "healthcare-recruitment",
       "uk-health-care-worker-visa",
       "interview-preparation",
@@ -227,15 +239,15 @@ export const audiences: Audience[] = [
     title: "Allied Health Professionals",
     plural: "allied health professionals",
     icon: "ClipboardCheck",
-    seoTitle: "Registration for Allied Health Professionals",
+    seoTitle: "Allied Health Jobs UK, Ireland & New Zealand",
     seoDescription:
-      "HCPC and CORU registration, recruitment and visa support for physiotherapists, radiographers, biomedical scientists, dietitians and paramedics.",
+      "HCPC, CORU and free New Zealand board registration support for physiotherapists, OTs, radiographers, lab scientists and paramedics. Free recruitment.",
     heroEyebrow: "For allied health professionals",
     heroHeadline: "Specialist routes for specialist professions",
     heroSubheadline:
       "Physiotherapy, radiography, biomedical science, occupational therapy, dietetics, speech and language therapy, paramedic practice. Each is assessed against its own standards. Generic advice does not serve any of them well.",
     intro: [
-      "Allied health professions are regulated by the Health and Care Professions Council in the UK and by CORU in Ireland. Both regulators protect professional titles: you cannot practise under a protected title, or in most cases be employed in the role at all, until you are on the register.",
+      "Allied health professions are regulated by the Health and Care Professions Council in the UK, by CORU in Ireland, and in New Zealand by a dedicated board for each profession (PBNZ, OTBNZ, MRTB, MSC, NZPB and others), where our registration support is free. All of them protect professional titles: you cannot practise under a protected title, or in most cases be employed in the role at all, until you are on the register.",
       "What makes these professions distinct is that assessment is profession-specific. The standards of proficiency for a radiographer are not the standards for a dietitian, and an application that reads as generic will attract requests for further information. Evidencing your training and clinical experience against the correct standards is the substance of a strong application.",
     ],
     regulators: [
@@ -248,6 +260,11 @@ export const audiences: Audience[] = [
         abbr: "CORU",
         label: "Health and social care regulation, Ireland",
         href: "/services/coru-registration",
+      },
+      {
+        abbr: "NZ boards",
+        label: "New Zealand allied health boards, free support",
+        href: "/services/nz-allied-health-registration",
       },
     ],
     pathway: [
@@ -307,6 +324,7 @@ export const audiences: Audience[] = [
     services: [
       "hcpc-registration",
       "coru-registration",
+      "nz-allied-health-registration",
       "healthcare-recruitment",
       "uk-health-care-worker-visa",
       "ireland-critical-skills-visa",

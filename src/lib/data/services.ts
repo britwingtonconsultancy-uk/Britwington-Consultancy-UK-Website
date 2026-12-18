@@ -1,6 +1,7 @@
 import type { Service } from "@/lib/types";
+import { nzServices } from "@/lib/data/services-nz";
 
-export const services: Service[] = [
+const coreServices: Service[] = [
   // ---------------------------------------------------------------- HCPC
   {
     slug: "hcpc-registration",
@@ -415,21 +416,37 @@ export const services: Service[] = [
     category: "recruitment",
     icon: "Users",
     title: "UK & Ireland Healthcare Recruitment",
+    badge: "Free",
     shortDescription:
-      "Ethical recruitment connecting registered healthcare professionals with employers across the United Kingdom and Ireland.",
-    seoTitle: "Healthcare Recruitment in the UK & Ireland",
+      "Free, ethical recruitment connecting nurses, doctors and allied health professionals with employers across the United Kingdom and Ireland.",
+    seoTitle: "Free Healthcare Recruitment, UK & Ireland",
     seoDescription:
-      "Ethical healthcare recruitment across the UK and Ireland for registered nurses, doctors and allied health professionals.",
+      "Free, ethical healthcare recruitment in the UK and Ireland for nurses, doctors and allied health professionals. Listed on the NHS Ethical Recruiters List.",
+    keywords: [
+      "healthcare recruitment UK",
+      "nursing jobs UK for international nurses",
+      "NHS jobs for overseas nurses",
+      "healthcare jobs Ireland",
+      "ethical healthcare recruitment agency",
+      "free healthcare recruitment",
+      "allied health jobs UK",
+      "doctor jobs UK international",
+    ],
     heroEyebrow: "Recruitment",
-    heroHeadline: "Healthcare careers, placed ethically",
+    heroHeadline: "Healthcare careers, placed ethically and free of charge",
     heroSubheadline:
-      "We connect registered healthcare professionals with employers across the UK and Ireland, with the role, the employer and the terms set out in writing before you commit to anything.",
+      "We connect healthcare professionals with employers across the UK and Ireland. Recruitment is free for candidates, and the role, the employer and the terms are set out in writing before you commit to anything.",
     overviewHeading: "How our recruitment service works",
     overview: [
       "Britwington Consultancy is engaged by healthcare employers across the United Kingdom and Ireland to find qualified, registered professionals. That relationship is disclosed to you at the outset rather than left implicit, so you always know who is paying us and for what.",
       "Recruitment sits alongside registration and visa support rather than separately from it. Most placements depend on a registration being in place or clearly in progress, and on a visa route that matches the offer, which is why we sequence all three together.",
     ],
     benefits: [
+      {
+        title: "Free for candidates",
+        description:
+          "We never charge candidates for recruitment. Listed on the NHS Employers Ethical Recruiters List.",
+      },
       {
         title: "Terms before commitment",
         description:
@@ -485,11 +502,9 @@ export const services: Service[] = [
     ],
     faq: [
       {
-        // PLACEHOLDER — if a confirmed zero-candidate-fee policy applies,
-        // state it here plainly. See docs/CONTENT-REVIEW.md.
         question: "What will this cost me?",
         answer:
-          "Any costs that apply to you are set out in writing before you commit to anything, and you will never be asked to pay for something that has not been explained and agreed in advance. If you are ever unclear about who is paying for what, ask us directly. That question always deserves a straight answer.",
+          "Nothing. Recruitment is free for candidates. We are listed on the NHS Employers Ethical Recruiters List, we follow the UK Code of Practice for international recruitment, and we never charge candidates for recruitment. We are paid by employers.",
       },
       {
         question: "Do I need to already be registered with HCPC, CORU, GMC or NMC?",
@@ -1196,6 +1211,8 @@ export const services: Service[] = [
   },
 ];
 
+export const services: Service[] = [...coreServices, ...nzServices];
+
 /* ------------------------------------------------------------- accessors --- */
 
 export function getServiceBySlug(slug: string): Service | undefined {
@@ -1209,6 +1226,7 @@ export function getServicesByCategory(category: Service["category"]): Service[] 
 /** Region is implied by the slug, so it does not need repeating in every entry. */
 export function getServiceRegion(service: Service): NonNullable<Service["region"]> {
   if (service.region) return service.region;
+  if (/(^|-)(nz|new-zealand)(-|$)/.test(service.slug)) return "New Zealand";
   if (/(^|-)(ireland|coru)/.test(service.slug)) return "Ireland";
   if (/(^|-)(uk|hcpc|gmc|nmc)/.test(service.slug)) return "United Kingdom";
   return "United Kingdom & Ireland";
@@ -1257,7 +1275,7 @@ export const serviceCategories = [
     label: "Recruitment & career",
     tagline: "Placement · Interviews · Strategy",
     description:
-      "Ethical recruitment across the UK and Ireland, plus the interview preparation and career guidance that turn a registration into an offer.",
+      "Free, ethical recruitment across the UK and Ireland, plus the interview preparation and career guidance that turn a registration into an offer.",
     icon: "Users",
   },
   {
@@ -1265,7 +1283,15 @@ export const serviceCategories = [
     label: "Visa & immigration",
     tagline: "Work routes · Study routes",
     description:
-      "Work and study routes into both countries, prepared accurately and aligned to your job offer, sponsorship or course start date.",
+      "Work and study routes into the UK and Ireland, prepared accurately and aligned to your job offer, sponsorship or course start date.",
     icon: "Plane",
+  },
+  {
+    id: "new-zealand" as const,
+    label: "New Zealand",
+    tagline: "Free registration · Free recruitment",
+    description:
+      "Free registration support with NCNZ, MCNZ and the allied health boards, and free recruitment into New Zealand healthcare roles. Registration and recruitment support only, no immigration advice.",
+    icon: "Globe2",
   },
 ];

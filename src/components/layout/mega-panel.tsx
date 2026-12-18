@@ -42,7 +42,12 @@ export default function MegaPanel({
       className="absolute left-0 right-0 top-[calc(100%+0.5rem)] hidden lg:block"
     >
       <div className="overflow-hidden rounded-2xl border border-border/70 bg-popover/95 shadow-[0_28px_70px_-30px_rgba(10,22,40,0.5)] backdrop-blur-xl">
-        <div className="grid gap-8 p-7 lg:grid-cols-[1fr_2.6fr]">
+        <div
+          className={cn(
+            "grid gap-8 p-7",
+            columns.length > 3 ? "lg:grid-cols-[0.8fr_3.4fr]" : "lg:grid-cols-[1fr_2.6fr]"
+          )}
+        >
           <div className="flex flex-col justify-between gap-6 rounded-xl bg-muted/50 p-6">
             <div>
               <p className="font-display text-lg tracking-[-0.01em] text-foreground">
@@ -72,7 +77,11 @@ export default function MegaPanel({
           <div
             className={cn(
               "grid gap-x-6 gap-y-1",
-              columns.length > 1 ? "sm:grid-cols-3" : "sm:grid-cols-2"
+              columns.length > 3
+                ? "sm:grid-cols-4"
+                : columns.length > 1
+                  ? "sm:grid-cols-3"
+                  : "sm:grid-cols-2"
             )}
           >
             {columns.map((column) => (

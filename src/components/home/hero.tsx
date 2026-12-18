@@ -1,18 +1,20 @@
 ﻿import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 
-import { company, regulators } from "@/lib/data/company";
+import { company, regulators, trust } from "@/lib/data/company";
 import { Container } from "@/components/layout/container";
 import { Aurora } from "@/components/common/aurora";
 import { CtaLink } from "@/components/common/cta-link";
 import { Eyebrow } from "@/components/common/section-heading";
-import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
+import { Reveal } from "@/components/motion/reveal";
 
 const PROOF_POINTS = [
-  "Registration, recruitment and visas handled together",
-  "Both UK and Ireland routes, compared honestly",
-  "Terms in writing before you commit to anything",
+  "Free recruitment in the UK, Ireland and New Zealand",
+  "Free New Zealand registration support: NCNZ, MCNZ and allied boards",
+  "Listed on the NHS Employers Ethical Recruiters List",
 ];
+
+const COUNTRIES = ["United Kingdom", "Ireland", "New Zealand"] as const;
 
 export function HomeHero() {
   return (
@@ -31,12 +33,12 @@ export function HomeHero() {
           {/* ------------------------------------------------- headline */}
           <div className="flex min-w-0 flex-col gap-7">
             <Reveal>
-              <Eyebrow tone="contrast">United Kingdom · Ireland</Eyebrow>
+              <Eyebrow tone="contrast">United Kingdom · Ireland · New Zealand</Eyebrow>
             </Reveal>
 
             <Reveal delay={0.06}>
               <h1 className="text-balance font-display text-4xl leading-[1.06] tracking-[-0.03em] text-white sm:text-5xl lg:text-[3.85rem]">
-                Your healthcare career in the UK and Ireland,{" "}
+                Your healthcare career in the UK, Ireland and New Zealand,{" "}
                 <span className="relative whitespace-nowrap text-gold-400">
                   guided end to end
                   <svg
@@ -59,10 +61,10 @@ export function HomeHero() {
 
             <Reveal delay={0.12}>
               <p className="max-w-xl text-base leading-relaxed text-navy-100/80 sm:text-lg">
-                Professional registration with the HCPC, NMC, GMC and CORU.
-                Ethical recruitment across two countries. Visa guidance that
-                aligns to your start date. One consultancy, sequenced so nothing
-                waits on something it did not need to.
+                For nurses, doctors and allied health professionals from the UK,
+                Ireland, USA, Canada, South Africa and Australia. Registration
+                with the HCPC, NMC, GMC, CORU and New Zealand&apos;s boards, and
+                ethical recruitment that never costs you a penny.
               </p>
             </Reveal>
 
@@ -84,8 +86,8 @@ export function HomeHero() {
                 Request a free consultation
               </CtaLink>
 
-              <CtaLink href="/services" variant="contrast" size="lg">
-                Explore our services
+              <CtaLink href="/destinations/new-zealand" variant="contrast" size="lg">
+                Work in New Zealand
               </CtaLink>
             </Reveal>
 
@@ -113,34 +115,45 @@ export function HomeHero() {
                 shapes everything that follows.
               </p>
 
-              <Stagger as="ul" className="mt-7 flex flex-col gap-2" delayChildren={0.15}>
-                {regulators.map((regulator) => (
-                  <StaggerItem as="li" key={regulator.abbr}>
-                    <Link
-                      href={regulator.href}
-                      className="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-4 outline-none transition-all duration-300 hover:border-gold-500/35 hover:bg-white/[0.07] focus-visible:ring-3 focus-visible:ring-gold-500/50"
-                    >
-                      <span className="grid size-12 shrink-0 place-items-center rounded-lg bg-navy-800 font-display text-sm font-semibold text-gold-400 ring-1 ring-white/10">
-                        {regulator.abbr}
-                      </span>
-
-                      <span className="flex-1 min-w-0">
-                        <span className="block truncate text-sm font-medium text-white">
-                          {regulator.name}
+              <div className="mt-6 flex flex-col gap-5">
+                {COUNTRIES.map((country) => (
+                  <div key={country}>
+                    <p className="mb-2 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-gold-400">
+                      {country}
+                      {country === "New Zealand" ? (
+                        <span className="ml-2 rounded-full bg-emerald-400/15 px-2 py-0.5 text-[0.6rem] tracking-[0.12em] text-emerald-300 ring-1 ring-emerald-400/25">
+                          Free support
                         </span>
-                        <span className="mt-0.5 block text-xs text-navy-300">
-                          {regulator.country}
-                        </span>
-                      </span>
-
-                      <ArrowRight
-                        aria-hidden="true"
-                        className="size-4 shrink-0 text-navy-400 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-gold-400"
-                      />
-                    </Link>
-                  </StaggerItem>
+                      ) : null}
+                    </p>
+                    <ul className="flex flex-wrap gap-2">
+                      {regulators
+                        .filter((regulator) => regulator.country === country)
+                        .map((regulator) => (
+                          <li key={regulator.abbr}>
+                            <Link
+                              href={regulator.href}
+                              title={regulator.name}
+                              className="group inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-3.5 py-2.5 outline-none transition-all duration-300 hover:border-gold-500/40 hover:bg-white/[0.08] focus-visible:ring-3 focus-visible:ring-gold-500/50"
+                            >
+                              <span className="font-display text-sm font-semibold text-white">
+                                {regulator.abbr === "AHP" ? "Allied boards" : regulator.abbr}
+                              </span>
+                              <ArrowRight
+                                aria-hidden="true"
+                                className="size-3.5 text-navy-400 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-gold-400"
+                              />
+                            </Link>
+                          </li>
+                        ))}
+                    </ul>
+                  </div>
                 ))}
-              </Stagger>
+              </div>
+
+              <p className="mt-6 border-t border-white/10 pt-5 text-xs leading-relaxed text-navy-300">
+                {trust.codeOfPractice}
+              </p>
             </div>
           </Reveal>
         </div>

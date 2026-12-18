@@ -22,7 +22,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "What does Britwington Consultancy actually do?",
         answer:
-          "We support healthcare professionals across three connected areas: professional registration with the HCPC, NMC, GMC and CORU; ethical recruitment for roles in the UK and Ireland; and guidance through the work and study visa routes into both countries. Interview preparation and career guidance run alongside all three.",
+          "We support healthcare professionals across three countries. In the UK and Ireland: professional registration with the HCPC, NMC, GMC and CORU, free ethical recruitment, and guidance through the work and study visa routes. In New Zealand: free registration support with NCNZ, MCNZ and the allied health boards, and free recruitment. Interview preparation and career guidance run alongside all of it.",
       },
       {
         question: "Do I need to be registered already to get help finding a job?",
@@ -32,7 +32,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "Which countries do you cover?",
         answer:
-          "The United Kingdom and Ireland. Both are English-speaking healthcare systems that recruit internationally, and each has its own regulators and immigration routes. We work across both so the choice between them can be made on the facts rather than on which one a consultancy happens to handle.",
+          "The United Kingdom, Ireland and New Zealand. All three are English-speaking healthcare systems that recruit internationally, and each has its own regulators. We work across all three so the choice between them can be made on the facts rather than on which one a consultancy happens to handle. In New Zealand we provide registration and recruitment support only, not immigration advice.",
       },
       {
         question: "How do I get started?",
@@ -87,15 +87,12 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "How does your recruitment service work?",
         answer:
-          "We are engaged by healthcare employers in the UK and Ireland to find qualified, registered professionals. We review your registration status, specialism and goals, match you to suitable roles, support your application and interview, and stay involved through onboarding.",
+          "We are engaged by healthcare employers in the UK, Ireland and New Zealand to find qualified, registered professionals. We review your registration status, specialism and goals, match you to suitable roles, support your application and interview, and stay involved through onboarding.",
       },
       {
-        // PLACEHOLDER — if the business operates a confirmed zero-candidate-fee
-        // policy, state it here explicitly. It is a significant differentiator
-        // and should not be implied when it can be asserted.
         question: "Will I be charged for your recruitment service?",
         answer:
-          "Any costs that apply to you are set out in writing before you commit to anything. You will never be asked to pay for something that has not been explained and agreed in advance, and you are free to step away at any point. If you are ever unclear about who is paying for what, ask us directly. That question always deserves a straight answer.",
+          "No. Recruitment is free for candidates in the UK, Ireland and New Zealand, and our New Zealand registration support is free too. We are listed on the NHS Employers Ethical Recruiters List, we follow the UK Code of Practice for international recruitment, and we never charge candidates for recruitment.",
       },
       {
         question: "What kind of employers do you work with?",
@@ -111,6 +108,31 @@ export const faqCategories: FaqCategory[] = [
         question: "What happens if I change my mind?",
         answer:
           "You can withdraw at any stage. Relocating is a significant decision and there is no penalty for deciding a role is not right for you.",
+      },
+    ],
+  },
+  {
+    category: "New Zealand",
+    items: [
+      {
+        question: "Do you help healthcare professionals move to New Zealand?",
+        answer:
+          "Yes. We provide free registration support with the Nursing Council of New Zealand, the Medical Council of New Zealand and the allied health boards, and free recruitment into New Zealand healthcare roles. We welcome graduates from the UK, Ireland, the USA, Canada, South Africa and Australia.",
+      },
+      {
+        question: "Which professions can you support in New Zealand?",
+        answer:
+          "Registered nurses (NCNZ), doctors (MCNZ), physiotherapists (PBNZ), occupational therapists (OTBNZ), radiographers and sonographers (MRTB), medical laboratory scientists (MSC), psychologists (NZPB), paramedics (Paramedic Council), dietitians (Dietitians Board), podiatrists (Podiatrists Board) and speech and language therapists (NZSTA).",
+      },
+      {
+        question: "Is New Zealand registration support really free?",
+        answer:
+          "Yes. Our New Zealand registration support and our recruitment service are both free for candidates. We never charge candidates for recruitment.",
+      },
+      {
+        question: "Do you give New Zealand visa or immigration advice?",
+        answer:
+          "No. We provide registration and recruitment support only. New Zealand immigration advice can only be given by licensed immigration advisers or exempt people, so for visa questions please use Immigration New Zealand or a licensed adviser.",
       },
     ],
   },

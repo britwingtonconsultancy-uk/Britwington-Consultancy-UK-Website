@@ -38,6 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: insight.seoTitle,
     description: insight.description,
+    keywords: insight.keywords,
     alternates: { canonical: url },
     openGraph: {
       type: "article",

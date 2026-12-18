@@ -11,15 +11,23 @@ import { Icon } from "@/components/common/icon";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
 
 export const metadata: Metadata = {
-  title: "Services: Registration, Recruitment & Visas",
+  title: "Healthcare Recruitment & Registration Services",
   description:
-    "HCPC, NMC, GMC and CORU registration, ethical recruitment across the UK and Ireland, visa guidance, interview preparation and career support.",
+    "Free recruitment in the UK, Ireland and New Zealand. Free NZ registration support, plus HCPC, NMC, GMC and CORU registration and visa guidance.",
+  keywords: [
+    "healthcare recruitment services",
+    "nurse registration support",
+    "HCPC registration help",
+    "NCNZ registration help",
+    "New Zealand healthcare registration",
+    "free healthcare recruitment agency",
+  ],
   alternates: { canonical: "/services" },
   openGraph: {
     url: "/services",
     title: "Healthcare Registration, Recruitment & Visa Services",
     description:
-      "Every service Britwington Consultancy provides for healthcare professionals moving to the United Kingdom or Ireland.",
+      "Every service Britwington Consultancy provides for healthcare professionals moving to the United Kingdom, Ireland or New Zealand.",
   },
 };
 

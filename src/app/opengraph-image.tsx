@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 import { company } from "@/lib/data/company";
 
-export const alt = `${company.legalName}, healthcare registration, recruitment and visas for the UK and Ireland`;
+export const alt = `${company.legalName}, free healthcare recruitment across the UK, Ireland and New Zealand`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -75,7 +75,7 @@ export default async function OpenGraphImage() {
               fontFamily: "Helvetica, Arial, sans-serif",
             }}
           >
-            United Kingdom · Ireland
+            United Kingdom · Ireland · New Zealand
           </div>
 
           <div
@@ -87,7 +87,7 @@ export default async function OpenGraphImage() {
               letterSpacing: -1.5,
             }}
           >
-            Your healthcare career in the UK and Ireland, guided end to end
+            Free healthcare recruitment in the UK, Ireland and New Zealand
           </div>
         </div>
 
@@ -103,7 +103,7 @@ export default async function OpenGraphImage() {
           }}
         >
           <div style={{ color: "#adc1dd", fontSize: 22 }}>
-            HCPC · NMC · GMC · CORU · Recruitment · Visas
+            NHS Employers Ethical Recruiters List · No candidate fees
           </div>
           <div style={{ color: "#7d9bc4", fontSize: 20 }}>britwington.com</div>
         </div>

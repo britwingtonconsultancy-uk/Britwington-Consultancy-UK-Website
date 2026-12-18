@@ -42,7 +42,7 @@ const SEQUENCING_NOTES = [
     icon: "Plane",
     title: "Immigration comes last, and moves fastest",
     description:
-      "Work routes in both countries are employer-linked, so a visa application cannot begin until an offer exists. Preparing the evidence in advance is what keeps it short.",
+      "UK and Irish work routes are employer-linked, so a visa application cannot begin until an offer exists. Preparing the evidence in advance is what keeps it short.",
   },
 ];
 

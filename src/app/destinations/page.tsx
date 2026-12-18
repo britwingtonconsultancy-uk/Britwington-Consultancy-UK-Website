@@ -11,25 +11,60 @@ import { Icon } from "@/components/common/icon";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
 
 export const metadata: Metadata = {
-  title: "Destinations: UK & Ireland Healthcare Careers",
+  title: "UK vs Ireland vs New Zealand Healthcare Jobs",
   description:
-    "Compare healthcare careers in the United Kingdom and Ireland: regulators, registration routes, visa options and what actually differs between the two systems.",
+    "Compare healthcare careers in the UK, Ireland and New Zealand: regulators, registration routes and support. Free recruitment for candidates.",
+  keywords: [
+    "UK vs New Zealand nursing",
+    "UK vs Ireland healthcare jobs",
+    "best country for nurses to work abroad",
+    "move abroad as a nurse",
+    "healthcare jobs abroad for UK professionals",
+    "New Zealand vs Ireland physiotherapy",
+  ],
   alternates: { canonical: "/destinations" },
   openGraph: {
     url: "/destinations",
-    title: "UK vs Ireland for Healthcare Professionals",
+    title: "UK vs Ireland vs New Zealand for Healthcare Professionals",
     description:
-      "Two countries, two regulatory systems, two immigration routes, compared honestly.",
+      "Three countries, three regulatory systems, compared honestly. Free recruitment for candidates.",
   },
 };
+
+const COMPARISON: { label: string; values: [string, string, string] }[] = [
+  {
+    label: "Regulators",
+    values: ["HCPC · NMC · GMC", "NMBI · CORU", "NCNZ · MCNZ · allied health boards"],
+  },
+  {
+    label: "Recruitment",
+    values: ["Free for candidates", "Free for candidates", "Free for candidates"],
+  },
+  {
+    label: "Registration support",
+    values: ["Full guidance", "Full guidance", "Free"],
+  },
+  {
+    label: "Interview preparation",
+    values: ["If shortlisted", "If shortlisted", "If shortlisted"],
+  },
+  {
+    label: "Visa guidance from us",
+    values: [
+      "Health & Care Worker and Student routes",
+      "Critical Skills Permit and Student routes",
+      "Not provided: registration and recruitment only",
+    ],
+  },
+];
 
 export default function DestinationsPage() {
   return (
     <>
       <PageHero
         eyebrow="Destinations"
-        title="Two countries, compared honestly"
-        description="For some professions one country is clearly faster. For others the practical difference is small and the decision comes down to where you'd rather build a life. Either way, the choice should be made with the facts in front of you."
+        title="Three countries, compared honestly"
+        description="The UK, Ireland and New Zealand each regulate healthcare differently. For some professions one country is clearly faster; for others the decision comes down to where you'd rather build a life. Either way, recruitment is free for candidates."
         breadcrumbs={[{ label: "Destinations", href: "/destinations" }]}
         actions={
           <CtaLink href="/contact" variant="gold" withArrow>
@@ -40,7 +75,7 @@ export default function DestinationsPage() {
 
       <Section spacing="lg">
         <Container>
-          <Stagger className="grid gap-6 lg:grid-cols-2">
+          <Stagger className="grid gap-6 lg:grid-cols-3">
             {destinations.map((destination) => (
               <StaggerItem key={destination.slug}>
                 <Link
@@ -80,7 +115,7 @@ export default function DestinationsPage() {
 
                     <div>
                       <p className="text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-gold-600 dark:text-gold-400">
-                        Visa routes
+                        {destination.routesLabel ?? "Visa routes"}
                       </p>
                       <ul className="mt-2.5 flex flex-col gap-1.5">
                         {destination.visaRoutes.map((route) => (
@@ -106,8 +141,72 @@ export default function DestinationsPage() {
         </Container>
       </Section>
 
+      {/* -------------------------------------------------- comparison */}
+      <Section spacing="lg" tone="muted">
+        <Container>
+          <div className="max-w-2xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-gold-600 dark:text-gold-400">
+              At a glance
+            </p>
+            <h2 className="mt-3 text-balance font-display text-3xl tracking-[-0.02em] sm:text-4xl">
+              UK vs Ireland vs New Zealand
+            </h2>
+            <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+              What we provide in each country, side by side.
+            </p>
+          </div>
+
+          <div className="mt-10 overflow-x-auto rounded-2xl border border-border/70 bg-card">
+            <table className="w-full min-w-[640px] text-left text-sm">
+              <caption className="sr-only">
+                Comparison of Britwington support in the UK, Ireland and New Zealand
+              </caption>
+              <thead>
+                <tr className="border-b border-border/70 bg-navy-900 text-white dark:bg-navy-950">
+                  <th scope="col" className="px-6 py-4 font-medium text-navy-200">
+                    &nbsp;
+                  </th>
+                  {destinations.map((destination) => (
+                    <th
+                      key={destination.slug}
+                      scope="col"
+                      className="px-6 py-4 font-display text-base font-normal"
+                    >
+                      {destination.country}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {COMPARISON.map((row) => (
+                  <tr key={row.label} className="border-b border-border/60 last:border-0">
+                    <th
+                      scope="row"
+                      className="px-6 py-4 text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-gold-600 dark:text-gold-400"
+                    >
+                      {row.label}
+                    </th>
+                    {row.values.map((value, i) => (
+                      <td key={i} className="px-6 py-4 text-foreground">
+                        {value.startsWith("Free") ? (
+                          <span className="inline-flex items-center rounded-full bg-emerald-500/12 px-2.5 py-1 text-xs font-semibold text-emerald-700 ring-1 ring-emerald-600/20 dark:text-emerald-300">
+                            {value}
+                          </span>
+                        ) : (
+                          value
+                        )}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </Container>
+      </Section>
+
       <CtaBand
-        headline="Still weighing up the two?"
+        headline="Still weighing up your options?"
         description="The right answer depends on your profession, where you trained and how each regulator treats your qualification. Tell us those three things and we'll give you a straight comparison."
       />
     </>
