@@ -42,7 +42,7 @@ const allFaqCategories: FaqCategory[] = [
       {
         question: "What if I am not sure which service I need?",
         answer:
-          "That is common, and it is exactly what our career guidance conversation is for. Choose 'General enquiry' on the contact form and describe your situation, working out which route fits is part of the help, not something you need to have resolved beforehand.",
+          "That is common, and it is exactly what our career guidance is for. Choose 'General enquiry' on the contact form and describe your situation, working out which route fits is part of the help, not something you need to have resolved beforehand.",
       },
     ],
   },

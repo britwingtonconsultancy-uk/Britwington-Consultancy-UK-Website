@@ -164,7 +164,7 @@ export default function HomePage() {
               <SectionHeading
                 eyebrow="How it works"
                 tone="contrast"
-                title="From first conversation to first shift"
+                title="From first message to first shift"
                 description="Every stage depends on the one before it. Getting the order right is the difference between a move that takes months and one that takes years."
               />
 
@@ -377,7 +377,7 @@ export default function HomePage() {
 
       <CtaBand
         headline="Tell us where you are, and we'll tell you what's realistic"
-        description="A first conversation costs nothing and commits you to nothing. Share your profession, your qualification and where you'd like to end up. We'll map the routes genuinely open to you."
+        description="Contacting us costs nothing and commits you to nothing. Share your profession, your qualification and where you'd like to end up. We'll map the routes genuinely open to you."
       />
     </>
   );

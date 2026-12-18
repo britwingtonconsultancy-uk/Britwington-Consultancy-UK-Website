@@ -36,7 +36,7 @@ export const journeySteps = [
   {
     title: "Tell us where you are",
     description:
-      "A conversation about your profession, your qualification, your clinical experience and what you actually want from the move. No commitment, and no cost to ask.",
+      "Send us your profession, your qualification, your clinical experience and what you actually want from the move. No commitment, and no cost to ask.",
   },
   {
     title: "We map your realistic routes",
@@ -79,7 +79,7 @@ export const aboutPrinciples = [
   {
     title: "We give the assessment, not the pitch",
     description:
-      "If your qualification makes a route difficult, you will hear that at the first conversation rather than after months of investment. An early honest answer is worth considerably more than encouragement that costs you a year.",
+      "If your qualification makes a route difficult, you will hear that in our first reply rather than after months of investment. An early honest answer is worth considerably more than encouragement that costs you a year.",
   },
   {
     title: "We put the terms in front of you first",
@@ -96,7 +96,7 @@ export const aboutPrinciples = [
 export const contactChannels = [
   {
     icon: "MessagesSquare",
-    title: "Request a consultation",
+    title: "Contact us",
     description:
       "The most useful starting point. Tell us your profession and where you are in the process, and we will come back with the routes genuinely open to you.",
     action: "Complete the form",
@@ -104,10 +104,10 @@ export const contactChannels = [
   },
   {
     icon: "Phone",
-    title: "Speak to us directly",
+    title: "Call or WhatsApp us",
     description:
-      "If your question is urgent or you would rather talk it through, call or message us. WhatsApp is often easiest across time zones.",
-    action: "Call or message",
+      "Call +44 7760 940401 if your question is urgent, or message us on WhatsApp. It is often the easiest way across time zones.",
+    action: "Call or WhatsApp",
     href: "tel:+447760940401",
   },
   {

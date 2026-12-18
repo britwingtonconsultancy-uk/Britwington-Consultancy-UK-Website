@@ -57,7 +57,7 @@ export default function ProcessPage() {
         actions={
           <>
             <CtaLink href="/contact" variant="gold" withArrow>
-              Start with a conversation
+              Contact us
             </CtaLink>
             <CtaLink href="/services" variant="contrast">
               Browse services
@@ -104,7 +104,7 @@ export default function ProcessPage() {
               <SectionHeading
                 eyebrow="Your journey"
                 tone="contrast"
-                title="From first conversation to first shift"
+                title="From first message to first shift"
                 description="Seven stages. Not every candidate needs all of them, and the emphasis shifts depending on your profession and route, but this is the shape of it."
               />
 

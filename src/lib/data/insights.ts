@@ -74,7 +74,7 @@ const coreInsights: Insight[] = [
         heading: "There is no universally better answer",
         paragraphs: [
           "For some professions one country is clearly faster. For others the practical difference is small and the decision comes down to where you would rather build a life. What matters is that the choice is made with the relevant facts in front of you rather than on general impressions.",
-          "If you would like to talk through how these considerations apply to your specific qualification and circumstances, that is what our career guidance conversation is for.",
+          "If you would like to talk through how these considerations apply to your specific qualification and circumstances, that is what our career guidance is for.",
         ],
       },
     ],

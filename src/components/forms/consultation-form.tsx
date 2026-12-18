@@ -174,7 +174,7 @@ export function ConsultationForm({
     >
       <div>
         <h2 className="font-display text-2xl tracking-[-0.01em] text-foreground">
-          Request your free consultation
+          Send your details
         </h2>
         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
           Tell us where you are in your journey and we&apos;ll come back to you with

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Mail, Phone } from "lucide-react";
+import { ArrowRight, Mail, MessageCircle, Phone } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 import { company } from "@/lib/data/company";
@@ -13,10 +13,10 @@ import { Reveal } from "@/components/motion/reveal";
  * there is never a dead end in the journey.
  */
 export function CtaBand({
-  eyebrow = "Start the conversation",
+  eyebrow = "Get started",
   headline,
   description,
-  primaryLabel = "Request a free consultation",
+  primaryLabel = "Contact us",
   primaryHref = "/contact",
   className,
 }: {
@@ -63,7 +63,17 @@ export function CtaBand({
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-white/25 px-7 text-sm font-semibold text-white transition-colors duration-300 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-white/40"
               >
                 <Phone aria-hidden="true" className="size-4" />
-                {company.phoneDisplay}
+                Call {company.phoneDisplay}
+              </a>
+
+              <a
+                href={company.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-white/25 px-7 text-sm font-semibold text-white transition-colors duration-300 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-white/40"
+              >
+                <MessageCircle aria-hidden="true" className="size-4" />
+                WhatsApp
               </a>
             </Reveal>
 

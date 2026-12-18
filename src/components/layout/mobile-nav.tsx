@@ -136,7 +136,7 @@ export function MobileNav({ children }: { children: React.ReactNode }) {
 
           <div className="mt-7 flex flex-col gap-3">
             <CtaLink href="/contact" size="md" withArrow className="w-full">
-              Free consultation
+              Contact us
             </CtaLink>
 
             <a

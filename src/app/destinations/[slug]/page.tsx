@@ -73,7 +73,7 @@ export default async function DestinationPage({ params }: Props) {
         actions={
           <>
             <CtaLink href="/contact" variant="gold" withArrow>
-              Request a consultation
+              Contact us
             </CtaLink>
             {other ? (
               <CtaLink href={`/destinations/${other.slug}`} variant="contrast">

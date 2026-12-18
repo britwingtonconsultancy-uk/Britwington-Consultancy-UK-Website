@@ -77,7 +77,7 @@ export function FloatingActions() {
                     href="/contact"
                     className="group flex items-center gap-3 rounded-full border border-border/70 bg-background/95 py-2.5 pl-5 pr-2.5 text-sm font-medium shadow-lg backdrop-blur-xl outline-none transition-colors hover:bg-muted focus-visible:ring-3 focus-visible:ring-gold-500/50"
                   >
-                    Request a consultation
+                    Contact us
                     <span className="grid size-9 place-items-center rounded-full bg-navy-900 text-white dark:bg-gold-500 dark:text-navy-950">
                       <ArrowUp aria-hidden="true" className="size-4 rotate-45" />
                     </span>

@@ -1056,7 +1056,7 @@ const coreServices: Service[] = [
       {
         title: "We tell you what we can and cannot do",
         description:
-          "An honest opening conversation about your profession, your qualification and the realistic routes available to you.",
+          "An honest first reply about your profession, your qualification and the realistic routes available to you.",
       },
       {
         title: "You see the full terms",
@@ -1125,7 +1125,7 @@ const coreServices: Service[] = [
     overviewHeading: "Why the first decision matters most",
     overview: [
       "Most of the difficulty international healthcare professionals experience is not caused by any single application. It is caused by choosing a route that was never the best fit, discovering months in that a different regulator, country or visa category would have been faster, cheaper or better matched to the qualification already held.",
-      "Career guidance is the conversation that happens before any of that. We look at your profession, your qualification, your experience and what you actually want from the move, then set out the routes genuinely open to you, including the trade-offs and the ones we would advise against.",
+      "Career guidance is the step that happens before any of that. We look at your profession, your qualification, your experience and what you actually want from the move, then set out the routes genuinely open to you, including the trade-offs and the ones we would advise against.",
     ],
     benefits: [
       {
@@ -1201,7 +1201,7 @@ const coreServices: Service[] = [
       {
         question: "Will you tell me if my plan is unrealistic?",
         answer:
-          "Yes. That is the most valuable thing this conversation can do. An honest assessment early is worth considerably more than encouragement that costs you a year.",
+          "Yes. That is the most valuable thing career guidance can do. An honest assessment early is worth considerably more than encouragement that costs you a year.",
       },
     ],
     ctaHeadline: "Talk through your options before you commit",

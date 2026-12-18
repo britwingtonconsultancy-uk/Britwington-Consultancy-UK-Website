@@ -98,7 +98,7 @@ export default async function ServicePage({ params }: Props) {
               variant="gold"
               withArrow
             >
-              Request a consultation
+              Contact us
             </CtaLink>
             <CtaLink href="#process" variant="contrast">
               See the process

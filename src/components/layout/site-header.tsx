@@ -186,7 +186,7 @@ export function SiteHeader() {
             <ThemeToggle />
 
             <CtaLink href="/contact" size="sm" className="hidden sm:inline-flex">
-              Free consultation
+              Contact us
             </CtaLink>
 
             <MobileNav>

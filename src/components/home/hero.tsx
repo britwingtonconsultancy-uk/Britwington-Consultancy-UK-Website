@@ -1,5 +1,5 @@
 ﻿import Link from "next/link";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, MessageCircle, Phone } from "lucide-react";
 
 import { company, regulators, trust } from "@/lib/data/company";
 import { Container } from "@/components/layout/container";
@@ -84,12 +84,34 @@ export function HomeHero() {
 
             <Reveal delay={0.24} className="mt-2 flex flex-col gap-3 sm:flex-row sm:items-center">
               <CtaLink href="/contact" variant="gold" size="lg" withArrow>
-                Request a free consultation
+                Contact us
               </CtaLink>
 
               <CtaLink href="/destinations/new-zealand" variant="contrast" size="lg">
                 Work in New Zealand
               </CtaLink>
+            </Reveal>
+
+            <Reveal delay={0.27}>
+              <p className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-navy-200">
+                <span>Or reach us directly:</span>
+                <a
+                  href={company.phoneHref}
+                  className="inline-flex items-center gap-1.5 font-semibold text-white underline-offset-4 hover:text-gold-400 hover:underline focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-gold-500/50"
+                >
+                  <Phone aria-hidden="true" className="size-4 text-gold-400" />
+                  Call {company.phoneDisplay}
+                </a>
+                <a
+                  href={company.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 font-semibold text-white underline-offset-4 hover:text-gold-400 hover:underline focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-gold-500/50"
+                >
+                  <MessageCircle aria-hidden="true" className="size-4 text-gold-400" />
+                  WhatsApp
+                </a>
+              </p>
             </Reveal>
 
             <Reveal delay={0.3}>

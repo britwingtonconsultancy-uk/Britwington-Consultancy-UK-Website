@@ -432,7 +432,7 @@ const nzSupportServices: Service[] = [
     ],
     process: [
       {
-        title: "Free consultation",
+        title: "Contact us, free",
         description:
           "Tell us your profession, experience and where in New Zealand you would like to work.",
       },

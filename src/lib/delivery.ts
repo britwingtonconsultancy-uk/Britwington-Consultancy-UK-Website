@@ -90,7 +90,7 @@ export async function deliverConsultation(data: ConsultationInput) {
 
   const html = `
     <div style="font-family:ui-sans-serif,system-ui,sans-serif;max-width:640px">
-      <h2 style="margin:0 0 4px;font-size:18px">New consultation request</h2>
+      <h2 style="margin:0 0 4px;font-size:18px">New enquiry</h2>
       <p style="margin:0 0 20px;color:#64748b;font-size:13px">
         Submitted via britwington.com
       </p>
@@ -114,7 +114,7 @@ export async function deliverConsultation(data: ConsultationInput) {
 
   await sendEmail({
     to: inbox,
-    subject: `Consultation request from ${data.fullName} (${topicLabel})`,
+    subject: `Enquiry from ${data.fullName} (${topicLabel})`,
     html,
     replyTo: data.email,
   });

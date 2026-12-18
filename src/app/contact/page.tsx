@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
 import { company } from "@/lib/data/company";
 import { services } from "@/lib/data/services";
@@ -13,25 +13,32 @@ import { faqCategories } from "@/lib/data/faq";
 import { FaqJsonLd } from "@/components/seo/json-ld";
 
 export const metadata: Metadata = {
-  title: "Contact Us: Request a Free Consultation",
+  title: "Contact Us: Free Registration & Recruitment Support",
   description:
-    "Free consultation on New Zealand allied health registration, HCPC, NMC, GMC and CORU registration, and free healthcare recruitment. WhatsApp +44 7760 940401.",
+    "Contact us for free New Zealand allied health registration support, HCPC, NMC, GMC and CORU registration, and free healthcare recruitment. WhatsApp +44 7760 940401.",
   alternates: { canonical: "/contact" },
   openGraph: {
     url: "/contact",
     title: "Contact Britwington Consultancy",
     description:
-      "Request a free consultation about registration and recruitment in UK, Irish and New Zealand healthcare.",
+      "Contact us about registration and free recruitment in UK, Irish and New Zealand healthcare.",
   },
 };
 
 const CONTACT_DETAILS = [
   {
     icon: Phone,
-    label: "Phone & WhatsApp",
+    label: "Call us",
     value: company.phoneDisplay,
     href: company.phoneHref,
-    note: "Often the fastest route if your question is urgent.",
+    note: "Call us directly if your question is urgent.",
+  },
+  {
+    icon: MessageCircle,
+    label: "WhatsApp",
+    value: company.phoneDisplay,
+    href: company.whatsappHref,
+    note: "Message us any time. Often the easiest way across time zones.",
   },
   {
     icon: Mail,
@@ -52,7 +59,7 @@ const CONTACT_DETAILS = [
     label: "Response time",
     value: "Within one working day",
     href: null,
-    note: "We work across time zones. Tell us when suits you for a call.",
+    note: "We work across time zones and reply by phone, WhatsApp or email.",
   },
 ];
 
@@ -79,7 +86,7 @@ export default async function ContactPage({ searchParams }: Props) {
       <PageHero
         eyebrow="Contact"
         title="Tell us where you are, and we'll tell you what's realistic"
-        description="A first conversation costs nothing and commits you to nothing. Share your profession, your qualification and where you'd like to end up. We'll map the routes genuinely open to you, including any we'd advise against."
+        description="Contacting us costs nothing and commits you to nothing. Share your profession, your qualification and where you'd like to end up. We'll map the routes genuinely open to you, including any we'd advise against."
         breadcrumbs={[{ label: "Contact", href: "/contact" }]}
       />
 
@@ -118,6 +125,9 @@ export default async function ContactPage({ searchParams }: Props) {
                           {detail.href ? (
                             <a
                               href={detail.href}
+                              {...(detail.href.startsWith("http")
+                                ? { target: "_blank", rel: "noopener noreferrer" }
+                                : {})}
                               className="text-sm font-medium text-foreground underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-gold-500/50"
                             >
                               {detail.value}
