@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 const TRUST_STATS = [
   { value: "£0", label: "Recruitment fees for candidates, in every country" },
   { value: "3", label: "Countries: United Kingdom, Ireland and New Zealand" },
-  { value: "Top 5", label: "In-demand NZ allied health professions, with free registration support" },
+  { value: "5", label: "Most in-demand NZ allied health professions, with free registration support" },
   { value: "ERL", label: "Listed on the NHS Employers Ethical Recruiters List" },
 ];
 
