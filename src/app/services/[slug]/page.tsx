@@ -22,6 +22,7 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { FaqJsonLd, ServiceJsonLd } from "@/components/seo/json-ld";
+import { ogBase, twitterBase } from "@/lib/seo";
 
 /** Every service is known at build time, so all 12 pages are statically generated. */
 export function generateStaticParams() {
@@ -46,13 +47,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     keywords: service.keywords,
     alternates: { canonical: url },
     openGraph: {
+      ...ogBase,
       type: "article",
       url,
       title: service.seoTitle,
       description: service.seoDescription,
     },
     twitter: {
-      card: "summary_large_image",
+      ...twitterBase,
       title: service.seoTitle,
       description: service.seoDescription,
     },

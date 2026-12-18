@@ -21,6 +21,7 @@ import { Icon } from "@/components/common/icon";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { FaqJsonLd } from "@/components/seo/json-ld";
 import { HomeHero } from "@/components/home/hero";
+import { ogBase, twitterBase } from "@/lib/seo";
 
 const HOME_TITLE = "Free Healthcare Recruitment: UK, Ireland & NZ";
 const HOME_DESCRIPTION =
@@ -31,12 +32,13 @@ export const metadata: Metadata = {
   description: HOME_DESCRIPTION,
   alternates: { canonical: "/" },
   openGraph: {
+    ...ogBase,
     url: company.siteUrl,
     title: HOME_TITLE,
     description: HOME_DESCRIPTION,
   },
   twitter: {
-    card: "summary_large_image",
+    ...twitterBase,
     title: HOME_TITLE,
     description: HOME_DESCRIPTION,
   },

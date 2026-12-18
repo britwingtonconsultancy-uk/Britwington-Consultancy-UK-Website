@@ -16,6 +16,7 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { FaqJsonLd } from "@/components/seo/json-ld";
+import { ogBase, twitterBase } from "@/lib/seo";
 
 export function generateStaticParams() {
   return audiences.map((audience) => ({ slug: audience.slug }));
@@ -38,13 +39,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: audience.seoDescription,
     alternates: { canonical: url },
     openGraph: {
+      ...ogBase,
       type: "article",
       url,
       title: audience.seoTitle,
       description: audience.seoDescription,
     },
     twitter: {
-      card: "summary_large_image",
+      ...twitterBase,
       title: audience.seoTitle,
       description: audience.seoDescription,
     },

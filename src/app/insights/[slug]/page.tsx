@@ -18,6 +18,7 @@ import { CtaBand } from "@/components/common/cta-band";
 import { CtaLink } from "@/components/common/cta-link";
 import { Reveal } from "@/components/motion/reveal";
 import { ArticleJsonLd } from "@/components/seo/json-ld";
+import { ogBase, twitterBase } from "@/lib/seo";
 
 export function generateStaticParams() {
   return insights.map((insight) => ({ slug: insight.slug }));
@@ -41,6 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     keywords: insight.keywords,
     alternates: { canonical: url },
     openGraph: {
+      ...ogBase,
       type: "article",
       url,
       title: insight.seoTitle,
@@ -51,7 +53,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       authors: [company.legalName],
     },
     twitter: {
-      card: "summary_large_image",
+      ...twitterBase,
       title: insight.seoTitle,
       description: insight.description,
     },

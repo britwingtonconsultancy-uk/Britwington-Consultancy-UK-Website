@@ -9,6 +9,7 @@ import { CtaBand } from "@/components/common/cta-band";
 import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
+import { ogBase } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Healthcare Recruitment & Registration Services",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/services" },
   openGraph: {
+    ...ogBase,
     url: "/services",
     title: "Healthcare Registration & Recruitment Services",
     description:

@@ -9,6 +9,7 @@ import { CtaBand } from "@/components/common/cta-band";
 import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
+import { ogBase } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "UK vs Ireland vs New Zealand Healthcare Jobs",
@@ -24,6 +25,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/destinations" },
   openGraph: {
+    ...ogBase,
     url: "/destinations",
     title: "UK vs Ireland vs New Zealand for Healthcare Professionals",
     description:

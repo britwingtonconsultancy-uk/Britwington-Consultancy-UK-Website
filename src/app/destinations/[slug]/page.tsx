@@ -13,6 +13,7 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { FaqJsonLd } from "@/components/seo/json-ld";
+import { ogBase, twitterBase } from "@/lib/seo";
 
 export function generateStaticParams() {
   return destinations.map((destination) => ({ slug: destination.slug }));
@@ -36,13 +37,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     keywords: destination.keywords,
     alternates: { canonical: url },
     openGraph: {
+      ...ogBase,
       type: "article",
       url,
       title: destination.seoTitle,
       description: destination.seoDescription,
     },
     twitter: {
-      card: "summary_large_image",
+      ...twitterBase,
       title: destination.seoTitle,
       description: destination.seoDescription,
     },

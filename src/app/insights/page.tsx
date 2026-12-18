@@ -9,13 +9,15 @@ import { CtaBand } from "@/components/common/cta-band";
 import { CtaLink } from "@/components/common/cta-link";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { formatDate } from "@/lib/utils";
+import { ogBase } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Insights: Guidance for Healthcare Professionals",
+  title: "Insights for Healthcare Professionals",
   description:
     "Practical articles on registration, ethical recruitment and careers for healthcare professionals moving to the UK, Ireland and New Zealand.",
   alternates: { canonical: "/insights" },
   openGraph: {
+    ...ogBase,
     url: "/insights",
     title: "Insights | Britwington Consultancy",
     description:

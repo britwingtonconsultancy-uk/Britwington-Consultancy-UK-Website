@@ -11,6 +11,7 @@ import { CtaBand } from "@/components/common/cta-band";
 import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
+import { ogBase } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "How It Works: Your Route, Step by Step",
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
     "How Britwington runs registration and free recruitment together, so nothing in your timeline waits on something it did not need to.",
   alternates: { canonical: "/process" },
   openGraph: {
+    ...ogBase,
     url: "/process",
     title: "How It Works: Registration and Free Recruitment",
     description:

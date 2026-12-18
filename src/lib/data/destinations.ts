@@ -211,7 +211,7 @@ export const destinations: Destination[] = [
     slug: "new-zealand",
     country: "New Zealand",
     icon: "Compass",
-    seoTitle: "Allied Health Jobs in New Zealand, Free Support",
+    seoTitle: "Allied Health Jobs in New Zealand, Free",
     seoDescription:
       "Move to New Zealand as a physio, OT, radiographer, sonographer or medical lab scientist. Free registration support and free recruitment, no fees.",
     keywords: [

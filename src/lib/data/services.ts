@@ -12,7 +12,7 @@ const coreServices: Service[] = [
       "End-to-end guidance for physiotherapists, radiographers, biomedical scientists, paramedics and other allied health professionals seeking HCPC registration.",
     seoTitle: "HCPC Registration Support for the UK",
     seoDescription:
-      "HCPC registration support for physiotherapists, radiographers, biomedical scientists and paramedics, covering eligibility, documentation and application guidance.",
+      "HCPC registration support for physiotherapists, radiographers, biomedical scientists and paramedics: eligibility, documents and application guidance.",
     heroEyebrow: "UK Registration",
     heroHeadline: "HCPC registration, handled with precision",
     heroSubheadline:

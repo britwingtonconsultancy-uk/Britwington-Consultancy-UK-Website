@@ -9,6 +9,7 @@ import { CtaBand } from "@/components/common/cta-band";
 import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
+import { ogBase } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Who We Help: Nurses, Doctors, AHPs & Students",
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     "Registration support and free recruitment shaped around your profession: allied health professionals, nurses and midwives, doctors and students.",
   alternates: { canonical: "/who-we-help" },
   openGraph: {
+    ...ogBase,
     url: "/who-we-help",
     title: "Who We Help: Healthcare Professionals in the UK & Ireland",
     description:

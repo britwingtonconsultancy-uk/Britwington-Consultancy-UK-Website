@@ -8,6 +8,7 @@ import { CtaBand } from "@/components/common/cta-band";
 import { CtaLink } from "@/components/common/cta-link";
 import { Reveal } from "@/components/motion/reveal";
 import { FaqJsonLd } from "@/components/seo/json-ld";
+import { ogBase } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Frequently Asked Questions",
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     "Answers on New Zealand allied health registration, HCPC, NMC, GMC and CORU registration, free healthcare recruitment, and working with us.",
   alternates: { canonical: "/faq" },
   openGraph: {
+    ...ogBase,
     url: "/faq",
     title: "Frequently Asked Questions | Britwington Consultancy",
     description:

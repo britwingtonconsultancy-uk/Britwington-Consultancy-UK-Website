@@ -10,6 +10,7 @@ import { Container, Section } from "@/components/layout/container";
 import { PageHero } from "@/components/common/page-hero";
 import { CtaLink } from "@/components/common/cta-link";
 import { Reveal } from "@/components/motion/reveal";
+import { ogBase } from "@/lib/seo";
 
 export function generateStaticParams() {
   return legalPages.map((page) => ({ slug: page.slug }));
@@ -31,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: page.seoTitle,
     description: page.description,
     alternates: { canonical: url },
-    openGraph: { url, title: page.seoTitle, description: page.description },
+    openGraph: { ...ogBase, url, title: page.seoTitle, description: page.description },
   };
 }
 

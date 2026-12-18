@@ -11,13 +11,15 @@ import { SectionHeading } from "@/components/common/section-heading";
 import { Reveal } from "@/components/motion/reveal";
 import { faqCategories } from "@/lib/data/faq";
 import { FaqJsonLd } from "@/components/seo/json-ld";
+import { ogBase } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Contact Us: Free Registration & Recruitment Support",
+  title: "Contact Us: Call, WhatsApp or Email",
   description:
-    "Contact us for free New Zealand allied health registration support, HCPC, NMC, GMC and CORU registration, and free healthcare recruitment. WhatsApp +44 7760 940401.",
+    "Free NZ allied health registration support and free healthcare recruitment. Call or WhatsApp +44 7760 940401, or email admin@britwington.com.",
   alternates: { canonical: "/contact" },
   openGraph: {
+    ...ogBase,
     url: "/contact",
     title: "Contact Britwington Consultancy",
     description:
