@@ -50,7 +50,7 @@ export const company = {
   /** Empty strings are filtered out at render time, so no dead links ship. */
   social: {
     linkedin: "",
-    facebook: "",
+    facebook: "https://www.facebook.com/profile.php?id=61597476973195",
     // Hidden for now (December 2026); restore when the account has grown:
     // https://www.instagram.com/britwington_consultancy_uk_ltd/
     instagram: "",
