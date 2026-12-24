@@ -10,11 +10,13 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { ogBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 export const metadata: Metadata = {
   title: "About Britwington Consultancy UK LTD",
   description:
     "London-based, ethical healthcare recruiter listed on the NHS Employers Ethical Recruiters List. Free recruitment across the UK, Ireland and New Zealand.",
+  keywords: keywordsFor("/about"),
   alternates: { canonical: "/about" },
   openGraph: {
     ...ogBase,

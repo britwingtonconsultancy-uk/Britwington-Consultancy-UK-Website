@@ -12,11 +12,13 @@ import { Reveal } from "@/components/motion/reveal";
 import { faqCategories } from "@/lib/data/faq";
 import { FaqJsonLd } from "@/components/seo/json-ld";
 import { ogBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 export const metadata: Metadata = {
   title: "Contact Us: Call, WhatsApp or Email",
   description:
     "Free NZ allied health registration support and free healthcare recruitment. Call or WhatsApp +44 7760 940401, or email admin@britwington.com.",
+  keywords: keywordsFor("/contact"),
   alternates: { canonical: "/contact" },
   openGraph: {
     ...ogBase,

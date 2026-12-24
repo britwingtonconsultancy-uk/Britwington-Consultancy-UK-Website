@@ -422,16 +422,6 @@ const coreServices: Service[] = [
     seoTitle: "Free Healthcare Recruitment, UK & Ireland",
     seoDescription:
       "Free, ethical healthcare recruitment in the UK and Ireland for nurses, doctors and allied health professionals. Listed on the NHS Ethical Recruiters List.",
-    keywords: [
-      "healthcare recruitment UK",
-      "nursing jobs UK for international nurses",
-      "NHS jobs for overseas nurses",
-      "healthcare jobs Ireland",
-      "ethical healthcare recruitment agency",
-      "free healthcare recruitment",
-      "allied health jobs UK",
-      "doctor jobs UK international",
-    ],
     heroEyebrow: "Recruitment",
     heroHeadline: "Healthcare careers, placed ethically and free of charge",
     heroSubheadline:

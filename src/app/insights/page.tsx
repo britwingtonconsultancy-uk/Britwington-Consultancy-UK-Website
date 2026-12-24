@@ -10,11 +10,13 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { formatDate } from "@/lib/utils";
 import { ogBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 export const metadata: Metadata = {
   title: "Insights for Healthcare Professionals",
   description:
     "Practical articles on registration, ethical recruitment and careers for healthcare professionals moving to the UK, Ireland and New Zealand.",
+  keywords: keywordsFor("/insights"),
   alternates: { canonical: "/insights" },
   openGraph: {
     ...ogBase,

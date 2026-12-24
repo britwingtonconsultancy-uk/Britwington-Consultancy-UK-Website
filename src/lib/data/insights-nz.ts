@@ -13,13 +13,6 @@ export const nzInsights: Insight[] = [
     slug: "how-to-register-as-a-nurse-in-new-zealand",
     title: "How to register as a nurse in New Zealand from the UK, Ireland or overseas",
     seoTitle: "How to Register as a Nurse in New Zealand",
-    keywords: [
-      "how to register as a nurse in New Zealand",
-      "NCNZ registration for UK nurses",
-      "Nursing Council of New Zealand international nurses",
-      "UK nurse moving to New Zealand",
-      "nursing jobs New Zealand",
-    ],
     description:
       "A plain-English guide to Nursing Council of New Zealand registration for internationally qualified nurses, and how to get free support with it.",
     category: "Registration",
@@ -78,13 +71,6 @@ export const nzInsights: Insight[] = [
     slug: "new-zealand-allied-health-registration-boards-explained",
     title: "New Zealand allied health registration: which board regulates your profession?",
     seoTitle: "NZ Allied Health Registration Boards Explained",
-    keywords: [
-      "physiotherapist registration New Zealand",
-      "radiographer registration New Zealand",
-      "occupational therapist New Zealand registration",
-      "allied health jobs New Zealand",
-      "Medical Radiation Technologists Board",
-    ],
     description:
       "Physiotherapists, OTs, radiographers, sonographers, lab scientists, psychologists, paramedics and more: which board registers you in New Zealand.",
     category: "Registration",
@@ -139,13 +125,6 @@ export const nzInsights: Insight[] = [
     slug: "uk-ireland-or-new-zealand-for-healthcare-professionals",
     title: "UK, Ireland or New Zealand? Choosing where to build your healthcare career",
     seoTitle: "UK vs Ireland vs New Zealand for Healthcare",
-    keywords: [
-      "UK vs New Zealand nursing",
-      "best country for nurses to work abroad",
-      "move abroad as a healthcare professional",
-      "Ireland vs New Zealand physiotherapy",
-      "healthcare jobs abroad",
-    ],
     description:
       "How the UK, Ireland and New Zealand compare for nurses, doctors and allied health professionals, from regulators to recruitment support.",
     category: "Careers",

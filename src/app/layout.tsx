@@ -9,6 +9,7 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { SkipLink } from "@/components/layout/skip-link";
 import { FloatingActionsMount } from "@/components/layout/floating-actions-mount";
 import { OrganizationJsonLd } from "@/components/seo/json-ld";
+import { keywordsFor } from "@/lib/data/keywords";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -38,29 +39,7 @@ export const metadata: Metadata = {
   authors: [{ name: company.legalName, url: company.siteUrl }],
   creator: company.legalName,
   publisher: company.legalName,
-  keywords: [
-    "free healthcare recruitment",
-    "healthcare recruitment agency UK",
-    "nursing jobs New Zealand",
-    "healthcare jobs New Zealand",
-    "allied health jobs New Zealand",
-    "physiotherapist jobs New Zealand",
-    "occupational therapist jobs New Zealand",
-    "radiographer jobs New Zealand",
-    "sonographer jobs New Zealand",
-    "medical laboratory scientist jobs New Zealand",
-    "HCPC registration",
-    "NMC registration",
-    "GMC registration",
-    "CORU registration",
-    "UK healthcare recruitment",
-    "Ireland healthcare recruitment",
-    "ethical recruitment healthcare",
-    "NHS Employers Ethical Recruiters List",
-    "international nurses UK",
-    "allied health jobs New Zealand",
-    "healthcare consultancy London",
-  ],
+  keywords: keywordsFor("/"),
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",

@@ -12,11 +12,13 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { ogBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 export const metadata: Metadata = {
   title: "How It Works: Your Route, Step by Step",
   description:
     "How Britwington Consultancy UK LTD runs registration and free recruitment together, so nothing in your timeline waits on something it did not need to.",
+  keywords: keywordsFor("/process"),
   alternates: { canonical: "/process" },
   openGraph: {
     ...ogBase,

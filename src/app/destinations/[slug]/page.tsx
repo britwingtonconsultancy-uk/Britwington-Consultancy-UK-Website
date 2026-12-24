@@ -14,6 +14,7 @@ import { Icon } from "@/components/common/icon";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { FaqJsonLd } from "@/components/seo/json-ld";
 import { ogBase, twitterBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 export function generateStaticParams() {
   return destinations.map((destination) => ({ slug: destination.slug }));
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: destination.seoTitle,
     description: destination.seoDescription,
-    keywords: destination.keywords,
+    keywords: keywordsFor(url),
     alternates: { canonical: url },
     openGraph: {
       ...ogBase,

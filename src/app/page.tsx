@@ -22,6 +22,7 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { FaqJsonLd } from "@/components/seo/json-ld";
 import { HomeHero } from "@/components/home/hero";
 import { ogBase, twitterBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 const HOME_TITLE = "Free Healthcare Recruitment: UK, Ireland & NZ";
 const HOME_DESCRIPTION =
@@ -30,6 +31,7 @@ const HOME_DESCRIPTION =
 export const metadata: Metadata = {
   title: { absolute: `${HOME_TITLE} | Britwington Consultancy UK LTD` },
   description: HOME_DESCRIPTION,
+  keywords: keywordsFor("/"),
   alternates: { canonical: "/" },
   openGraph: {
     ...ogBase,

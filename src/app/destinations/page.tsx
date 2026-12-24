@@ -10,19 +10,13 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
 import { ogBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 export const metadata: Metadata = {
   title: "UK vs Ireland vs New Zealand Healthcare Jobs",
   description:
     "Compare healthcare careers in the UK, Ireland and New Zealand: regulators, registration routes and support. Free recruitment for candidates.",
-  keywords: [
-    "UK vs New Zealand nursing",
-    "UK vs Ireland healthcare jobs",
-    "best country for nurses to work abroad",
-    "move abroad as a nurse",
-    "healthcare jobs abroad for UK professionals",
-    "New Zealand vs Ireland physiotherapy",
-  ],
+  keywords: keywordsFor("/destinations"),
   alternates: { canonical: "/destinations" },
   openGraph: {
     ...ogBase,

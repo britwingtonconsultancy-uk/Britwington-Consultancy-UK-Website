@@ -9,11 +9,13 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Reveal } from "@/components/motion/reveal";
 import { FaqJsonLd } from "@/components/seo/json-ld";
 import { ogBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 export const metadata: Metadata = {
   title: "Frequently Asked Questions",
   description:
     "Answers on New Zealand allied health registration, HCPC, NMC, GMC and CORU registration, free healthcare recruitment, and working with us.",
+  keywords: keywordsFor("/faq"),
   alternates: { canonical: "/faq" },
   openGraph: {
     ...ogBase,

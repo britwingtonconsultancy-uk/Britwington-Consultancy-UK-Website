@@ -10,20 +10,13 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
 import { ogBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 export const metadata: Metadata = {
   title: "Healthcare Recruitment & Registration Services",
   description:
     "Free NZ allied health registration for physios, OTs, radiographers, sonographers and lab scientists, plus free recruitment across the UK, Ireland and NZ.",
-  keywords: [
-    "healthcare recruitment services",
-    "nurse registration support",
-    "HCPC registration help",
-    "physiotherapist jobs New Zealand",
-    "radiographer jobs New Zealand",
-    "New Zealand healthcare registration",
-    "free healthcare recruitment agency",
-  ],
+  keywords: keywordsFor("/services"),
   alternates: { canonical: "/services" },
   openGraph: {
     ...ogBase,

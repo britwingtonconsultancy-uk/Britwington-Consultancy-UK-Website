@@ -10,11 +10,13 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Icon } from "@/components/common/icon";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
 import { ogBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 export const metadata: Metadata = {
   title: "Who We Help: Nurses, Doctors, AHPs & Students",
   description:
     "Registration support and free recruitment shaped around your profession: allied health professionals, nurses and midwives, doctors and students.",
+  keywords: keywordsFor("/who-we-help"),
   alternates: { canonical: "/who-we-help" },
   openGraph: {
     ...ogBase,

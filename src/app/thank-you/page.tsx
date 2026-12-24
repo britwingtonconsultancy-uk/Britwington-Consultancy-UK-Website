@@ -8,11 +8,13 @@ import { Container, Section } from "@/components/layout/container";
 import { Aurora } from "@/components/common/aurora";
 import { CtaLink } from "@/components/common/cta-link";
 import { Reveal } from "@/components/motion/reveal";
+import { keywordsFor } from "@/lib/data/keywords";
 
 export const metadata: Metadata = {
   title: "Thank You for Your Enquiry",
   description:
     "Your enquiry has reached Britwington Consultancy UK LTD. We aim to respond within one working day.",
+  keywords: keywordsFor("/thank-you"),
   alternates: { canonical: "/thank-you" },
   // A conversion confirmation page has no search value and should never be
   // surfaced as an entry point.

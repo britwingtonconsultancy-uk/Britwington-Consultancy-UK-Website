@@ -19,6 +19,7 @@ import { CtaLink } from "@/components/common/cta-link";
 import { Reveal } from "@/components/motion/reveal";
 import { ArticleJsonLd } from "@/components/seo/json-ld";
 import { ogBase, twitterBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 export function generateStaticParams() {
   return insights.map((insight) => ({ slug: insight.slug }));
@@ -39,7 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: insight.seoTitle,
     description: insight.description,
-    keywords: insight.keywords,
+    keywords: keywordsFor(url),
     alternates: { canonical: url },
     openGraph: {
       ...ogBase,

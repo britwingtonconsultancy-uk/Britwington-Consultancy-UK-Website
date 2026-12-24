@@ -23,6 +23,7 @@ import { Icon } from "@/components/common/icon";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { FaqJsonLd, ServiceJsonLd } from "@/components/seo/json-ld";
 import { ogBase, twitterBase } from "@/lib/seo";
+import { keywordsFor } from "@/lib/data/keywords";
 
 /** Every service is known at build time, so all 12 pages are statically generated. */
 export function generateStaticParams() {
@@ -44,7 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: service.seoTitle,
     description: service.seoDescription,
-    keywords: service.keywords,
+    keywords: keywordsFor(url),
     alternates: { canonical: url },
     openGraph: {
       ...ogBase,

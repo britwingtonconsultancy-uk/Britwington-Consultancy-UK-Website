@@ -21,10 +21,11 @@ type AlliedProfile = {
   scope: string; // how the board describes what you register in
   seoTitle: string;
   seoDescription: string;
-  keywords: string[];
   heroHeadline: string;
   specialities: string;
   boardNote: string;
+  /** Answers the job title or country search people actually make. */
+  titleFaq: { question: string; answer: string };
 };
 
 const SOURCE_COUNTRIES = "the UK, Ireland, the USA, Canada, South Africa and Australia";
@@ -42,7 +43,6 @@ function alliedService(p: AlliedProfile): Service {
     shortDescription: `Free ${p.boardAbbr} registration support and free recruitment into New Zealand ${p.profession} roles. In high demand across the country.`,
     seoTitle: p.seoTitle,
     seoDescription: p.seoDescription,
-    keywords: p.keywords,
     heroEyebrow: `New Zealand · ${p.boardAbbr} · Free support`,
     heroHeadline: p.heroHeadline,
     heroSubheadline: `${Plural} are among the most sought-after allied health professionals in New Zealand. We provide free ${p.boardAbbr} registration support and free recruitment, for graduates from ${SOURCE_COUNTRIES}.`,
@@ -108,6 +108,7 @@ function alliedService(p: AlliedProfile): Service {
         question: `Can UK ${p.plural} work in New Zealand?`,
         answer: `Yes. ${Plural} from ${SOURCE_COUNTRIES} regularly register with the ${p.board}. The Board assesses each applicant individually, so we start with a free eligibility check.`,
       },
+      p.titleFaq,
       {
         question: "Is your support really free?",
         answer:
@@ -143,18 +144,15 @@ export const nzAlliedServices: Service[] = [
     seoTitle: "Physiotherapist Jobs in New Zealand, Free",
     seoDescription:
       "Physiotherapy jobs in New Zealand with free PBNZ registration support and free recruitment for UK, Irish, US, Canadian, SA and Australian physios.",
-    keywords: [
-      "physiotherapist jobs New Zealand",
-      "physiotherapy jobs New Zealand",
-      "PBNZ registration",
-      "Physiotherapy Board of New Zealand registration",
-      "UK physiotherapist moving to New Zealand",
-      "overseas physiotherapist New Zealand",
-    ],
     heroHeadline: "Physiotherapist jobs in New Zealand, with free PBNZ support",
     specialities: "musculoskeletal, neurology, cardiorespiratory, older adults and community practice",
     boardNote:
       "The Board assesses overseas-qualified physiotherapists against the practice standards shared by New Zealand and Australia.",
+    titleFaq: {
+      question: "Is a physical therapist the same as a physiotherapist in New Zealand?",
+      answer:
+        "Yes, they are two names for the same profession. New Zealand uses the title physiotherapist, so if you trained as a physical therapist in the USA, look for physiotherapist jobs in New Zealand. PBNZ still assesses each application individually.",
+    },
   }),
   alliedService({
     slug: "nz-occupational-therapist-registration",
@@ -168,17 +166,15 @@ export const nzAlliedServices: Service[] = [
     seoTitle: "Occupational Therapist Jobs New Zealand",
     seoDescription:
       "Occupational therapy jobs in New Zealand with free OTBNZ registration support and free recruitment for UK, Irish, US, Canadian, SA and Australian OTs.",
-    keywords: [
-      "occupational therapist jobs New Zealand",
-      "OT jobs New Zealand",
-      "OTBNZ registration",
-      "Occupational Therapy Board of New Zealand registration",
-      "UK occupational therapist moving to New Zealand",
-    ],
     heroHeadline: "Occupational therapist jobs in New Zealand, with free OTBNZ support",
     specialities: "mental health, physical rehabilitation, older adults, paediatrics and community services",
     boardNote:
       "The Board assesses overseas-qualified occupational therapists against its competencies for registration, and some applicants complete a period of supervised or assessed practice.",
+    titleFaq: {
+      question: "Can I work as an OT in New Zealand if I trained in South Africa, the USA or Canada?",
+      answer:
+        "You can apply. OTBNZ has a shorter, abridged pathway for occupational therapists who qualified in, and are currently registered in, the UK, Ireland, Canada or South Africa. Other overseas qualifications, including those from the USA, are assessed individually.",
+    },
   }),
   alliedService({
     slug: "nz-radiographer-registration",
@@ -192,18 +188,15 @@ export const nzAlliedServices: Service[] = [
     seoTitle: "Radiographer Jobs in New Zealand, Free",
     seoDescription:
       "Radiographer and medical imaging technologist jobs in New Zealand, with free MRTB registration support and free recruitment. No candidate fees.",
-    keywords: [
-      "radiographer jobs New Zealand",
-      "medical imaging technologist New Zealand",
-      "MRTB registration",
-      "Medical Radiation Technologists Board registration",
-      "UK radiographer moving to New Zealand",
-      "CT MRI radiographer jobs New Zealand",
-    ],
     heroHeadline: "Radiographer jobs in New Zealand, with free MRTB support",
     specialities: "general X-ray, CT, MRI, mammography and interventional imaging",
     boardNote:
       "The Board assesses overseas-qualified radiographers for registration in the medical imaging technologist scope, with additional scopes for some modalities.",
+    titleFaq: {
+      question: "What are radiographers called in New Zealand?",
+      answer:
+        "Diagnostic radiographers are registered as medical imaging technologists, often shortened to MIT. If you are a radiographer in the UK, Ireland or South Africa, or a radiologic technologist in the USA, look for medical imaging technologist jobs in New Zealand.",
+    },
   }),
   alliedService({
     slug: "nz-sonographer-registration",
@@ -217,17 +210,15 @@ export const nzAlliedServices: Service[] = [
     seoTitle: "Sonographer Jobs in New Zealand, Free",
     seoDescription:
       "Sonographer jobs in New Zealand with free MRTB registration support and free recruitment for UK, Irish, US, Canadian, SA and Australian sonographers.",
-    keywords: [
-      "sonographer jobs New Zealand",
-      "ultrasound jobs New Zealand",
-      "sonographer registration New Zealand",
-      "MRTB sonographer scope",
-      "UK sonographer moving to New Zealand",
-    ],
     heroHeadline: "Sonographer jobs in New Zealand, with free MRTB support",
     specialities: "general, obstetric, vascular, musculoskeletal and cardiac ultrasound",
     boardNote:
       "The Board assesses overseas-qualified sonographers for registration in the sonographer scope of practice.",
+    titleFaq: {
+      question: "Is an ultrasound technician the same as a sonographer in New Zealand?",
+      answer:
+        "New Zealand uses the title sonographer. If your job title is ultrasound technician or ultrasound technologist, look for sonographer jobs in New Zealand. MRTB assesses whether your qualification and experience meet its requirements.",
+    },
   }),
   alliedService({
     slug: "nz-medical-laboratory-scientist-registration",
@@ -241,16 +232,14 @@ export const nzAlliedServices: Service[] = [
     seoTitle: "Medical Lab Scientist Jobs New Zealand",
     seoDescription:
       "Medical laboratory scientist and biomedical scientist jobs in New Zealand, with free MSC registration support and free recruitment. No candidate fees.",
-    keywords: [
-      "medical laboratory scientist jobs New Zealand",
-      "biomedical scientist jobs New Zealand",
-      "Medical Sciences Council registration",
-      "lab scientist New Zealand",
-      "UK biomedical scientist moving to New Zealand",
-    ],
     heroHeadline: "Medical laboratory scientist jobs in New Zealand, with free MSC support",
     specialities: "haematology, biochemistry, microbiology, histology and transfusion science",
     boardNote:
       "The Council assesses overseas-qualified laboratory scientists, including UK biomedical scientists, for registration in the medical laboratory scientist scope.",
+    titleFaq: {
+      question: "What are biomedical scientists and medical technologists called in New Zealand?",
+      answer:
+        "The New Zealand title is medical laboratory scientist. If you are a biomedical scientist in the UK or a medical technologist in South Africa, look for medical laboratory scientist jobs in New Zealand. MSC assesses each qualification individually.",
+    },
   }),
 ];

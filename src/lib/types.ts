@@ -29,7 +29,6 @@ export type Service = {
   shortDescription: string;
   seoTitle: string;
   seoDescription: string;
-  keywords?: string[];
   /** Derived from the slug by `getServiceRegion` when not set explicitly. */
   region?: "United Kingdom" | "Ireland" | "New Zealand" | "United Kingdom & Ireland";
   heroEyebrow: string;
@@ -90,7 +89,6 @@ export type Destination = {
   cardTagline?: string;
   /** Compliance note rendered beneath the routes section. */
   notice?: string;
-  keywords?: string[];
   highlights: Benefit[];
   faq: FaqItem[];
 };
@@ -100,7 +98,6 @@ export type Insight = {
   title: string;
   description: string;
   seoTitle: string;
-  keywords?: string[];
   category: "Registration" | "Recruitment" | "Visas" | "Careers";
   publishedAt: string;
   updatedAt?: string;

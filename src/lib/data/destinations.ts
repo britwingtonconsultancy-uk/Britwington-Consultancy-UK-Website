@@ -15,14 +15,6 @@ export const destinations: Destination[] = [
     icon: "Landmark",
     seoTitle: "Work in UK Healthcare: Registration & Jobs",
     cardTagline: "HCPC · NMC · GMC · Free recruitment",
-    keywords: [
-      "work in the UK as a nurse",
-      "NHS jobs for international nurses",
-      "HCPC registration",
-      "NMC registration for overseas nurses",
-      "GMC registration",
-      "healthcare jobs UK",
-    ],
     seoDescription:
       "Build a healthcare career in the UK: HCPC, NMC and GMC registration guidance and free, ethical recruitment for nurses, doctors and allied health.",
     heroEyebrow: "Destination",
@@ -118,13 +110,6 @@ export const destinations: Destination[] = [
     icon: "Globe2",
     seoTitle: "Work in Irish Healthcare: CORU & Jobs",
     cardTagline: "NMBI · CORU · Free recruitment",
-    keywords: [
-      "work in Ireland as a nurse",
-      "CORU registration",
-      "healthcare jobs Ireland",
-      "physiotherapy jobs Ireland",
-      "move to Ireland healthcare",
-    ],
     seoDescription:
       "Build a healthcare career in Ireland: NMBI and CORU registration guidance and free, ethical recruitment for nurses and allied health professionals.",
     heroEyebrow: "Destination",
@@ -214,16 +199,6 @@ export const destinations: Destination[] = [
     seoTitle: "Allied Health Jobs in New Zealand, Free",
     seoDescription:
       "Move to New Zealand as a physio, OT, radiographer, sonographer or medical lab scientist. Free registration support and free recruitment, no fees.",
-    keywords: [
-      "allied health jobs New Zealand",
-      "physiotherapist jobs New Zealand",
-      "occupational therapist jobs New Zealand",
-      "radiographer jobs New Zealand",
-      "sonographer jobs New Zealand",
-      "medical laboratory scientist jobs New Zealand",
-      "move to New Zealand allied health",
-      "New Zealand healthcare jobs for UK professionals",
-    ],
     heroEyebrow: "Destination · Free support",
     heroHeadline: "Allied health careers in New Zealand",
     heroSubheadline:

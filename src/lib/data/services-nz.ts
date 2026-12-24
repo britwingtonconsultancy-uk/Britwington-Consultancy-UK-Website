@@ -28,16 +28,6 @@ const nzSupportServices: Service[] = [
     seoTitle: "NCNZ Registration Support for Overseas Nurses",
     seoDescription:
       "Free NCNZ registration support for UK, Irish, US, Canadian, South African and Australian nurses. Work as a registered nurse in New Zealand, no fees.",
-    keywords: [
-      "NCNZ registration",
-      "Nursing Council of New Zealand registration",
-      "nursing jobs in New Zealand",
-      "UK nurse moving to New Zealand",
-      "registered nurse New Zealand overseas",
-      "internationally qualified nurse New Zealand",
-      "how to become a nurse in New Zealand",
-      "free nurse recruitment New Zealand",
-    ],
     heroEyebrow: "New Zealand Registration · Free",
     heroHeadline: "Registered nurse in New Zealand, with free support at every step",
     heroSubheadline:
@@ -151,16 +141,6 @@ const nzSupportServices: Service[] = [
     seoTitle: "MCNZ Registration Support for Doctors",
     seoDescription:
       "Free MCNZ registration support for UK, Irish and international doctors. Find the right Medical Council of New Zealand pathway and NZ doctor jobs, no fees.",
-    keywords: [
-      "MCNZ registration",
-      "Medical Council of New Zealand registration",
-      "doctor jobs New Zealand",
-      "UK doctor moving to New Zealand",
-      "international medical graduate New Zealand",
-      "GP jobs New Zealand",
-      "comparable health system pathway",
-      "work as a doctor in New Zealand",
-    ],
     heroEyebrow: "New Zealand Registration · Free",
     heroHeadline: "Practise medicine in New Zealand, on the right registration pathway",
     heroSubheadline:
@@ -269,18 +249,6 @@ const nzSupportServices: Service[] = [
     seoTitle: "NZ Allied Health Registration Support, Free",
     seoDescription:
       "Free NZ registration support for physiotherapists, OTs, radiographers, sonographers, lab scientists, psychologists, paramedics and more. No fees.",
-    keywords: [
-      "physiotherapist jobs New Zealand",
-      "Physiotherapy Board of New Zealand registration",
-      "occupational therapist New Zealand registration",
-      "radiographer jobs New Zealand",
-      "sonographer jobs New Zealand",
-      "MRTB registration",
-      "medical laboratory scientist New Zealand",
-      "psychologist registration New Zealand",
-      "paramedic jobs New Zealand",
-      "allied health jobs New Zealand",
-    ],
     heroEyebrow: "New Zealand Registration · Free",
     heroHeadline: "Allied health careers in New Zealand, with free registration support",
     heroSubheadline:
@@ -387,17 +355,6 @@ const nzSupportServices: Service[] = [
     seoTitle: "New Zealand Healthcare Jobs, Free Recruitment",
     seoDescription:
       "Nursing, doctor and allied health jobs in New Zealand. Free ethical recruitment and free NZ registration support for UK, Irish, US, Canadian and SA graduates.",
-    keywords: [
-      "healthcare jobs New Zealand",
-      "nursing jobs New Zealand",
-      "work in New Zealand as a nurse",
-      "allied health jobs New Zealand",
-      "doctor jobs New Zealand",
-      "healthcare recruitment agency New Zealand",
-      "free healthcare recruitment",
-      "move to New Zealand healthcare",
-      "jobs in New Zealand for UK nurses",
-    ],
     heroEyebrow: "New Zealand Recruitment · Free",
     heroHeadline: "Allied health careers in New Zealand start here",
     heroSubheadline:
